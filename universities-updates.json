@@ -972,7 +972,3246 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "nanzan-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/07"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "08/28"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "09/12"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-padua",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": null,
+          "to": 72
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B1"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/15",
+          "to": "06/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-hertfordshire",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "linnaeus-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 20
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ca-foscari-university-of-venice",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "04/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "05/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "11/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bocconi-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-south-florida",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-erfurt",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 86
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-utah",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.1,
+          "to": 2.6
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-eastern-finland",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 72
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-york",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-sheffield",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.7
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 88
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-aberdeen",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.2
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-nottingham",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "05/11",
+          "to": "05/10"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/18",
+          "to": "05/17"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/12",
+          "to": "10/11"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/19",
+          "to": "10/18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "soas-university-of-london",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 95,
+          "to": 92
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "06/30",
+          "to": "06/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "queen-mary-university-of-london",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/31",
+          "to": "05/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "london-school-of-economics-and-political-science-lse",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/31",
+          "to": "03/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "03/31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kingston-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.15,
+          "to": 2.95
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "05/01",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/06"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "king-s-college-london",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": 109
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-zurich",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-lausanne",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": 2.5
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 72
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "09/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/05",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "04/05"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uppsala-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-gothenburg",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "stockholm-school-of-economics",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_undergrad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "accepts_grad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/14"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-navarra",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.3,
+          "to": 2.7
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/30",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/02",
+          "to": "05/03"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-carlos-iii-de-madrid",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "autonomous-university-of-barcelona",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vrije-university-amsterdam",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "C1"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-amsterdam",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "maastricht-university-faculty-of-arts-social-sciences",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/06",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/20",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/21",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/19",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leiden-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.42,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-engineering-design-and-computing-edc",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-business-finance-law",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-rotterdam-school-of-management",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 80
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kaunas-university-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "11/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "luiss-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 78,
+          "to": 72
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "pforzheim-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ludwig-maximilians-university-munich",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "heidelberg-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "free-university-of-berlin",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ebs-university-for-business-and-law",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 80
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/26",
+          "to": "04/25"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/26",
+          "to": "09/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "braunschweig-university-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "B1",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-national-des-sciences-appliquees-de-lyon",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "04/22"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/28",
+          "to": "04/27"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "10/19"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/27",
+          "to": "10/26"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-jyvaskyla",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalborg-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 85,
+          "to": 83
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "louvain-school-of-management",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_undergrad",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vienna-university-of-economics-and-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 80
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vinuniversity",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universiti-malaya",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 80
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "koc-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.2
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kadir-has-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.2
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "deakin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.6
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 69
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/10",
+          "to": "03/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "07/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "08/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "curtin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "09/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "03/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-auckland",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.1,
+          "to": 2.7
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "singapore-university-of-technology-and-design",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/23",
+          "to": "08/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "thammasat-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.2,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 61
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-waikato",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-otago",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-new-south-wales",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.3
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "03/26"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/05"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "adelaide-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": null,
+          "to": 79
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/01",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "griffith-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bond-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.5
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "06/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/01",
+          "to": "07/31"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/01",
+          "to": "10/31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "singapore-management-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-university-of-singapore",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "03/17"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/11"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/03"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/22",
+          "to": "09/27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nanyang-technological-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.1,
+          "to": 3.3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "yokohama-national-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/10",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "04/05"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "11/10",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/30",
+          "to": "11/05"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "waseda-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 61
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "keio-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-tokyo",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "02/14"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "02/28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-the-ryukyus",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.4
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 42
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "sophia-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 76,
+          "to": 79
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/10",
+          "to": "04/20"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/10",
+          "to": "11/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/10",
+          "to": "11/10"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ritsumeikan-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 76
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "03/24"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/04",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/22"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/04",
+          "to": "11/02"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ritsumeikan-asia-pacific-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.2
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 75
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "rikkyo-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "02/28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nihon-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nagoya-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.44
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": "N1"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mejiro-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "meiji-gakuin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kyoto-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 72
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/03",
+          "to": "01/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "02/14",
+          "to": "02/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/22",
+          "to": "08/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/19",
+          "to": "09/17"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kwansei-gakuin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 71,
+          "to": 72
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/10",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/10",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "international-university-of-japan",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/13",
+          "to": "04/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/24 for Winter term (Jan-Mar) / 10/13 for Spring term(Apr-Jun) *We have 3 term system.",
+          "to": "10/11"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/07 for Winter term (Jan-Mar) / 10/26 for Spring term(Apr-Jun) *We have 3 term system.",
+          "to": "10/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chuo-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/30",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "04/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aoyama-gakuin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "N2",
+          "to": "N5"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "akita-international-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "hosei-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/14",
+          "to": "03/11"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/28",
+          "to": "03/25"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/31",
+          "to": "10/28"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/14",
+          "to": "11/11"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-taiwan-normal-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 72
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-taiwan-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 71,
+          "to": 72
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-sun-yat-sen-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "2026.10 (TBC)",
+          "to": "11/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "2026.10 (TBC)",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-cheng-kung-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/10",
+          "to": "09/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-hong-kong",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 93,
+          "to": 95
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-hong-kong-polytechnic-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.91,
+          "to": 2.7
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-chinese-university-of-hong-kong",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "city-university-of-hong-kong",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tsinghua-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-hong-kong-university-of-science-and-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "04/12"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "09/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "baylor-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 76,
+          "to": 80
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "western-washington-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/01",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/01",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "washington-university-in-st-louis",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/21",
+          "to": "02/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "08/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "washington-and-jefferson-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 3.0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-washington",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-richmond",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/01",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pittsburgh",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/26",
+          "to": "03/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-wharton-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-arts-and-sciences-engineering-and-applied-science",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-oregon",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.5
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/15",
+          "to": "09/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/01",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-notre-dame",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-north-carolina-at-greensboro",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 80
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/07",
+          "to": "03/12"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/14",
+          "to": "03/19"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/20",
+          "to": "10/08"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/04",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-massachusetts-amherst",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-maryland",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.25
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-hawaii-at-manoa",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 61
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-california",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 83,
+          "to": 80
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-at-albany-state-university-of-new-york",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.5
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "03/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/01",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-texas-at-arlington",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.5
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-ohio-state-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "01/30",
+          "to": "02/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/01",
+          "to": "08/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "suffolk-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/25",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/25",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "stony-brook-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "randolph-macon-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "purdue-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "oregon-state-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "The earlier the better in March",
+          "to": "02/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "The earlier the better in October",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "old-dominion-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "10/10"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "northeastern-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "north-central-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 79
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "new-york-university-stern-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "michigan-state-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "linfield-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.15,
+          "to": 2.75
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "06/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "06/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "11/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "11/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "hobart-and-william-smith-colleges",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 84
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "georgia-institute-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "george-washington-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": 90
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/15",
+          "to": "03/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "03/19"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/09"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "george-mason-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/01",
+          "to": "03/29"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/21",
+          "to": "10/14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "emory-university-goizueta-business-school",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 2.5
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/03",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/18",
+          "to": "09/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/04",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "cornell-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "colgate-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/23",
+          "to": "08/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "case-western-reserve-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "02/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/01",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "",
+          "to": "09/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bernard-m-baruch-college-cuny",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/08",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "amherst-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/30",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-monterrey",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "10/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "cetys-universidad",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.8
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/31",
+          "to": "05/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-waterloo",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/15",
+          "to": "08/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba-asper-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "06/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 3.0
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-calgary",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "08/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/30",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "simon-fraser-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-all-other-faculties",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "03/20"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "09/20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "huron-university-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "brock-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/31",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "05/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-06T04:37:53.463257+00:00"
+  "generated_at": "2026-12-06T23:49:57.204347+00:00"
 }
