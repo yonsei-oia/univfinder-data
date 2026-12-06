@@ -1,0 +1,1323 @@
+{
+  "schema_version": 1,
+  "term": "27F",
+  "generated_at": "2026-12-06T04:37:54.426913+00:00",
+  "offerings": {
+    "aalborg-university": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "aalto-university-school-of-business": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "aalto-university-school-of-science-and-engineering": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "aarhus-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "adelaide-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "akita-international-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "american-university": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "amherst-college": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "aoyama-gakuin-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "arizona-state-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "autonomous-university-of-barcelona": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "baylor-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "beijing-normal-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "bernard-m-baruch-college-cuny": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "bocconi-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "bond-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "braunschweig-university-of-technology": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "brock-university": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "ca-foscari-university-of-venice": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "case-western-reserve-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "cetys-universidad": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "chalmers-university-of-technology": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "chuo-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "city-university-of-hong-kong": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "colgate-university": {
+      "round_status": "other_round",
+      "quota": null,
+      "term_note": ""
+    },
+    "cornell-university": {
+      "round_status": "open",
+      "quota": 7,
+      "term_note": ""
+    },
+    "curtin-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "deakin-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "doshisha-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "durham-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "ebs-university-for-business-and-law": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "emory-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "emory-university-goizueta-business-school": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "erasmus-university-rotterdam-erasmus-school-of-economics": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "erasmus-university-rotterdam-rotterdam-school-of-management": {
+      "round_status": "not_offered",
+      "quota": null,
+      "term_note": ""
+    },
+    "esce-ecole-superieure-du-commerce-exterieur": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "far-eastern-federal-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "free-university-of-berlin": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "fudan-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "ge3": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "george-mason-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "george-washington-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "georgia-institute-of-technology": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "ghent-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "griffith-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "heidelberg-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "hobart-and-william-smith-colleges": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "hosei-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "humboldt-university-of-berlin": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "huron-university-college": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "ie-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "inholland-university-faculty-of-business-finance-law": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "inholland-university-faculty-of-engineering-design-and-computing-edc": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "institut-d-etudes-politiques-de-paris": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "institut-national-des-sciences-appliquees-de-lyon": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "international-student-exchange-program-isep-us-and-multi": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "international-university-of-japan": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "isc-paris-school-of-management": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "kadir-has-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "katholieke-universiteit-leuven": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "kaunas-university-of-technology": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "keio-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "king-s-college-london": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "kingston-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "koc-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "kristianstad-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "kwansei-gakuin-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "kyoto-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "kyushu-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "la-trobe-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "leibniz-university-of-hannover": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "leiden-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "linfield-university": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "linnaeus-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "london-school-of-economics-and-political-science-lse": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": "Full-year exchange only (starting in Fall 2027)."
+    },
+    "louvain-school-of-management": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "ludwig-maximilians-university-munich": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "luiss-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "maastricht-university-faculty-of-arts-social-sciences": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "maastricht-university-school-of-business-economics": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "mcgill-university-all-other-faculties": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "mcgill-university-faculty-of-management": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "meiji-gakuin-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "mejiro-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "mercer-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "michigan-state-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "monash-university": {
+      "round_status": "open",
+      "quota": 10,
+      "term_note": ""
+    },
+    "montana-state-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "moscow-state-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "nagoya-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "nanjing-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "nanyang-technological-university": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "nanzan-university": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "national-cheng-kung-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "national-chengchi-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "national-sun-yat-sen-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "national-taiwan-normal-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "national-taiwan-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "national-tsing-hua-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "national-university-of-singapore": {
+      "round_status": "open",
+      "quota": 10,
+      "term_note": ""
+    },
+    "new-york-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "new-york-university-stern-school-of-business": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "nihon-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "north-central-college": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "northeastern-university": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "norwegian-school-of-economics-and-business-administration-nhh": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "oklahoma-state-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "old-dominion-university": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "oregon-state-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "paris-school-of-business": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "peking-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "pforzheim-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "public-university-of-navarre": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "purdue-university": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "queen-mary-university-of-london": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "radboud-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "randolph-macon-college": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "rikkyo-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "ritsumeikan-asia-pacific-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "ritsumeikan-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "rwth-aachen-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "saint-petersburg-state-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "sgh-warsaw-school-of-economics": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "simon-fraser-university": {
+      "round_status": "open",
+      "quota": 7,
+      "term_note": ""
+    },
+    "simon-fraser-university-beedie-school-of-business": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": "Places are shared with Simon Fraser University (university-wide)."
+    },
+    "singapore-management-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "singapore-university-of-technology-and-design": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "soas-university-of-london": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "sophia-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "sorbonne-university-faculty-of-letters": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "sorbonne-university-faculty-of-science-and-engineering": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "stockholm-school-of-economics": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "stony-brook-university": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "study-abroad-foundation-vsp-visiting-student-program": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "suffolk-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "syracuse-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "technical-university-of-munich": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "technological-university-dublin-faculty-of-business": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "temple-university": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "thammasat-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "the-chinese-university-of-hong-kong": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "the-chinese-university-of-hong-kong-shenzhen": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "the-hague-university-of-applied-sciences": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "the-hong-kong-polytechnic-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "the-hong-kong-university-of-science-and-technology": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "the-ohio-state-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "the-university-of-alabama": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "the-university-of-british-columbia": {
+      "round_status": "open",
+      "quota": 8,
+      "term_note": ""
+    },
+    "the-university-of-edinburgh": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "the-university-of-hong-kong": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "the-university-of-manchester": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "the-university-of-new-south-wales": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "the-university-of-nottingham": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "the-university-of-sydney": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "the-university-of-texas-at-arlington": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "the-university-of-texas-at-austin": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "the-university-of-tokyo": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "tilburg-university": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "tokyo-university-of-foreign-studies": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "towson-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "trinity-college-dublin": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "tsinghua-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "tunghai-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-amherst-college": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-barnard-college": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-dartmouth-college": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-frankfurt-goethe-university-faculty-of-linguistics-cultures-and-arts": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-leiden-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-swinburne-university-of-technology": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-the-university-of-hong-kong-faculty-of-arts": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-university-of-geneva": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-utrecht-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-waseda-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "uic-exclusive-wellesley-college": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "universidad-carlos-iii-de-madrid": {
+      "round_status": "open",
+      "quota": 10,
+      "term_note": ""
+    },
+    "universidad-de-monterrey": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "universidad-de-navarra": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "universidad-publica-de-navarra": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "universite-bordeaux-montaigne": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "universite-de-bordeaux": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "universite-paris-1-pantheon-sorbonne": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "universite-sorbonne-nouvelle-paris-3": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "universiti-malaya": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-at-albany-state-university-of-new-york": {
+      "round_status": "open",
+      "quota": 6,
+      "term_note": ""
+    },
+    "university-college-maastricht": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "university-of-aberdeen": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-alberta": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-amsterdam": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-auckland": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-basel": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-bath": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-birmingham": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-bologna": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-bristol": {
+      "round_status": "open",
+      "quota": 7,
+      "term_note": ""
+    },
+    "university-of-calgary": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-california": {
+      "round_status": "open",
+      "quota": 250,
+      "term_note": ""
+    },
+    "university-of-connecticut": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-copenhagen": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-eastern-finland": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-erfurt": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-exeter": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-florida": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-geneva": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-georgia": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-glasgow": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-gothenburg": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-groningen": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-hamburg": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-hawaii-at-manoa": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-helsinki": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-hertfordshire": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-illinois-at-urbana-champaign": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-jyvaskyla": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "university-of-lausanne": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-leeds": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-liverpool": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-manitoba": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-manitoba-asper-school-of-business": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-maryland": {
+      "round_status": "open",
+      "quota": 10,
+      "term_note": ""
+    },
+    "university-of-massachusetts-amherst": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "university-of-miami": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-michigan": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-montreal": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "university-of-north-carolina-at-chapel-hill": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-north-carolina-at-greensboro": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-notre-dame": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-oregon": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-oslo": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "university-of-otago": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-padua": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-pennsylvania-arts-and-sciences-engineering-and-applied-science": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "university-of-pennsylvania-wharton-school-of-business": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "university-of-pittsburgh": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-queensland": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-richmond": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-rochester": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-sheffield": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-south-florida": {
+      "round_status": "open",
+      "quota": 8,
+      "term_note": ""
+    },
+    "university-of-the-ryukyus": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-tubingen": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-utah": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "university-of-vienna": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-waikato": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "university-of-washington": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "university-of-waterloo": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
+    "university-of-western-australia": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-wisconsin-madison": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "university-of-york": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "university-of-zurich": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "uppsala-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "vienna-university-of-economics-and-business": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "vinuniversity": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "vrije-university-amsterdam": {
+      "round_status": "open",
+      "quota": 5,
+      "term_note": ""
+    },
+    "waseda-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "washington-and-jefferson-college": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
+    "washington-college": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "washington-university-in-st-louis": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "western-washington-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "william-and-mary": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "yokohama-national-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "zhejiang-normal-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    },
+    "zhejiang-university": {
+      "round_status": "tbd",
+      "quota": null,
+      "term_note": ""
+    }
+  },
+  "missing": []
+}
