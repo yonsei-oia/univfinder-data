@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-06T23:49:58.514830+00:00",
+  "generated_at": "2026-12-08T05:57:35.594579+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -149,7 +149,7 @@
       "term_note": ""
     },
     "durham-university": {
-      "round_status": "tbd",
+      "round_status": "not_offered",
       "quota": null,
       "term_note": ""
     },
@@ -170,7 +170,7 @@
     },
     "erasmus-university-rotterdam-erasmus-school-of-economics": {
       "round_status": "open",
-      "quota": 2,
+      "quota": 3,
       "term_note": ""
     },
     "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication": {
@@ -179,18 +179,18 @@
       "term_note": ""
     },
     "erasmus-university-rotterdam-rotterdam-school-of-management": {
-      "round_status": "not_offered",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "esce-ecole-superieure-du-commerce-exterieur": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "far-eastern-federal-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "free-university-of-berlin": {
@@ -224,8 +224,8 @@
       "term_note": ""
     },
     "ghent-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "griffith-university": {
@@ -259,8 +259,8 @@
       "term_note": ""
     },
     "ie-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "inholland-university-faculty-of-business-finance-law": {
@@ -274,8 +274,8 @@
       "term_note": ""
     },
     "institut-d-etudes-politiques-de-paris": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "institut-national-des-sciences-appliquees-de-lyon": {
@@ -284,8 +284,8 @@
       "term_note": ""
     },
     "international-student-exchange-program-isep-us-and-multi": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "international-university-of-japan": {
@@ -449,7 +449,7 @@
       "term_note": ""
     },
     "moscow-state-university": {
-      "round_status": "tbd",
+      "round_status": "not_offered",
       "quota": null,
       "term_note": ""
     },
@@ -614,7 +614,7 @@
       "term_note": ""
     },
     "saint-petersburg-state-university": {
-      "round_status": "tbd",
+      "round_status": "not_offered",
       "quota": null,
       "term_note": ""
     },
@@ -824,28 +824,28 @@
       "term_note": ""
     },
     "uic-exclusive-amherst-college": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "uic-exclusive-barnard-college": {
-      "round_status": "tbd",
+      "round_status": "other_round",
       "quota": null,
       "term_note": ""
     },
     "uic-exclusive-dartmouth-college": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "uic-exclusive-frankfurt-goethe-university-faculty-of-linguistics-cultures-and-arts": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "uic-exclusive-leiden-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "uic-exclusive-swinburne-university-of-technology": {
@@ -854,28 +854,28 @@
       "term_note": ""
     },
     "uic-exclusive-the-university-of-hong-kong-faculty-of-arts": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "uic-exclusive-university-of-geneva": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "uic-exclusive-utrecht-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "uic-exclusive-waseda-university": {
-      "round_status": "tbd",
-      "quota": null,
-      "term_note": ""
+      "round_status": "open",
+      "quota": 1,
+      "term_note": "For Fall 2027, UIC nominates one student for a full academic year. The Waseda SILS application deadline is February 22, 2027, at 4:00 p.m. Japan Standard Time."
     },
     "uic-exclusive-wellesley-college": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "universidad-carlos-iii-de-madrid": {
@@ -959,13 +959,13 @@
       "term_note": ""
     },
     "university-of-bath": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "university-of-birmingham": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-bologna": {
@@ -994,8 +994,8 @@
       "term_note": ""
     },
     "university-of-copenhagen": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 5,
       "term_note": ""
     },
     "university-of-eastern-finland": {
@@ -1009,7 +1009,7 @@
       "term_note": ""
     },
     "university-of-exeter": {
-      "round_status": "tbd",
+      "round_status": "not_offered",
       "quota": null,
       "term_note": ""
     },
@@ -1019,8 +1019,8 @@
       "term_note": ""
     },
     "university-of-geneva": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-georgia": {
@@ -1029,8 +1029,8 @@
       "term_note": ""
     },
     "university-of-glasgow": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-gothenburg": {
@@ -1084,8 +1084,8 @@
       "term_note": ""
     },
     "university-of-liverpool": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "university-of-manitoba": {
@@ -1214,8 +1214,8 @@
       "term_note": ""
     },
     "university-of-vienna": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-waikato": {
@@ -1309,7 +1309,7 @@
       "term_note": ""
     },
     "zhejiang-normal-university": {
-      "round_status": "tbd",
+      "round_status": "not_offered",
       "quota": null,
       "term_note": ""
     },

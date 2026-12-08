@@ -4211,7 +4211,708 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "uic-exclusive-barnard-college",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "We don't require any tests. We recommend the students to have English level B2.",
+          "to": "공식 어학 성적 불요 (English B2 수준)\nNo official language test score required (English B2 level)"
+        },
+        {
+          "field": "scholarship",
+          "from": "Y",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ca-foscari-university-of-venice",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "A proof of B2 level English language proficiency is required for enrolment. Students willing to attend courses taught in Italian, should also prove a B2 level Italian language proficiency."
+        },
+        {
+          "field": "available_areas",
+          "from": "* Course Catalogue: https://www.unive.it/data/9639/\n* students are free to select the courses from all Departments, EXCEPT for the ones listed in the 'Restricted study area'\n* Students can also select courses offered by the Venice International University - VIU: each course is taught in English and provides  6 ECTS: https://www.univiu.org/",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Course restriction: https://www.unive.it/pag/fileadmin/user_upload/ateneo/internazionale/documenti/destinazione_cafoscari/Guidelines_Course_Catalogue_23-24.pdf \n• PHD courses\n• “Minor” courses\n• Collegio Internazionale courses (Centro di Eccellenza)\n• courses providing 0 credits\n• “interateneo” courses (i.e. held in other universities)\n• courses from the BA Digital Management\n• courses from the BA Linguistic and Cultural Mediation (Mediazione Linguistica Culturale)\n• Foundation Year courses\n• Vocational masters’ courses (Master di Ie II livello)\n• CM0609 FIS/07 Experimental Biophysics\n• CM0610 ING-INF/06 Foundations of information theory and computational neurosciences\n• CM0611 BIO/09 Integrative Neurophysiology",
+          "to": "Incoming exchange students are free to select all the courses from the course catalogue, except for:\n• PHD courses\n• “Minor” courses\n• Collegio Internazionale courses (Centro\ndi Eccellenza)\n• courses providing 0 credits\n• “interateneo” courses (i.e. held in other universities - except for BA Degree Programme Ancient Civilization for Contemporary World, which is now open to international students starting from the Academic Year 2025/2026)\n• courses from the BA Digital Management\n• courses from the BA Linguistic and Cultural Mediation (Mediazione Linguistica Culturale)\n• Foundation Year courses\n• Vocational masters’ courses (Master di I e II livello)\n• CM0609 FIS/07 Experimental Biophysics\n• CM0610 ING-INF/06 Foundations of information theory and computational neurosciences\n• CM0611 BIO/09 Integrative Neurophysiology\n• EM1611 Critical management studies\n• EM1612 Financial intermediation for innovation and growth Financial management\n• EM1724 Management and organisational history\n• EM1722 Organization Studies\n• EM1613 Financial reporting\n• EM1721 Strategies beyond profit\n• EM1723 Technology and innovation management"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Courses from the BA Digital Management, the BA Linguistic and Cultural Mediation and the Collegio Internazionale are not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bocconi-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Undergraduate students can access undergraduate courses only.",
+          "to": ""
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/07",
+          "to": "05/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/20",
+          "to": "05/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/07",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/20",
+          "to": "10/15"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Undergraduate students may take undergraduate courses only.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-waseda-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "Thu Sep 24 2026 00:00:00 GMT+0900 (한국 표준시)",
+          "to": ""
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "Sat Oct 24 2026 00:00:00 GMT+0900 (한국 표준시)",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ie-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "TOEFL 100 (iBT) IELTS 7\nCAE (C1) / CPE (C2) Duolingo 130 pts\n\nNative speakers do not need to submit test scores.\nStudents will need to provide a valid passport from an\nEnglish-speaking country during application.\n**Students whose degree programs are entirely taught in\nEnglish do not need to submit test scores. In the\nnomination excel, coordinators must confirm that English\nis the medium of instruction at their home institution and\nconsequently have sufficient proficiency in English to study\nat IEU.",
+          "to": "TOEFL iBT 100, IELTS 7, CAE (C1) / CPE (C2) Duolingo 130 pts"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/10",
+          "to": "03/26"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/31",
+          "to": "09/10"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.0
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Students are nominated to one bachelor programme (at least 60% of credits there); Architectural Studies courses are open only to architecture students.",
+          "to": "Please refer to the attached factsheet"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "autonomous-university-of-barcelona",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 87,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Faculty of Economics and Business and Faculty of Political Science and Sociology: Minimum level of B2 of the language of instruction of the subjects selected by the student, Faculty of Psychology: Minimum level of B1 in Spanish to enroll in any subjects. No subjects in English are offered.",
+          "to": "Check the specific language requirements at each faculty or school."
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Only Faculty of Psychology, Faculty of Translation, Faculty of Education, Faculty of Biosciences, Faculty of Business and Economics, School of Engineering, Tourism and Hotel Management, Escola Fundació Universitat Autònoma de Barcelona-Formació, Faculty of Arts and Humanities, Faculty of Sciences, Faculty of Law available, as per the agreeement"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Only Faculty of Psychology, Faculty of Translation, Faculty of Education, Faculty of Biosciences, Faculty of Business and Economics, School of Engineering, Tourism and Hotel Management, Escola Fundació Universitat Autònoma de Barcelona-Formació, Faculty of Arts and Humanities, Faculty of Sciences, Faculty of Law available, as per the agreeement",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only faculties listed in the Yonsei agreement are open, and nominees need a matching academic background.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-engineering-design-and-computing-edc",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "B2 CEFR level, no documents required.",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-business-finance-law",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We require the CEFR B2 level, which is upper intermediate. You do not need to do a test, your university needs to check this and we trust the opinion of your university.",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-rotterdam-school-of-management",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "• TOEFL (iBT) score of 80+: minimum sub score or 18 for reading & listening, 20 for speaking and 21 for writing\n• IELTS 65: minimum sub score of 6 0 for reading, listening, speaking, and writing\n• TOEIC 800+ for listening & reading AND 320+ for speaking & writing Both need to be presentedl\n• CEFR level B2\n• Cambridge FCE/CAE/CPE/BEC Higher 170: minimum sub score of 170 for reading, listening, speaking & writing\n• Another English language certificate of a comparable level with comparable (sub)scores\n\nNOTE: we do not accept language statements from universities anymore, unless it is a statement that the entire programme is taught in English",
+          "to": "minimum sub score or 18 for reading & listening, 20 for speaking and 21 for writing"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "[학부생/Undergraduates]\nUndergraduate students from our partner schools participate in our bachelor exchange programme and moreover in courses from our three-year BSc International Business Administration (IBA) programme. All courses are taught in English and the curriculum offers a broad approach and options for differentiation in the third bachelor year, covering all functional areas of business.\n\n[대학원생/Graduates]\nOpen to exchange students are the following master programmes: Accounting & Financial Management, Business Information Management, Finance & Investments, Global Business & Sustainability, People, Organisations & Change, Management of Innovation, Marketing Management, Strategic Entrepreneurship, Strategic Management, Supply Chain Management."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "https://www.eur.nl/en/eshcc/education/incoming-exchange/preparation/application-and-requirements"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Students need to take at least 50% of the courses within the department of registration (History, Arts & Culture Studies or Media & Communication). The remaining courses can be taken at the other departments within the School, or (to a limited extent) at ESSB, RSM of ESPhil. Please find more information on our available courses on our website:\nhttps://www.eur.nl/en/eshcc/education/incoming-exchange\n* The BA courses in Media & Communication are provided in all semesters. However, MA courses are offered in the Fall semester and only Term 3 of the Spring Semester, but not Term 4 (only Feeling Orange is offered in Term 4).",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Medicine, Law and Economics",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "At least half of your courses must be in your ESHCC host department; Medicine, Law and Economics are not open.",
+          "to": "at least 50% of their total number of courses within their host department (i.e. Arts & Culture Studies, History, or Communication & Media)."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-economics",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "22 in all components"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "humboldt-university-of-berlin",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Applicants (non-native speakers) who plan to participate\nin English speaking courses only, are required to prove their\nlanguage skills by: TOEFL: minimum 80, IELTS: minimum 6.0.",
+          "to": "minimum of 20 in each section"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "German language requirements (for students who attend courses taught in German): \nThe minimum required level of German language skills\nis B2 of the Common European Framework of Reference\nfor Languages and can be proven by submitting a\nGoethe-Zertifikat, DSH or TestDaF.\nAlternatively students can do an online language placement\ntest (C-Test); required score: 60 points. If students fail to\nachieve the required score, they have the option to enroll\nin an Intensive Language Course (500 €) prior to the start\nof the semester.",
+          "to": "The required level of German language skills is B2 of the Common European Framework of Reference for Languages and can be proven by submitting a Goethe-Zertifikat B2/C1, DSH or TestDaF.\nAlternatively students can do an online language placement test (C-Test); required score: 60 points. If students fail to achieve the required score, they have the option to enroll in an Intensive Language Course (550 €) prior to the start of the semester. To apply for that Course the result of the C-Test requires a minimum score of 45 points."
+        },
+        {
+          "field": "available_areas",
+          "from": "see fact sheet",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "see fact sheet",
+          "to": "Medicine / M.A. Global History / M.A. Global Studies\n*Further restrictions may apply to: Law / B.A. History / B.Sc. Computer Science / M.A. Mind and Brain"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine is not open to exchange students; Law, History and Computer Science may have restrictions, and undergraduates may take courses at no more than two institutes.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "heidelberg-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Recommended minimum language requirements: CEFR English level B1 or German level B2, or equivalent, no proof required.",
+          "to": "CEFR English B1 or equivalent"
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "CEFR German B2"
+        },
+        {
+          "field": "available_areas",
+          "from": "All exchange students at Heidelberg are not limited to select courses from their own department. They can study across disciplines and choose relevant courses they are interested in from other departments. Attendance for some courses is limited due to required prerequisites or a limited number of participants. For these courses, students require the professor's approval and agreement.",
+          "to": "The University offers a very wide spectrum of academic disciplines in the Humanities, the Social Sciences, the Natural Sciences and Life Sciences, including Medicine."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine and Dentistry are not open to exchange students; some Biosciences and Law courses have extra restrictions.",
+          "to": "Courses in Medicine or Dentistry are generally not available to exchange students. Additional restrictions may apply for some courses in the Biosciences and in Law."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "free-university-of-berlin",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "There is a very limited number of classes in English, and they are not always offered regularly. Almost all subjects at undergraduate level are taught in German. Please note that subjects taught in English outside the Departments of English and North American Studies are very limited in number. Students must have an English language level of C1 to attend courses at the John F. Kennedy Institute for North American Studies. Availability may vary and cannot be guaranteed.",
+          "to": "If students are studying in English, we require English language skills equivalent to the B2 level of CEFR (Common European Framework of Reference for Languages) for those wishing to study the humanities and social sciences and B1 for those wishing to study the natural sciences."
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": "B1"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: German Level B2 for the humanities and the social science departments and Level B1 for the natural sciences. Home university language certificates are accepted.",
+          "to": "We do not require a proof of your German language skills, but we recommend students to be proficient in German at level B1 of CEFR for natural sciences and B2 of CEFR for humanities and social sciences."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "With few exceptions, all undergraduate degree programs are open to exchange students.\nMaster’s degree programs\nPhD program\nSpecial classes for exchange students\nModules\nStudy & Exam regulations\nCourse catalogue\nCourse Registration\nEnrollment in the following courses is subject to availability of lab classes and to prior approval by the institute/department: biochemistry, bioinformatics, and biology. Restrictions apply in pharmacy, law, business administration, and economics.\nThe Law Department prefers direct exchange students from institutions who also accept law students. There are only very few places available for students from other exchange programs.\nThe School of Business and Economics requires excellent German language skills (B2 level or above) for classes taught in German. There is a very limited number of classes in English, and they are not always offered regularly.\nPlease note that Human Medicine and Veterinary Medicine are NOT open to exchange students.\nFreie Universität Berlin offers a range number of master’s degree programs. The following programs are open for postgraduate exchange students without restriction: modern German literature, philosophy, and political science.\nAll other master’s degree programs are restricted and need prior approval from the institute/department.",
+          "to": "The departments of Human Medicine, Veterinary Medicine, and Pharmacy are NOT open to exchange students. Enrollment in biochemistry, bioinformatics, and biology courses is subject to availability of lab classes and prior approval by the institute/department. Restrictions also apply in the Department of Law and the School of Business and Economics."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Human Medicine, Veterinary Medicine and Pharmacy are not open to exchange students; Law, Business and Economics, and lab-based biology subjects have extra restrictions.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ebs-university-for-business-and-law",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "EBS Business School"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to business courses; EBS Law School is not open.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "braunschweig-university-of-technology",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "There is no TOEFL requirement. We request a language proficiency of B2 in English or German. Please be aware that our main language of instruction is German, but we provide a large number of courses taught in English as well.",
+          "to": "a minimum of 20 in each section"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: Minimum B1/B2 level of German is expected to successfully study in Braunschweig. German certificates issued by home university are accepted.",
+          "to": "CEFR B2 level for German"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Course catalog: https://connect.tu-braunschweig.de/qisserver/pages/cm/exa/coursecatalog/showCourseCatalog.xhtml?_flowId=showCourseCatalog-flow&_flowExecutionKey=e1s1\n\nCourses taught in English can be found at \"Special catalogues\" > \"Courses taught in English\""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "None",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-d-etudes-politiques-de-paris",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "IELTS 6.5, TOEFL/TOEFL IBT Home\nEdition 100, Duolingo English Test 130.",
+          "to": "https://www.sciencespo.fr/en/academics/exchange-programme/language-requirements-accepted-language-tests/"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French language requirements - minimum scores required:\nUndergraduate studies: TCF 400 or DELF/DALF B2.\nGraduate studies: TCF 500 or DELF/DALF C1.",
+          "to": ""
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "10/06"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/09",
+          "to": "10/08"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Graduate exchange students are attached to one Master's programme and restricted to its classes.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-science-and-engineering",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Exchange students need either an official language test certificate or a certificate from an English language teacher/professor stating that the student has sufficient language skills to study in English in their subject area (minimum B2 in CEFR level).",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Exchange students need either an official language test certificate or a certificate from an English language teacher/ professor stating that the student has sufficient language skills to study in English in their subject area (minimum B2 in CEFR level). Only students, whose mother tongue is English or who study in English-medium programme in a university in Australia, Canada, Hong Kong, Ireland, Singapore, the UK, or in USA, are exempted from providing a language certificate."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "At least 2/3 of the courses should be selected from one school. The remaining 1/3 can be taken from other Schools of Technology in Aalto University, as long as the prerequisites are met. Exchange students are not allowed to take courses from the School of Arts, Design and Architecture or the School of Business,",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to the Aalto schools of technology; Arts, Design and Architecture and Business courses are not open.",
+          "to": "Exchange is limited to the Aalto Schools of Science and Engineering; Arts, Design and Architecture and Business courses are not open."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-business",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.58,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 92,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "No official language test required, but students should be able to fluently communicate in English both in writing and speaking. Level should corresbond to 92 in TOEFL",
+          "to": "공식 어학 성적 불요(영어 TOEFL 92 수준)\nNo official language test score required (English: TOEFL 92 or above)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aarhus-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 83,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Most faculties do not have an English language requirement. Read more here: \nhttps://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements",
+          "to": "It depends on the Faculty - plase read more here: https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/course-information-restrictions",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalborg-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Students are exempt from uploading an English test if: They hold an English-taught qualifying upper secondary school diploma, Bachelor’s degree, or Master’s degree from: The USA, Canada, Australia, New Zealand, UK, Ireland or if they hold a diploma from a 100% English-taught Bachelor´s programme from an AAU partner university, or is currently enrolled in a 100% English-taught Bachelor’s program or Master’s programme at an AAU partner university. Please find the full language requirements at AAU.dk: https://www.en.aau.dk/education/apply/exchange#language-requirements"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-06T23:49:57.204347+00:00"
+  "generated_at": "2026-12-08T05:57:34.181457+00:00"
 }
