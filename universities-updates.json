@@ -4912,7 +4912,241 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "isc-paris-school-of-management",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "[For French program applicants only]: A home university letter certifying his/her [French] proficiency in B2 level can be accepted for students taking courses in [French].",
+          "to": "DELF minimum B2"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kingston-university",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.95,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "R: 18, L: 17, S: 20, W: 17"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Kingston School of Art\nBusiness and Social Sciences\nEngineering, Computing and the Environment\nHealth, Science, Social Care and Education"
+        },
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "king-s-college-london",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.3,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "(IMPORTANT) The level of English language is course-dependent. Please see https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements#section-6\n(subscores: R23 L23 S23 W25)",
+          "to": "minimum of 27 in writing and 25 in each of the other skills"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only modules in the Study Abroad catalogue are open; Psychology modules are for full-year students, and English, Film, History, Informatics and Law modules give priority to majors.",
+          "to": "Only modules that are listed on the Study Abroad Module Catalogue are available to Study Abroad students (and not all modules at King's College London are open to Study Abroad students!)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kristianstad-university",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Business Administration and HRM\nEngineering and Computer Science\nFood and Meal Science/Biology\nHumanities\nPreschool courses\nPrimary Education courses\n\nPlease also check attached factsheet for courses."
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "international-student-exchange-program-isep-us-and-multi",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kaunas-university-of-technology",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Any document proving that the level of English is not lower than B2 according to CEFR.",
+          "to": "CEFR B2"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-national-des-sciences-appliquees-de-lyon",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Equivalent to B1",
+          "to": "B1 level of French/English"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French B1 minimum",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "None. Courses available in this website: https://exchange-student.insa-lyon.fr/",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "katholieke-universiteit-leuven",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We ask students to upload a language proficiency certificate in English which should be equal to B2 common the European language framework for bachelor, C1 for master level. A certificate from the home university is also accepted.",
+          "to": "min. subscores 20 on all sections\n\nProficiency in English is required. Students must be able to understand, speak, read and write both general and academic English fluently. Please provide proof of level B2(bachelor/undergraduate) or C1(master/graduate)."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Dutch: CEFR B2"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Faculty of Economics and Business Administration\n\n* Students must choose 1 campus among Campus Brussels/Leuven/Antwerp. \n- Antwerp campus has management and business courses on bachelor & Master level. Courses on the bachelor level only available in the first semester (for example: finance, accounting and harbour logistics). Groups tend to be small and teach hands-on.\n- Brussels campus has a strong focus on business administration and management (both bachelor and master entirely in English with additional minors).\n- Leuven campus has a smaller offer for bachelor students but has a large offer for master students with many interesting courses in economics, business economics and business engineering. Students who want to study on the Leuven campus need to be strong in Mathematics & statistics as courses tend to be very analytical. \n\nStudents are allowed to take maximum 6 ECTS at another campus then their main campus",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Students selected at the faculty of Economics & Business, need to take the majority of the courses at this faculty, however they are allowed to take maximum 2 courses from another faculty, but only after approval from the student advisor at the faculty of Economics & Business who'll contact the coordinator at the other faculty.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to the Faculty of Economics and Business (Antwerp, Brussels or Leuven campus); at most two courses may be taken at another faculty with approval.",
+          "to": "Exchange is limited to the Faculty of Economics and Business (Antwerp, Brussels or Leuven campus)"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-08T05:57:34.181457+00:00"
+  "generated_at": "2026-12-09T03:09:06.021965+00:00"
 }

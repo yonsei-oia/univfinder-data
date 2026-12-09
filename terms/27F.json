@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-08T05:57:35.594579+00:00",
+  "generated_at": "2026-12-09T03:09:07.293514+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -280,7 +280,7 @@
     },
     "institut-national-des-sciences-appliquees-de-lyon": {
       "round_status": "open",
-      "quota": 3,
+      "quota": 4,
       "term_note": ""
     },
     "international-student-exchange-program-isep-us-and-multi": {
@@ -294,8 +294,8 @@
       "term_note": ""
     },
     "isc-paris-school-of-management": {
-      "round_status": "open",
-      "quota": 2,
+      "round_status": "not_offered",
+      "quota": 4,
       "term_note": ""
     },
     "kadir-has-university": {
@@ -609,8 +609,8 @@
       "term_note": ""
     },
     "rwth-aachen-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "saint-petersburg-state-university": {
@@ -619,8 +619,8 @@
       "term_note": ""
     },
     "sgh-warsaw-school-of-economics": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "simon-fraser-university": {
@@ -689,13 +689,13 @@
       "term_note": ""
     },
     "technical-university-of-munich": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 7,
       "term_note": ""
     },
     "technological-university-dublin-faculty-of-business": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "temple-university": {
