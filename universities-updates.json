@@ -5750,7 +5750,262 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "queen-mary-university-of-london",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/",
+          "to": "21 in Writing, 19 in Reading, 18 in Listening and 21 in Speaking\n\nhttps://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Law, Medicine and Dentistry",
+          "to": "Law, Medicine, and Dentistry"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Law, Medicine and Dentistry are not open to exchange students; at least half of modules must come from the nominating school.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "radboud-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Other tests are also permitted. See the following page for more information: https://www.ru.nl/en/education/application-and-admission/language-requirements/english-language-requirements/minimum-test-scores-exchange-students",
+          "to": "https://www.ru.nl/en/education/application-and-admission/language-requirements/english-language-requirements-for-exchange-students"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "*Faculty of Arts\n\n*Faculty of Law: To qualify as an advanced exchange student, students must be in the final year of their bachelor’s or in their master’s programme in Law and have at least earned 160 ECTS in law courses. As an exchange student of the Law faculty, you may also take a maximum of two courses at other faculties (in consultation).\n\n*Faculty of Medical Sciences\n\n*Faculty of Science: Both our Bachelor's programmes Mathematics and Physics & Astronomy are mostly taught in Dutch. Therefore, only a limited offer of English taught courses are available for exchange students. The Master's specialisations for both study directions are fully English taught.\n\n*Faculty of Social Sciences\n\n*Nijmegan School of Management: Please note that in order to take courses in the Nijmegen School of Management, students must have previously obtained at least 60 ECTS (or equivalent) of courses at their home university within the study program that they choose. Bachelor students are not allowed to take courses at master level. A relevant Bachelor’s diploma is one of the mandatory prerequisites for our master courses.\n\n*Faculty of Philosophy, Theology and Religious Studies"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "All faculties welcome exchange students, please refer to (https://www.ru.nl/en/education/more-education-and-training/courses-for-exchange-students/exchange-courses-and-contact-information) to see any requirements. Incoming students have no minimum ECTS except for students who want to take Law or Management courses. They need to demonstrate that they have obtained 60 ECTS (or equivalent) of Law or Management courses at their home university.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Law and Management courses require prior study in that field at the home university.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "maastricht-university-school-of-business-economics",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "<Language Requirements>\n• Our educational system - Problem Based Learning (PBL) - requires you to actively take part in the tutorial meetings. The PBL method is explicitly student-centred rather than teacher-centred, and the students are expected to take the initiative. Speaking up and actively taking part in discussions is a crucial part of the system and this will also influence your final grades. Therefore, it is extremely important that you have an excellent knowledge of both written and spoken English.",
+          "to": "All courses are taught in English. To successfully complete courses, an advanced level of English is required of all exchange students. Although we do not ask proof of language proficiency, we strongly advise to have a level of proficiency comparable to level B2 of the Common European Framework of Reference. Our Problem-Based Learning (PBL) approach requires to actively engage with the subject matter in the tutorials. To be able to participate in UM’s teaching method it is essential to master an advanced level of both written and spoken English."
+        },
+        {
+          "field": "available_areas",
+          "from": "Students can apply for Business and Economics major only.\nhttps://www.maastrichtuniversity.nl/education/exchange/sbe#incoming",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Only students majoring in Business and Economics can apply.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only Economics or Business majors (or related) can apply, and courses are at the School of Business and Economics.",
+          "to": "Exchange is limited to courses in the School of Business and Economics."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "maastricht-university-faculty-of-arts-social-sciences",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "If English is not your native language, you are therefore required to submit a proof of English language proficiency. We recommend the following minimum level: TOEFL iBT 80, IELTS 6.0, or CEF level B2.",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Faculty of Arts and Social Sciences",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "luiss-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "A B2 level of proficiency is required, though students will not be need to provide Luiss with any proof of language as we trust Yonsei's selection.",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Italian B2 level"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "-",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "rwth-aachen-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "scholarship",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "pforzheim-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "TOEFL CBT >235, TOEFL ITP >570, IELTS min. 6.5, DTE min. 110",
+          "to": "https://www.hs-pforzheim.de/en/international/studying_in_pforzheim/exchange_students/language_requirements"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "German, French, Spanish: All B2"
+        },
+        {
+          "field": "available_areas",
+          "from": "More information on financial support: https://www.hs-pforzheim.de/en/international/studying_in_pforzheim/exchange_students/financial_support_and_scholarships",
+          "to": ""
+        },
+        {
+          "field": "scholarship",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is through the Business School; applicants need one year of Accounting, Business Administration or Economics plus Calculus and Statistics.",
+          "to": "Exchange students should have successfully completed at least one full year of study in Accounting, Business Administration or Economics at their home university. All incoming exchange students are expected to have passed courses in Analysis / Calculus and Introductory Statistics."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ludwig-maximilians-university-munich",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "minimum range: 72-95; Some of our departements require English skills on a C1-level (95/120)\nFor further details, see our website: \nhttps://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/erasmus-and-lmuexchange/how-to-apply/",
+          "to": "www.lmu.de/international/incoming/language"
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "exchange students can't take courses in medicine, veterinary medicine or pharmacy",
+          "to": "의학·수의학·약학 수강 불가\nMedicine, veterinary medicine, and pharmacy"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine, Veterinary Medicine and Pharmacy are not open to exchange students; at least 60% of courses must be in the major or minor.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leibniz-university-of-hannover",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "This must be official proof of language proficiency (e.g., TOEFL, Goethe Institute). Self-tests such as Duolingo are not accepted. If you do not have current proof of language proficiency, a certificate from your home university is sufficient (official document, not an email).",
+          "to": "This must be official proof of language proficiency (e.g., TOEFL, Goethe Institute). Self-tests such as Duolingo are not accepted."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "louvain-school-of-management",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "B1 in French",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.uclouvain.be/en/faculties/lsm/apply-to-lsm",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.uclouvain.be/en/faculties/lsm/courses-exams",
+          "to": ""
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-10T01:54:03.621371+00:00"
+  "generated_at": "2026-12-10T07:17:50.590223+00:00"
 }
