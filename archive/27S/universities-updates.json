@@ -1,0 +1,5152 @@
+{
+  "schema_version": 1,
+  "updates": [
+    {
+      "slug": "university-of-padua",
+      "date": "2026-06-15",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-the-university-of-hong-kong-faculty-of-arts",
+      "date": "2026-06-22",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "Faculty of Arts\n https://aal.hku.hk/studyabroad/support.php?pid=4&type=incoming",
+          "to": "Faculty of Arts\nhttps://arts.hku.hk/current-students/undergraduate/incoming-exchange/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-dartmouth-college",
+      "date": "2026-06-22",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/26"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-barnard-college",
+      "date": "2026-06-22",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": 105
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-barnard-college",
+      "date": "2026-06-24",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "You will not register for courses until you arrive on campus in January. Courses which VISP students are eligible to take while at Barnard include:\nCourses designated BC, UN, C, R, V, and W\nCourses numbered from 1000 through 4999\nStudents may not register for more than two Business courses\nPlease note that you are welcome to search for courses(http://www.columbia.edu/cu/bulletin/uwb/) but you should plan to work closely with your academic advisor during Orientation to put together an appropriate program."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Business / Engineering",
+          "to": "classes in Journalism, Law, Engineering (except for \"The Art of Engineering\")\nundergraduate students may not enroll in graduate school courses."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-swinburne-university-of-technology",
+      "date": "2026-06-24",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "https://www.swinburne.edu.au/courses/",
+          "to": "Swinburne University of Technology offers exchange students access to its full range of undergraduate and postgraduate courses. Students can take 3 or 4 units (37.5 to 50 credit points) per semester across multiple study areas, provided they meet the specific prerequisites for the course.\nhttps://www.swinburne.edu.au/courses/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-wellesley-college",
+      "date": "2026-06-24",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "https://catalog.wellesley.edu/landing.php"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-dartmouth-college",
+      "date": "2026-06-24",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Exchange students may register for undergraduate courses in any department. Students take three classes per term. \nhttps://dartmouth.smartcatalogiq.com/en/current/orc/departments-programs-undergraduate/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-nottingham",
+      "date": "2026-06-24",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 8,
+          "to": 2
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-geneva",
+      "date": "2026-06-24",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 1,
+          "to": 2
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-arts-and-sciences-engineering-and-applied-science",
+      "date": "2026-06-26",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-navarra",
+      "date": "2026-06-30",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Engineering · Humanities · Education field only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-d-etudes-politiques-de-paris",
+      "date": "2026-06-30",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_undergrad",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-swinburne-university-of-technology",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "※ Australian universities may accept standard TOEFL iBT scores for admission purposes; however, English language requirements for an Australian Student Visa are separately determined by the Australian Department of Home Affairs (DHA).\n\nAs the final decision on visa eligibility follows DHA requirements, students without a TOEFL iBT Australia score may face difficulties in obtaining a Student Visa."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-navarra",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "Spanish B2",
+          "to": "Spanish B2 required for Spanish-taught courses, to be demonstrated during the admission process. To take Spanish language courses, you must have taken the placement test and be enrolled in the correct level."
+        },
+        {
+          "field": "available_areas",
+          "from": "Engineering · Humanities · Education field only",
+          "to": "Engineering · Humanities · Education field only - You may take courses from other schools if available."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "study-abroad-foundation-vsp-visiting-student-program",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Requirements may differ by university. Students can look at the requirements of hosting universities at: https://iesabroad.ent.box.com/s/dubm70obgnnj0m2wznicqd2ubczxjxrx",
+          "to": "Requirements may differ by university. Students can look at the requirements of hosting universities at: https://iesabroad.ent.box.com/s/kebqf6wvn3qywrp7zu7shuqorrnfqdr8"
+        },
+        {
+          "field": "available_areas",
+          "from": "Students can look at the requirements of hosting universities at https://iesabroad.ent.box.com/s/s1iag4rmiyutls7shzgnjit1darhtroz\nRequirements may differ by university.",
+          "to": "Students can look at the requirements of hosting universities at https://iesabroad.ent.box.com/s/kebqf6wvn3qywrp7zu7shuqorrnfqdr8\nRequirements may differ by university."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Students can look at the requirements of hosting universities at https://iesabroad.ent.box.com/s/s1iag4rmiyutls7shzgnjit1darhtroz\nRequirements may differ by university.",
+          "to": "Students can look at the requirements of hosting universities at https://iesabroad.ent.box.com/s/kebqf6wvn3qywrp7zu7shuqorrnfqdr8\nRequirements may differ by university."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-richmond",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 8,
+          "to": 4
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tunghai-university",
+      "date": "2026-07-06",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "nanzan-university",
+      "date": "2026-07-06",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "sorbonne-university-faculty-of-science-and-engineering",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 1,
+          "to": 4
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "sorbonne-university-faculty-of-letters",
+      "date": "2026-07-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 7,
+          "to": 5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "trinity-college-dublin",
+      "date": "2026-07-07",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "21 in all subscores",
+          "to": "90 overall 21 in each section / 4.5 overall 4.0 in each section"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ghent-university",
+      "date": "2026-07-07",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 0,
+          "to": 2
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "durham-university",
+      "date": "2026-07-08",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "adelaide-university",
+      "date": "2026-07-08",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-the-ryukyus",
+      "date": "2026-07-08",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "william-and-mary",
+      "date": "2026-07-08",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "washington-and-jefferson-college",
+      "date": "2026-07-08",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-washington",
+      "date": "2026-07-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 76,
+          "to": 83
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-hawaii-at-manoa",
+      "date": "2026-07-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 61,
+          "to": 68
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-texas-at-austin",
+      "date": "2026-07-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "syracuse-university",
+      "date": "2026-07-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 81
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "oregon-state-university",
+      "date": "2026-07-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.65
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "arizona-state-university",
+      "date": "2026-07-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 6,
+          "to": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-new-south-wales",
+      "date": "2026-07-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "R22 L22 S22 W23",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leibniz-university-of-hannover",
+      "date": "2026-07-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "",
+          "to": "(For English track) Leibniz University Hannover does not offer English-taught courses in certain undergraduate programs: biology, architecture and landscape architecture. We advise against sending students from these disciplines for an exchange at our university, as they would not be able to complete a sufficient course load in English."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-barnard-college",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": 3.4
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "soas-university-of-london",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "10/01",
+          "to": "06/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "06/30",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "public-university-of-navarre",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "10/24",
+          "to": "05/31"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "05/31",
+          "to": "10/24"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tilburg-university",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "10/01",
+          "to": "05/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "05/15",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "05/15",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kaunas-university-of-technology",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "10/01",
+          "to": "06/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "06/30",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-bologna",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 2,
+          "to": 3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "rwth-aachen-university",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "10/31",
+          "to": "05/31"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "05/31",
+          "to": "10/31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leibniz-university-of-hannover",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota",
+          "from": 2,
+          "to": 4
+        },
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-queensland",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 87,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "\"- Recognised by UQ:\nTOEFL iBT Australia with section scores reported on a 0–30 scale\n\n- Not recognised by UQ:\nTOEFL iBT with section scores reported on a 1–6 scale\nTOEFL iBT Home Edition\nTOEFL ITP\"\n(subscores: R19 L19 S19 W21)",
+          "to": "※ 호주 Department of Home Affairs (DHA) 기준에 따라 \"TOEFL iBT Australia\" 성적표 제출 필요\n※ Submission of a \"TOEFL iBT Australia\" score report is mandatory in accordance with Department of Home Affairs (DHA) requirements."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "\"- Recognised by UQ:\n※ 호주 Department of Home Affairs (DHA) 기준에 따라 \"TOEFL iBT Australia\" 성적표 제출 필요\n※ Submission of a \"TOEFL iBT Australia\" score report is mandatory in accordance with Department of Home Affairs (DHA) requirements.\n\n\n- Not recognised by UQ:\nTOEFL iBT with section scores reported on a 1–6 scale\nTOEFL iBT Home Edition\nTOEFL ITP\"\n(subscores: R19 L19 S19 W21)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-auckland",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "신토플 4 이상, W 4"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-otago",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Undergraduate: Overall score of 80 and a writing score of 20\n(Please note we do not accept MyBest TOEFL scores)\nGraduate:Overall score of 90 and a writing score of 21\n(Please note we do not accept MyBest TOEFL scores)\nhttps://www.otago.ac.nz/future-students/entry-requirements/language-requirements",
+          "to": "Undergraduate: Overall score of 80 and a writing score of 20 / 신토플 4 이상, writing score 4\n(Please note we do not accept MyBest TOEFL scores)\nGraduate:Overall score of 90 and a writing score of 21 / 신토플 4.5 이상, writing score 405\n(Please note we do not accept MyBest TOEFL scores)\nhttps://www.otago.ac.nz/future-students/entry-requirements/language-requirements"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "adelaide-university",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "R13 L13 S18 W21",
+          "to": "※ 호주 Department of Home Affairs (DHA) 기준에 따라 \"TOEFL iBT Australia\" 성적표 제출 필요\n※ Submission of a \"TOEFL iBT Australia\" score report is mandatory in accordance with Department of Home Affairs (DHA) requirements."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "We also accept other forms of English language proficency. Visit our Entry Requiremnets website for further details: https://www.adelaide.edu.au/inbound-study-abroad/steps-to-apply/entry-requirements",
+          "to": "※ 호주 Department of Home Affairs (DHA) 기준에 따라 \"TOEFL iBT Australia\" 성적표 제출 필요\n※ Submission of a \"TOEFL iBT Australia\" score report is mandatory in accordance with Department of Home Affairs (DHA) requirements."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "monash-university",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "신토플 4 이상,  R 3.5 L 3 W 4.5 S 3.5"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "griffith-university",
+      "date": "2026-07-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 71,
+          "to": 79
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "신토플 4 이상, R4 L4 S3.5 W4"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-barnard-college",
+      "date": "2026-08-03",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-the-university-of-hong-kong-faculty-of-arts",
+      "date": "2026-08-03",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "04/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-glasgow",
+      "date": "2026-08-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 77
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "R: 18 L: 17 S: 20 W: 17",
+          "to": "Revised TOEFL (from 21 Jan 2026): overall 77, with 4.0 in each section (1.0-6.0 scale)\nPrevious TOEFL: overall 80, with R 18 / L 17 / S 20 / W 17 - iBT, MyBest, and TOEFL at Home are all accepted.\nTest waiver: at least two years of an undergraduate degree taught in English in a country where English is the primary language - official confirmation from your home institution is accepted instead of a test score.\nConfirmed by Glasgow (Aug 2026); not published on their website."
+        }
+      ],
+      "note": "English requirement updated to the revised TOEFL scale, confirmed directly by Glasgow."
+    },
+    {
+      "slug": "durham-university",
+      "date": "2026-08-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-amherst-college",
+      "date": "2026-09-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/30",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aarhus-university",
+      "date": "2026-09-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Most faculties do not have an English language requirement. Read more here: https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements",
+          "to": "Most faculties do not have an English language requirement. Read more here: \nhttps://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "practical-courses-e-g-medicine-pharmacy-dental-sciences-are-not-open-to-exchange-students-courses-offered-by-kyushu-university-business-school-qbs-are-available-only-to-exchange-students-officially-enrolled-in-qbs-undergraduate-students-are-not-permitted-to-enroll-in-graduate-level-courses",
+      "date": "2026-09-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "national-cheng-kung-university",
+      "date": "2026-09-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "Please check department requirements: https://oia.ncku.edu.tw/var/file/32/1032/img/4576/113DepartmentrequirementsAY2024-25-ENG.pdf",
+          "to": "Please check department requirements: https://oia.ncku.edu.tw/var/file/32/1032/img/4576/NCKUDepartmentrequirementsAY2627(20260527).pdf"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-hong-kong",
+      "date": "2026-09-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-california",
+      "date": "2026-09-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Undergraduate: 83, Graduate:90",
+          "to": "Undergraduate:\n- Score on the 0-120 scale (TOEFL taken before Jan 21, 2026): 83\n- Score on the 1.0-6.0 scale (TOEFL taken on or after Jan 21, 2026): 4.5 for most UC campuses / 5.0 for UCLA / 4.5 for UC San Diego\nThe minimum in effect on your test date applies (no score conversion). Scores are valid for 2 years from the test date.\n\nGraduate: 90 (0-120 scale) / 4.5 (1.0–6.0 scale)\nSource: UCEAP Reciprocity notice (Sept 2026) and English-language Proficiency Examinations page"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://reciprocity.uceap.universityofcalifornia.edu/plan-your-studies/uc-courses/major-preparation",
+          "to": "Some majors and courses are closed or limited for reciprocity students — e.g., UC Berkeley: Computer Science, Electrical Engineering, EECS, Aerospace and Bioengineering courses; UCLA: Computer Science and Computer Engineering courses. Popular majors require a similar major at Yonsei and specific prerequisites (e.g., UC Riverside Electrical Engineering: two circuit analysis courses with a lab).\n\nhttps://reciprocity.uceap.universityofcalifornia.edu/plan-your-studies/uc-courses/major-preparation"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "emory-university-goizueta-business-school",
+      "date": "2026-09-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "04/03"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "05/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "",
+          "to": "09/18"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/16",
+          "to": "10/04"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kyushu-university",
+      "date": "2026-09-19",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-maryland",
+      "date": "2026-09-19",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "minimum sectional scores of 22",
+          "to": "New TOEFL Scoring System: UMD will accept both the old scoring system (0-120) as well as the new (1-6) scoring system. Please see below for the minimum required scores: Old TOEFL score: 90 with minimum of 22 in each section) / New TOEFL score: minimum 4.5 (Please note that UMD does not accept MyBest scores.)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-faculty-of-management",
+      "date": "2026-09-19",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "2/1-4/1",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-all-other-faculties",
+      "date": "2026-09-19",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "2/1-4/1",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "suffolk-university",
+      "date": "2026-09-27",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "09/25"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "09/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "george-washington-university",
+      "date": "2026-09-27",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "09/14"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "baylor-university",
+      "date": "2026-10-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nanzan-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/07"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "08/28"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "09/12"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-padua",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": null,
+          "to": 72
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B1"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/15",
+          "to": "06/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-hertfordshire",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "linnaeus-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 20
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ca-foscari-university-of-venice",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "04/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "05/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "11/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bocconi-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-south-florida",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-erfurt",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 86
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-utah",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.1,
+          "to": 2.6
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-eastern-finland",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 72
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-york",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-sheffield",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.7
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 88
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-aberdeen",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.2
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-nottingham",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "05/11",
+          "to": "05/10"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/18",
+          "to": "05/17"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/12",
+          "to": "10/11"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/19",
+          "to": "10/18"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "soas-university-of-london",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 95,
+          "to": 92
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "06/30",
+          "to": "06/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "queen-mary-university-of-london",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/31",
+          "to": "05/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "london-school-of-economics-and-political-science-lse",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/31",
+          "to": "03/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "03/31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kingston-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.15,
+          "to": 2.95
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "05/01",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/06"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "king-s-college-london",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": 109
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-zurich",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-lausanne",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": 2.5
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 72
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "09/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/05",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "04/05"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uppsala-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-gothenburg",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "stockholm-school-of-economics",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_undergrad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "accepts_grad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/14"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-navarra",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.3,
+          "to": 2.7
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/30",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/02",
+          "to": "05/03"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-carlos-iii-de-madrid",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "autonomous-university-of-barcelona",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vrije-university-amsterdam",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "C1"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-amsterdam",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "maastricht-university-faculty-of-arts-social-sciences",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/06",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/20",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/21",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/19",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leiden-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.42,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-engineering-design-and-computing-edc",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-business-finance-law",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-rotterdam-school-of-management",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 80
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kaunas-university-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "11/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "luiss-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 78,
+          "to": 72
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "pforzheim-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ludwig-maximilians-university-munich",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "heidelberg-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "free-university-of-berlin",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ebs-university-for-business-and-law",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 80
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/26",
+          "to": "04/25"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/26",
+          "to": "09/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "braunschweig-university-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "B1",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-national-des-sciences-appliquees-de-lyon",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "04/22"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/28",
+          "to": "04/27"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "10/19"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/27",
+          "to": "10/26"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-jyvaskyla",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalborg-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 85,
+          "to": 83
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "louvain-school-of-management",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_undergrad",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vienna-university-of-economics-and-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 80
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vinuniversity",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universiti-malaya",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 80
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "koc-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.2
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kadir-has-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.2
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "deakin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.6
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 69
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/10",
+          "to": "03/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "07/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "08/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "curtin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "09/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "03/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-auckland",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.1,
+          "to": 2.7
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "singapore-university-of-technology-and-design",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/23",
+          "to": "08/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "thammasat-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.2,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 61
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-waikato",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-otago",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-new-south-wales",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.3
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "03/26"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/05"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "adelaide-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": null,
+          "to": 79
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/01",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "griffith-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bond-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.5
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "06/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/01",
+          "to": "07/31"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/01",
+          "to": "10/31"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "singapore-management-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-university-of-singapore",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "03/17"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/11"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/03"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/22",
+          "to": "09/27"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nanyang-technological-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.1,
+          "to": 3.3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "yokohama-national-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/10",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "04/05"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "11/10",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/30",
+          "to": "11/05"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "waseda-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 61
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "keio-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-tokyo",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "02/14"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "02/28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-the-ryukyus",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.4
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 42
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "sophia-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 76,
+          "to": 79
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/10",
+          "to": "04/20"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/10",
+          "to": "11/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/10",
+          "to": "11/10"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ritsumeikan-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 76
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "03/24"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/04",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/22"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/04",
+          "to": "11/02"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ritsumeikan-asia-pacific-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": 2.2
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 75
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "rikkyo-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "02/28"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nihon-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nagoya-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.44
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": "N1"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mejiro-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "meiji-gakuin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kyoto-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 72
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/03",
+          "to": "01/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "02/14",
+          "to": "02/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/22",
+          "to": "08/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/19",
+          "to": "09/17"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kwansei-gakuin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 71,
+          "to": 72
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/10",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/10",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "international-university-of-japan",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/13",
+          "to": "04/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/24 for Winter term (Jan-Mar) / 10/13 for Spring term(Apr-Jun) *We have 3 term system.",
+          "to": "10/11"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/07 for Winter term (Jan-Mar) / 10/26 for Spring term(Apr-Jun) *We have 3 term system.",
+          "to": "10/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chuo-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/30",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/30",
+          "to": "04/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aoyama-gakuin-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "lang2_level",
+          "from": "N2",
+          "to": "N5"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "akita-international-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "hosei-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/14",
+          "to": "03/11"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/28",
+          "to": "03/25"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/31",
+          "to": "10/28"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/14",
+          "to": "11/11"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-taiwan-normal-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 72
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-taiwan-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 71,
+          "to": 72
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-sun-yat-sen-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "2026.10 (TBC)",
+          "to": "11/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "2026.10 (TBC)",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "national-cheng-kung-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/10",
+          "to": "09/25"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-hong-kong",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 93,
+          "to": 95
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-hong-kong-polytechnic-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.91,
+          "to": 2.7
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-chinese-university-of-hong-kong",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.3
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "city-university-of-hong-kong",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tsinghua-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-hong-kong-university-of-science-and-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "04/12"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "04/12"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "09/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "baylor-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 3.0
+        },
+        {
+          "field": "toefl_total",
+          "from": 76,
+          "to": 80
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "western-washington-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/01",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/01",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "washington-university-in-st-louis",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/21",
+          "to": "02/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "08/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "washington-and-jefferson-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 3.0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-washington",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-richmond",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/01",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pittsburgh",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/26",
+          "to": "03/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-wharton-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-arts-and-sciences-engineering-and-applied-science",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-oregon",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.5
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/15",
+          "to": "09/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/01",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-notre-dame",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/31",
+          "to": "04/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-north-carolina-at-greensboro",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": 80
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/07",
+          "to": "03/12"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/14",
+          "to": "03/19"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/20",
+          "to": "10/08"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/04",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-massachusetts-amherst",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-maryland",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.25
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-hawaii-at-manoa",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 61
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-california",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 83,
+          "to": 80
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-at-albany-state-university-of-new-york",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.5
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "03/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/01",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-texas-at-arlington",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.5
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-ohio-state-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "01/30",
+          "to": "02/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/01",
+          "to": "08/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "suffolk-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/25",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/25",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "stony-brook-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "randolph-macon-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "purdue-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "oregon-state-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_one_semester",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "The earlier the better in March",
+          "to": "02/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "The earlier the better in October",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "old-dominion-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "10/10"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "northeastern-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "north-central-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 79
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "new-york-university-stern-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "michigan-state-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "linfield-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.15,
+          "to": 2.75
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/01",
+          "to": "06/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/15",
+          "to": "06/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "11/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "11/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "hobart-and-william-smith-colleges",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": 84
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "georgia-institute-of-technology",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "george-washington-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": 90
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/15",
+          "to": "03/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "03/19"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/15",
+          "to": "10/09"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "george-mason-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/01",
+          "to": "03/29"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "09/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/21",
+          "to": "10/14"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "emory-university-goizueta-business-school",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 2.5
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/03",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/18",
+          "to": "09/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/04",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "cornell-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "colgate-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/23",
+          "to": "08/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "case-western-reserve-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "02/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/01",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "",
+          "to": "09/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bernard-m-baruch-college-cuny",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/08",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "amherst-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/30",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/15",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-monterrey",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/15",
+          "to": "10/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "cetys-universidad",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.9,
+          "to": 2.8
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/31",
+          "to": "05/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-waterloo",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/15",
+          "to": "08/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba-asper-school-of-business",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "06/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 3.0
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-calgary",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "08/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "09/30",
+          "to": "09/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "simon-fraser-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-all-other-faculties",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.0
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "03/20"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/15",
+          "to": "09/20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "huron-university-college",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "brock-university",
+      "date": "2026-12-06",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/31",
+          "to": "03/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "05/15",
+          "to": "10/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-barnard-college",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "We don't require any tests. We recommend the students to have English level B2.",
+          "to": "공식 어학 성적 불요 (English B2 수준)\nNo official language test score required (English B2 level)"
+        },
+        {
+          "field": "scholarship",
+          "from": "Y",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ca-foscari-university-of-venice",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "A proof of B2 level English language proficiency is required for enrolment. Students willing to attend courses taught in Italian, should also prove a B2 level Italian language proficiency."
+        },
+        {
+          "field": "available_areas",
+          "from": "* Course Catalogue: https://www.unive.it/data/9639/\n* students are free to select the courses from all Departments, EXCEPT for the ones listed in the 'Restricted study area'\n* Students can also select courses offered by the Venice International University - VIU: each course is taught in English and provides  6 ECTS: https://www.univiu.org/",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Course restriction: https://www.unive.it/pag/fileadmin/user_upload/ateneo/internazionale/documenti/destinazione_cafoscari/Guidelines_Course_Catalogue_23-24.pdf \n• PHD courses\n• “Minor” courses\n• Collegio Internazionale courses (Centro di Eccellenza)\n• courses providing 0 credits\n• “interateneo” courses (i.e. held in other universities)\n• courses from the BA Digital Management\n• courses from the BA Linguistic and Cultural Mediation (Mediazione Linguistica Culturale)\n• Foundation Year courses\n• Vocational masters’ courses (Master di Ie II livello)\n• CM0609 FIS/07 Experimental Biophysics\n• CM0610 ING-INF/06 Foundations of information theory and computational neurosciences\n• CM0611 BIO/09 Integrative Neurophysiology",
+          "to": "Incoming exchange students are free to select all the courses from the course catalogue, except for:\n• PHD courses\n• “Minor” courses\n• Collegio Internazionale courses (Centro\ndi Eccellenza)\n• courses providing 0 credits\n• “interateneo” courses (i.e. held in other universities - except for BA Degree Programme Ancient Civilization for Contemporary World, which is now open to international students starting from the Academic Year 2025/2026)\n• courses from the BA Digital Management\n• courses from the BA Linguistic and Cultural Mediation (Mediazione Linguistica Culturale)\n• Foundation Year courses\n• Vocational masters’ courses (Master di I e II livello)\n• CM0609 FIS/07 Experimental Biophysics\n• CM0610 ING-INF/06 Foundations of information theory and computational neurosciences\n• CM0611 BIO/09 Integrative Neurophysiology\n• EM1611 Critical management studies\n• EM1612 Financial intermediation for innovation and growth Financial management\n• EM1724 Management and organisational history\n• EM1722 Organization Studies\n• EM1613 Financial reporting\n• EM1721 Strategies beyond profit\n• EM1723 Technology and innovation management"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Courses from the BA Digital Management, the BA Linguistic and Cultural Mediation and the Collegio Internazionale are not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bocconi-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Undergraduate students can access undergraduate courses only.",
+          "to": ""
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/07",
+          "to": "05/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/20",
+          "to": "05/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/07",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/20",
+          "to": "10/15"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Undergraduate students may take undergraduate courses only.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-waseda-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "Thu Sep 24 2026 00:00:00 GMT+0900 (한국 표준시)",
+          "to": ""
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "Sat Oct 24 2026 00:00:00 GMT+0900 (한국 표준시)",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ie-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "TOEFL 100 (iBT) IELTS 7\nCAE (C1) / CPE (C2) Duolingo 130 pts\n\nNative speakers do not need to submit test scores.\nStudents will need to provide a valid passport from an\nEnglish-speaking country during application.\n**Students whose degree programs are entirely taught in\nEnglish do not need to submit test scores. In the\nnomination excel, coordinators must confirm that English\nis the medium of instruction at their home institution and\nconsequently have sufficient proficiency in English to study\nat IEU.",
+          "to": "TOEFL iBT 100, IELTS 7, CAE (C1) / CPE (C2) Duolingo 130 pts"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/10",
+          "to": "03/26"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/31",
+          "to": "09/10"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.0
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Students are nominated to one bachelor programme (at least 60% of credits there); Architectural Studies courses are open only to architecture students.",
+          "to": "Please refer to the attached factsheet"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "autonomous-university-of-barcelona",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 87,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Faculty of Economics and Business and Faculty of Political Science and Sociology: Minimum level of B2 of the language of instruction of the subjects selected by the student, Faculty of Psychology: Minimum level of B1 in Spanish to enroll in any subjects. No subjects in English are offered.",
+          "to": "Check the specific language requirements at each faculty or school."
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Only Faculty of Psychology, Faculty of Translation, Faculty of Education, Faculty of Biosciences, Faculty of Business and Economics, School of Engineering, Tourism and Hotel Management, Escola Fundació Universitat Autònoma de Barcelona-Formació, Faculty of Arts and Humanities, Faculty of Sciences, Faculty of Law available, as per the agreeement"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Only Faculty of Psychology, Faculty of Translation, Faculty of Education, Faculty of Biosciences, Faculty of Business and Economics, School of Engineering, Tourism and Hotel Management, Escola Fundació Universitat Autònoma de Barcelona-Formació, Faculty of Arts and Humanities, Faculty of Sciences, Faculty of Law available, as per the agreeement",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only faculties listed in the Yonsei agreement are open, and nominees need a matching academic background.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-engineering-design-and-computing-edc",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "B2 CEFR level, no documents required.",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-business-finance-law",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We require the CEFR B2 level, which is upper intermediate. You do not need to do a test, your university needs to check this and we trust the opinion of your university.",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-rotterdam-school-of-management",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "• TOEFL (iBT) score of 80+: minimum sub score or 18 for reading & listening, 20 for speaking and 21 for writing\n• IELTS 65: minimum sub score of 6 0 for reading, listening, speaking, and writing\n• TOEIC 800+ for listening & reading AND 320+ for speaking & writing Both need to be presentedl\n• CEFR level B2\n• Cambridge FCE/CAE/CPE/BEC Higher 170: minimum sub score of 170 for reading, listening, speaking & writing\n• Another English language certificate of a comparable level with comparable (sub)scores\n\nNOTE: we do not accept language statements from universities anymore, unless it is a statement that the entire programme is taught in English",
+          "to": "minimum sub score or 18 for reading & listening, 20 for speaking and 21 for writing"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "[학부생/Undergraduates]\nUndergraduate students from our partner schools participate in our bachelor exchange programme and moreover in courses from our three-year BSc International Business Administration (IBA) programme. All courses are taught in English and the curriculum offers a broad approach and options for differentiation in the third bachelor year, covering all functional areas of business.\n\n[대학원생/Graduates]\nOpen to exchange students are the following master programmes: Accounting & Financial Management, Business Information Management, Finance & Investments, Global Business & Sustainability, People, Organisations & Change, Management of Innovation, Marketing Management, Strategic Entrepreneurship, Strategic Management, Supply Chain Management."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "https://www.eur.nl/en/eshcc/education/incoming-exchange/preparation/application-and-requirements"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Students need to take at least 50% of the courses within the department of registration (History, Arts & Culture Studies or Media & Communication). The remaining courses can be taken at the other departments within the School, or (to a limited extent) at ESSB, RSM of ESPhil. Please find more information on our available courses on our website:\nhttps://www.eur.nl/en/eshcc/education/incoming-exchange\n* The BA courses in Media & Communication are provided in all semesters. However, MA courses are offered in the Fall semester and only Term 3 of the Spring Semester, but not Term 4 (only Feeling Orange is offered in Term 4).",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Medicine, Law and Economics",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "At least half of your courses must be in your ESHCC host department; Medicine, Law and Economics are not open.",
+          "to": "at least 50% of their total number of courses within their host department (i.e. Arts & Culture Studies, History, or Communication & Media)."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-economics",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "22 in all components"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "humboldt-university-of-berlin",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Applicants (non-native speakers) who plan to participate\nin English speaking courses only, are required to prove their\nlanguage skills by: TOEFL: minimum 80, IELTS: minimum 6.0.",
+          "to": "minimum of 20 in each section"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "German language requirements (for students who attend courses taught in German): \nThe minimum required level of German language skills\nis B2 of the Common European Framework of Reference\nfor Languages and can be proven by submitting a\nGoethe-Zertifikat, DSH or TestDaF.\nAlternatively students can do an online language placement\ntest (C-Test); required score: 60 points. If students fail to\nachieve the required score, they have the option to enroll\nin an Intensive Language Course (500 €) prior to the start\nof the semester.",
+          "to": "The required level of German language skills is B2 of the Common European Framework of Reference for Languages and can be proven by submitting a Goethe-Zertifikat B2/C1, DSH or TestDaF.\nAlternatively students can do an online language placement test (C-Test); required score: 60 points. If students fail to achieve the required score, they have the option to enroll in an Intensive Language Course (550 €) prior to the start of the semester. To apply for that Course the result of the C-Test requires a minimum score of 45 points."
+        },
+        {
+          "field": "available_areas",
+          "from": "see fact sheet",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "see fact sheet",
+          "to": "Medicine / M.A. Global History / M.A. Global Studies\n*Further restrictions may apply to: Law / B.A. History / B.Sc. Computer Science / M.A. Mind and Brain"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine is not open to exchange students; Law, History and Computer Science may have restrictions, and undergraduates may take courses at no more than two institutes.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "heidelberg-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Recommended minimum language requirements: CEFR English level B1 or German level B2, or equivalent, no proof required.",
+          "to": "CEFR English B1 or equivalent"
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "CEFR German B2"
+        },
+        {
+          "field": "available_areas",
+          "from": "All exchange students at Heidelberg are not limited to select courses from their own department. They can study across disciplines and choose relevant courses they are interested in from other departments. Attendance for some courses is limited due to required prerequisites or a limited number of participants. For these courses, students require the professor's approval and agreement.",
+          "to": "The University offers a very wide spectrum of academic disciplines in the Humanities, the Social Sciences, the Natural Sciences and Life Sciences, including Medicine."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine and Dentistry are not open to exchange students; some Biosciences and Law courses have extra restrictions.",
+          "to": "Courses in Medicine or Dentistry are generally not available to exchange students. Additional restrictions may apply for some courses in the Biosciences and in Law."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "free-university-of-berlin",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 100,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "There is a very limited number of classes in English, and they are not always offered regularly. Almost all subjects at undergraduate level are taught in German. Please note that subjects taught in English outside the Departments of English and North American Studies are very limited in number. Students must have an English language level of C1 to attend courses at the John F. Kennedy Institute for North American Studies. Availability may vary and cannot be guaranteed.",
+          "to": "If students are studying in English, we require English language skills equivalent to the B2 level of CEFR (Common European Framework of Reference for Languages) for those wishing to study the humanities and social sciences and B1 for those wishing to study the natural sciences."
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": "B1"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: German Level B2 for the humanities and the social science departments and Level B1 for the natural sciences. Home university language certificates are accepted.",
+          "to": "We do not require a proof of your German language skills, but we recommend students to be proficient in German at level B1 of CEFR for natural sciences and B2 of CEFR for humanities and social sciences."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "With few exceptions, all undergraduate degree programs are open to exchange students.\nMaster’s degree programs\nPhD program\nSpecial classes for exchange students\nModules\nStudy & Exam regulations\nCourse catalogue\nCourse Registration\nEnrollment in the following courses is subject to availability of lab classes and to prior approval by the institute/department: biochemistry, bioinformatics, and biology. Restrictions apply in pharmacy, law, business administration, and economics.\nThe Law Department prefers direct exchange students from institutions who also accept law students. There are only very few places available for students from other exchange programs.\nThe School of Business and Economics requires excellent German language skills (B2 level or above) for classes taught in German. There is a very limited number of classes in English, and they are not always offered regularly.\nPlease note that Human Medicine and Veterinary Medicine are NOT open to exchange students.\nFreie Universität Berlin offers a range number of master’s degree programs. The following programs are open for postgraduate exchange students without restriction: modern German literature, philosophy, and political science.\nAll other master’s degree programs are restricted and need prior approval from the institute/department.",
+          "to": "The departments of Human Medicine, Veterinary Medicine, and Pharmacy are NOT open to exchange students. Enrollment in biochemistry, bioinformatics, and biology courses is subject to availability of lab classes and prior approval by the institute/department. Restrictions also apply in the Department of Law and the School of Business and Economics."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Human Medicine, Veterinary Medicine and Pharmacy are not open to exchange students; Law, Business and Economics, and lab-based biology subjects have extra restrictions.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ebs-university-for-business-and-law",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "EBS Business School"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to business courses; EBS Law School is not open.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "braunschweig-university-of-technology",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "There is no TOEFL requirement. We request a language proficiency of B2 in English or German. Please be aware that our main language of instruction is German, but we provide a large number of courses taught in English as well.",
+          "to": "a minimum of 20 in each section"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: Minimum B1/B2 level of German is expected to successfully study in Braunschweig. German certificates issued by home university are accepted.",
+          "to": "CEFR B2 level for German"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Course catalog: https://connect.tu-braunschweig.de/qisserver/pages/cm/exa/coursecatalog/showCourseCatalog.xhtml?_flowId=showCourseCatalog-flow&_flowExecutionKey=e1s1\n\nCourses taught in English can be found at \"Special catalogues\" > \"Courses taught in English\""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "None",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-d-etudes-politiques-de-paris",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "IELTS 6.5, TOEFL/TOEFL IBT Home\nEdition 100, Duolingo English Test 130.",
+          "to": "https://www.sciencespo.fr/en/academics/exchange-programme/language-requirements-accepted-language-tests/"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French language requirements - minimum scores required:\nUndergraduate studies: TCF 400 or DELF/DALF B2.\nGraduate studies: TCF 500 or DELF/DALF C1.",
+          "to": ""
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "10/06"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/09",
+          "to": "10/08"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Graduate exchange students are attached to one Master's programme and restricted to its classes.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-science-and-engineering",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Exchange students need either an official language test certificate or a certificate from an English language teacher/professor stating that the student has sufficient language skills to study in English in their subject area (minimum B2 in CEFR level).",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Exchange students need either an official language test certificate or a certificate from an English language teacher/ professor stating that the student has sufficient language skills to study in English in their subject area (minimum B2 in CEFR level). Only students, whose mother tongue is English or who study in English-medium programme in a university in Australia, Canada, Hong Kong, Ireland, Singapore, the UK, or in USA, are exempted from providing a language certificate."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "At least 2/3 of the courses should be selected from one school. The remaining 1/3 can be taken from other Schools of Technology in Aalto University, as long as the prerequisites are met. Exchange students are not allowed to take courses from the School of Arts, Design and Architecture or the School of Business,",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to the Aalto schools of technology; Arts, Design and Architecture and Business courses are not open.",
+          "to": "Exchange is limited to the Aalto Schools of Science and Engineering; Arts, Design and Architecture and Business courses are not open."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-business",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.58,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 92,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "No official language test required, but students should be able to fluently communicate in English both in writing and speaking. Level should corresbond to 92 in TOEFL",
+          "to": "공식 어학 성적 불요(영어 TOEFL 92 수준)\nNo official language test score required (English: TOEFL 92 or above)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aarhus-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 83,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Most faculties do not have an English language requirement. Read more here: \nhttps://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements",
+          "to": "It depends on the Faculty - plase read more here: https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/course-information-restrictions",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalborg-university",
+      "date": "2026-12-08",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Students are exempt from uploading an English test if: They hold an English-taught qualifying upper secondary school diploma, Bachelor’s degree, or Master’s degree from: The USA, Canada, Australia, New Zealand, UK, Ireland or if they hold a diploma from a 100% English-taught Bachelor´s programme from an AAU partner university, or is currently enrolled in a 100% English-taught Bachelor’s program or Master’s programme at an AAU partner university. Please find the full language requirements at AAU.dk: https://www.en.aau.dk/education/apply/exchange#language-requirements"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "isc-paris-school-of-management",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "[For French program applicants only]: A home university letter certifying his/her [French] proficiency in B2 level can be accepted for students taking courses in [French].",
+          "to": "DELF minimum B2"
+        },
+        {
+          "field": "fall_one_semester",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kingston-university",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.95,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "R: 18, L: 17, S: 20, W: 17"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Kingston School of Art\nBusiness and Social Sciences\nEngineering, Computing and the Environment\nHealth, Science, Social Care and Education"
+        },
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "king-s-college-london",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.3,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "(IMPORTANT) The level of English language is course-dependent. Please see https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements#section-6\n(subscores: R23 L23 S23 W25)",
+          "to": "minimum of 27 in writing and 25 in each of the other skills"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only modules in the Study Abroad catalogue are open; Psychology modules are for full-year students, and English, Film, History, Informatics and Law modules give priority to majors.",
+          "to": "Only modules that are listed on the Study Abroad Module Catalogue are available to Study Abroad students (and not all modules at King's College London are open to Study Abroad students!)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kristianstad-university",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Business Administration and HRM\nEngineering and Computer Science\nFood and Meal Science/Biology\nHumanities\nPreschool courses\nPrimary Education courses\n\nPlease also check attached factsheet for courses."
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "international-student-exchange-program-isep-us-and-multi",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kaunas-university-of-technology",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Any document proving that the level of English is not lower than B2 according to CEFR.",
+          "to": "CEFR B2"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-national-des-sciences-appliquees-de-lyon",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Equivalent to B1",
+          "to": "B1 level of French/English"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French B1 minimum",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "None. Courses available in this website: https://exchange-student.insa-lyon.fr/",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "katholieke-universiteit-leuven",
+      "date": "2026-12-09",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.8,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We ask students to upload a language proficiency certificate in English which should be equal to B2 common the European language framework for bachelor, C1 for master level. A certificate from the home university is also accepted.",
+          "to": "min. subscores 20 on all sections\n\nProficiency in English is required. Students must be able to understand, speak, read and write both general and academic English fluently. Please provide proof of level B2(bachelor/undergraduate) or C1(master/graduate)."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Dutch: CEFR B2"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Faculty of Economics and Business Administration\n\n* Students must choose 1 campus among Campus Brussels/Leuven/Antwerp. \n- Antwerp campus has management and business courses on bachelor & Master level. Courses on the bachelor level only available in the first semester (for example: finance, accounting and harbour logistics). Groups tend to be small and teach hands-on.\n- Brussels campus has a strong focus on business administration and management (both bachelor and master entirely in English with additional minors).\n- Leuven campus has a smaller offer for bachelor students but has a large offer for master students with many interesting courses in economics, business economics and business engineering. Students who want to study on the Leuven campus need to be strong in Mathematics & statistics as courses tend to be very analytical. \n\nStudents are allowed to take maximum 6 ECTS at another campus then their main campus",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Students selected at the faculty of Economics & Business, need to take the majority of the courses at this faculty, however they are allowed to take maximum 2 courses from another faculty, but only after approval from the student advisor at the faculty of Economics & Business who'll contact the coordinator at the other faculty.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to the Faculty of Economics and Business (Antwerp, Brussels or Leuven campus); at most two courses may be taken at another faculty with approval.",
+          "to": "Exchange is limited to the Faculty of Economics and Business (Antwerp, Brussels or Leuven campus)"
+        }
+      ],
+      "note": null
+    }
+  ],
+  "generated_at": "2026-12-09T03:09:06.021965+00:00"
+}

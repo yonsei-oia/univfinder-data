@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-09T03:09:07.293514+00:00",
+  "generated_at": "2026-12-10T01:54:05.232275+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -71,6 +71,11 @@
     "bernard-m-baruch-college-cuny": {
       "round_status": "open",
       "quota": 4,
+      "term_note": ""
+    },
+    "bishop-s-university": {
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "bocconi-university": {
@@ -146,7 +151,7 @@
     "doshisha-university": {
       "round_status": "open",
       "quota": 2,
-      "term_note": ""
+      "term_note": "Doshisha publishes only 'late February / late March'; exact dates are confirmed in the January call for nominations."
     },
     "durham-university": {
       "round_status": "not_offered",
@@ -159,8 +164,8 @@
       "term_note": ""
     },
     "emory-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "emory-university-goizueta-business-school": {
@@ -204,8 +209,8 @@
       "term_note": ""
     },
     "ge3": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "george-mason-university": {
@@ -214,8 +219,8 @@
       "term_note": ""
     },
     "george-washington-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "georgia-institute-of-technology": {
@@ -225,7 +230,7 @@
     },
     "ghent-university": {
       "round_status": "open",
-      "quota": 2,
+      "quota": 3,
       "term_note": ""
     },
     "griffith-university": {
@@ -275,7 +280,7 @@
     },
     "institut-d-etudes-politiques-de-paris": {
       "round_status": "open",
-      "quota": 3,
+      "quota": 4,
       "term_note": ""
     },
     "institut-national-des-sciences-appliquees-de-lyon": {
@@ -381,7 +386,7 @@
     "london-school-of-economics-and-political-science-lse": {
       "round_status": "open",
       "quota": 5,
-      "term_note": "Full-year exchange only (starting in Fall 2027)."
+      "term_note": ""
     },
     "louvain-school-of-management": {
       "round_status": "open",
@@ -414,8 +419,8 @@
       "term_note": ""
     },
     "mcgill-university-faculty-of-management": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "meiji-gakuin-university": {
@@ -429,8 +434,8 @@
       "term_note": ""
     },
     "mercer-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "michigan-state-university": {
@@ -539,8 +544,8 @@
       "term_note": ""
     },
     "oklahoma-state-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "old-dominion-university": {
@@ -739,8 +744,8 @@
       "term_note": ""
     },
     "the-university-of-alabama": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "the-university-of-british-columbia": {
@@ -804,8 +809,8 @@
       "term_note": ""
     },
     "towson-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "trinity-college-dublin": {
@@ -893,14 +898,9 @@
       "quota": 4,
       "term_note": ""
     },
-    "universidad-publica-de-navarra": {
-      "round_status": "tbd",
-      "quota": null,
-      "term_note": ""
-    },
     "universite-bordeaux-montaigne": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "universite-de-bordeaux": {
@@ -914,8 +914,8 @@
       "term_note": ""
     },
     "universite-sorbonne-nouvelle-paris-3": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "universiti-malaya": {
@@ -954,8 +954,8 @@
       "term_note": ""
     },
     "university-of-basel": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-bath": {
@@ -988,9 +988,14 @@
       "quota": 250,
       "term_note": ""
     },
+    "university-of-chicago": {
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
+    },
     "university-of-connecticut": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "university-of-copenhagen": {
@@ -1014,8 +1019,8 @@
       "term_note": ""
     },
     "university-of-florida": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "university-of-geneva": {
@@ -1024,8 +1029,8 @@
       "term_note": ""
     },
     "university-of-georgia": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 6,
       "term_note": ""
     },
     "university-of-glasgow": {
@@ -1064,8 +1069,8 @@
       "term_note": ""
     },
     "university-of-illinois-at-urbana-champaign": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 6,
       "term_note": ""
     },
     "university-of-jyvaskyla": {
@@ -1109,13 +1114,13 @@
       "term_note": ""
     },
     "university-of-miami": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "university-of-michigan": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "university-of-montreal": {
@@ -1124,8 +1129,8 @@
       "term_note": ""
     },
     "university-of-north-carolina-at-chapel-hill": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-north-carolina-at-greensboro": {
@@ -1184,8 +1189,8 @@
       "term_note": ""
     },
     "university-of-rochester": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-sheffield": {
@@ -1203,6 +1208,21 @@
       "quota": 2,
       "term_note": ""
     },
+    "university-of-toronto-mississauge-campus": {
+      "round_status": "open",
+      "quota": 22,
+      "term_note": ""
+    },
+    "university-of-toronto-scarborough-campus": {
+      "round_status": "open",
+      "quota": 8,
+      "term_note": ""
+    },
+    "university-of-toronto-st-george-campus-downtown": {
+      "round_status": "open",
+      "quota": 8,
+      "term_note": ""
+    },
     "university-of-tubingen": {
       "round_status": "open",
       "quota": 3,
@@ -1211,6 +1231,11 @@
     "university-of-utah": {
       "round_status": "open",
       "quota": 2,
+      "term_note": ""
+    },
+    "university-of-victoria": {
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "university-of-vienna": {
@@ -1239,8 +1264,8 @@
       "term_note": ""
     },
     "university-of-wisconsin-madison": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 6,
       "term_note": ""
     },
     "university-of-york": {
@@ -1284,11 +1309,16 @@
       "term_note": ""
     },
     "washington-college": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "washington-university-in-st-louis": {
+      "round_status": "open",
+      "quota": 4,
+      "term_note": ""
+    },
+    "western-university": {
       "round_status": "open",
       "quota": 4,
       "term_note": ""
@@ -1299,11 +1329,16 @@
       "term_note": ""
     },
     "william-and-mary": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "yokohama-national-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
+    "york-university": {
       "round_status": "open",
       "quota": 2,
       "term_note": ""

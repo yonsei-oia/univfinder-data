@@ -5146,7 +5146,611 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "linnaeus-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 20,
+          "to": 90
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "20 in writing"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "None",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ca-foscari-university-of-venice",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bocconi-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "london-school-of-economics-and-political-science-lse",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.5,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "27 in Writing\n25 in Reading\n24 in Listening\n24 in Speaking \n\n(in one exam sitting only)",
+          "to": "27 in Writing / 25 in Reading / 24 in Listening / 24 in Speaking\n\nIncoming exchange students can be exempted from submitting an English test score if they are a national of Canada or one of the UKVI list of majority English-speaking countries (whose first language is English).\nOther qualifications that we can accept can be found under the 'Acceptable English language qualifications' heading here:  https://www.lse.ac.uk/study-at-lse/Undergraduate/Prospective-Students/How-to-Apply/English-language-requirements"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "None",
+          "to": ""
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "Thu Apr 30 2026 00:00:00 GMT+0900 (한국 표준시)",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "A small number of courses are not available to exchange students; check the course guides.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kingston-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "Kingston School of Art\nBusiness and Social Sciences\nEngineering, Computing and the Environment\nHealth, Science, Social Care and Education",
+          "to": "*Kingston School of Art\n*Business and Social Sciences\n*Engineering, Computing and the Environment\n*Health, Science, Social Care and Education"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kristianstad-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "public-university-of-navarre",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Restricted"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "",
+          "to": "Medicine is available only as limited clinical placements in the spring semester and requires Spanish B1."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ie-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "autonomous-university-of-barcelona",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leiden-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "https://studiegids.universiteitleiden.nl/module?for=courses&q=exchange&edition=&year=2261"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Only courses available for exchange students, found in prospectus.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only courses listed as available to exchange students can be taken; Law courses are capped at 15 EC under a university-wide agreement.",
+          "to": "Only courses listed for exchange students(Prospectus) can be taken"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-engineering-design-and-computing-edc",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "inholland-university-faculty-of-business-finance-law",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-rotterdam-school-of-management",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-history-culture-and-communication",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "erasmus-university-rotterdam-erasmus-school-of-economics",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kaunas-university-of-technology",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "leibniz-university-of-hannover",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Please provide proof of sufficient skills (min. B2 for English and B1 for German according to CEFR) in the language of instruction (German and/or English). Please check beforehand, which languages are required for the majority of your lectures or for conducting research in your field. If you only want to take English language courses and are a native speaker, please send your University entrance Diploma to prove your English language skills.",
+          "to": "This must be official proof of language proficiency (e.g., TOEFL, Goethe Institute). Self-tests such as Duolingo are not accepted. If you do not have current proof of language proficiency, a certificate from your home university is sufficient (official document, not an email)."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Please provide proof of sufficient skills (min. B2 for English and B1 for German according to CEFR) in the language of instruction (German and/or English). Please check beforehand, which languages are required for the majority of your lectures or for conducting research in your field. If you only want to take English language courses and are a native speaker, please send your University entrance Diploma to prove your English language skills.",
+          "to": "If you will be taking courses exclusively in German, proof of language proficiency at level B1 (according to the CEFR) is required. Exception: Exchange students in German Studies and in Biology must provide proof of language proficiency at level B2."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "(For English track) Leibniz University Hannover does not offer English-taught courses in certain undergraduate programs: biology, architecture and landscape architecture. We advise against sending students from these disciplines for an exchange at our university, as they would not be able to complete a sufficient course load in English.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Biology, architecture and landscape architecture have no English-taught undergraduate courses; the first Learning Agreement must use courses from the nominated subject area.",
+          "to": "Leibniz University Hannover does not offer English-taught courses in certain undergraduate programs: biology, architecture and landscape architecture. Please check course catalogue URL to see available English-taught courses."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "free-university-of-berlin",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ebs-university-for-business-and-law",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "braunschweig-university-of-technology",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-national-des-sciences-appliquees-de-lyon",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-d-etudes-politiques-de-paris",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/15",
+          "to": "03/27"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/02",
+          "to": "04/06"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/06",
+          "to": "10/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/08",
+          "to": "11/03"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalto-university-school-of-science-and-engineering",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aarhus-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalborg-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "louvain-school-of-management",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "No official test is required",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "B1 in French"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "katholieke-universiteit-leuven",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ghent-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 87
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "80~90 may vary according to faculty or degree level (refer to 'Admission requirements')",
+          "to": "https://www.ugent.be/prospect/en/administration/application/languagerequirements.htm\n\n*Specific language requirements apply for exchange students at the faculty of Bioscience Engineering and the faculty of Economics and Business Administration."
+        },
+        {
+          "field": "available_areas",
+          "from": "https://studiekiezer.ugent.be/en/zoek\n\n* Faculty of Economics and Business Administration,\n* Faculty of Engineering and Architecture: Exchange program available for master level only. (https://www.ugent.be/ea/en/for-exchange-students)\n* Faculty of Sciences, \n* Faculty of Psychology and Educational Sciences, \n* Faculty of Bioscience Engineering \n- You should check the above faculties' exchange programs here: https://studiekiezer.ugent.be/en/zoek?zt=&aj=2024&otc=EXCH&voMa=&voPB=&voAB=&taal=EN\n- If the faculty offers master's level programs, students must have completed at least 90 Yonsei credits before the exchange semester starts, to take Master's level courses.",
+          "to": "*Faculty of Economics and Business Administration\n(https://www.ugent.be/eb/en/exchange/overview.htm)\n*Faculty of Engineering and Architecture [Graduates Only]\n(https://www.ugent.be/ea/en/for-exchange-students/exchangestudentbrochure)\n*Faculty of Sciences(https://www.ugent.be/we/en)\n*Faculty of Psychology and Educational Sciences(https://www.ugent.be/pp/en/exchange-students)\n*Faculty of Bioscience Engineering(https://www.ugent.be/bw/en/education/exchange-programme/overview.htm)"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Faculties not listed in the 'Available study areas' cannot be selected. However, students could take half of the courses at any faculty in Ugent.",
+          "to": "Faculties not listed in the 'Available open areas' cannot be selected."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to five faculties (Economics and Business Administration, Engineering and Architecture at master level, Sciences, Psychology and Educational Sciences, Bioscience Engineering); up to half of the courses may be taken at other faculties.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "doshisha-university",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "Late Feb 2026",
+          "to": "02/20"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "Late March 2026",
+          "to": "03/20"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "Late September 2026",
+          "to": "09/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "Late October 2026",
+          "to": "10/20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-toronto-mississauge-campus",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-toronto-st-george-campus-downtown",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-toronto-scarborough-campus",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-chicago",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-victoria",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "western-university",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "bishop-s-university",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "york-university",
+      "date": "2026-12-10",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-michigan",
+      "date": "2026-12-10",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "02/02",
+          "to": "02/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "02/02",
+          "to": "03/01"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-09T03:09:06.021965+00:00"
+  "generated_at": "2026-12-10T01:54:03.621371+00:00"
 }

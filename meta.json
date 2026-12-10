@@ -1,7 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:07:23.300721+00:00",
+  "generated_at": "2026-12-10T01:52:24.048410+00:00",
   "current_term": "27S",
+  "closed_terms": [
+    "27S"
+  ],
   "upcoming_terms": [
     "27F"
   ],
