@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-11T08:49:27.156947+00:00",
+  "generated_at": "2026-12-11T15:17:01.089123+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -299,7 +299,7 @@
       "term_note": ""
     },
     "isc-paris-school-of-management": {
-      "round_status": "not_offered",
+      "round_status": "other_round",
       "quota": 4,
       "term_note": ""
     },
@@ -785,12 +785,12 @@
     },
     "the-university-of-texas-at-arlington": {
       "round_status": "open",
-      "quota": 4,
+      "quota": 3,
       "term_note": ""
     },
     "the-university-of-texas-at-austin": {
       "round_status": "open",
-      "quota": 6,
+      "quota": 5,
       "term_note": ""
     },
     "the-university-of-tokyo": {
