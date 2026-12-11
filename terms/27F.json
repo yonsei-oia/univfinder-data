@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-10T07:17:51.780666+00:00",
+  "generated_at": "2026-12-11T08:49:27.156947+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -204,8 +204,8 @@
       "term_note": ""
     },
     "fudan-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "ge3": {
@@ -354,8 +354,8 @@
       "term_note": ""
     },
     "kyushu-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "la-trobe-university": {
@@ -539,8 +539,8 @@
       "term_note": ""
     },
     "norwegian-school-of-economics-and-business-administration-nhh": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "oklahoma-state-university": {
@@ -1100,7 +1100,7 @@
     },
     "university-of-manitoba-asper-school-of-business": {
       "round_status": "open",
-      "quota": 4,
+      "quota": 2,
       "term_note": ""
     },
     "university-of-maryland": {
@@ -1259,8 +1259,8 @@
       "term_note": ""
     },
     "university-of-western-australia": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "university-of-wisconsin-madison": {

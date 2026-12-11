@@ -6005,7 +6005,587 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "sorbonne-university-faculty-of-science-and-engineering",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We recommend a B2-minimum level, in English or French, depending on the language of the selected courses.",
+          "to": "English: minimum level B2, certified by an official test or by an official certificate from your university if the chosen courses are taught in English."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "The language level depends on the academic department. We recommend a B2-minimum level, in English or French, depending on the language of the selected courses.",
+          "to": "French: minimum level B2, certified by an official test (DALF, DELF, TCF, Alliance Française) or an official certificate from your university if the chosen courses at the FSI are taught in French."
+        },
+        {
+          "field": "available_areas",
+          "from": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation",
+          "to": "For English-taught courses: https://sciences.sorbonne-universite.fr/en/study/courses-taught-english"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/masters/master-management-de-linnovation",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "far-eastern-federal-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "No official language proficiency certificate is required.\nHowever, students should have the following proficiency level:\nFor Russian-taught courses: A1-A2 (CEFR) required\nFor English-taught courses: minimum B1-B2 (CEFR)"
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "A2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For Russian program applicants only]: Submission of proof of language proficiency is not required. The candidate needs to have an average level of knowledge of the Russian language A2-B1.",
+          "to": ""
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Programs in Russian are available in their entirety. \nhttps://www.dvfu.ru/en/academics/\n* The programs of study that are provided in English are listed below: \n- School of Engineering \n“Construction”  \n- School of Biomedicine \n“Biotechnology”, “Public health”, “Biology” \n- Institute of Oriental Studies – School of Regional and International Studies \n“International Relations” \n- School of Economics and Management \n“Management” \n- School of Education \n“Teacher Education” \n- School of Biomedicine \n“General Medicine”",
+          "to": ""
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/30",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/31",
+          "to": "05/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "09/30",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/01"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Most programmes are taught in Russian; English-taught study is limited to a few programmes.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "chalmers-university-of-technology",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "Engineering only",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-waseda-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "",
+          "to": "09/24"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "",
+          "to": "10/24"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-york",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "87 overall, with a minimum of 21 in each component",
+          "to": "English language requirements vary by department. For details please see the relevant department page linked from our What can I study? page: https://www.york.ac.uk/study/international/applying/visiting-students/courses/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "soas-university-of-london",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.55,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "23 in writing, 20 in other subscores",
+          "to": "20 in writing and speaking & 18 in reading and listening"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Independent study projects, dissertations and extended essays are not open to Study Abroad/Exchange students as they are not taught modules.\nPostgraduate modules are available to postgraduate study abroad/exchange students only.\nModules with examinations are not open to Semester 1-only Study Abroad/Exchange students.\nSome School of Law modules are open only to students majoring in law only.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Dissertations and independent study are not open, and some Law modules are for law majors only.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-zurich",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "<Language Requirements> UZH's English Department (English Language and Literature): TOEFL iBT 100.\nhttps://www.es.uzh.ch/en/studies/stayabroad/inboundstudents/guidelineinbounds.html",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: A proof of proficiency in German C1 level (according to CEFR) issued by the Goethe Institute or the German language department of the home university (by a native speaker) required. Please note that Non-English program applicants (비영어권 지원자) can only obtain a language certificate letter of B2 in German, so a certificate of C1 level will need to be prepared by the students.",
+          "to": "If you intend to take courses taught in German: Proof of proficiency in German at level C1 (according to the Common European Framework), issued by the Goethe Institute or the German department at your home university."
+        },
+        {
+          "field": "available_areas",
+          "from": "• Cross-faculty course booking is allowed, however, students should attend most courses in their major and minor(s). \n• Courses are mainly conducted in German. An increasing number of courses at the Faculty of Science, the Faculty of Economics, Business Administration and Information Technology, the Faculty of Law, and in Political Science are offered in English.\nhttps://studentservices.uzh.ch/uzh/anonym/vvz/index.html",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "• Cross-faculty course booking is allowed; however, students should attend most courses in their major and minor(s).\n• Faculty of Arts and Social Sciences: no cross-level booking.\n• English Department (English Language and Literature): Students who are not enrolled in English Language and Literature at their home university can only take lectures offered by the English Department.\n• Department of Biology: Only students who study Biology, Biochemistry or Biomedicine at their home university are allowed to take courses in Biology, Biochemistry or Biomedicine. Also, Block Courses in these subjects are closed to exchange students.\n• Department of Psychology: Only students who study Psychology as a major at their home university are allowed to take courses offered by the Department of Psychology.\n• Faculty of Law: Students taking courses at the Faculty of Law must have completed 4 semesters at their home university before the begin of their exchange stay at UZH.\n• Faculty of Medicine and Veterinary: not open to exchange students.",
+          "to": "*Cross-faculty course booking is allowed; however, students should attend most courses in their major and minor(s).\n\n*Faculty of Arts and Social Sciences: no cross-level booking.\n\n*English Department (English Language and Literature): Students who are not enrolled in English Language and Literature at their home university can only take lectures offered by the English Department.\n\n*Department of Biology: Only students who study\nBiology, Biochemistry or Biomedicine at their home university are allowed to take courses in Biology, Biochemistry or Biomedicine. Also, Block Courses in these subjects are closed to exchange students.\n\n*Department of Psychology: Only students who\nstudy Psychology as a major at their home university are allowed to take courses offered by the Department of Psychology.\n\n*Faculty of Law: Students taking courses at the\nFaculty of Law must have completed 4 semesters\nat their home university before the begin of their\nexchange stay at UZH."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine and Veterinary Medicine are not open; Biology, Psychology and English courses are restricted to students majoring in those fields.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uppsala-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Students are expected to manage at least a B2 level on the Common European Framework of Reference for Languages. A language certificate is not required.",
+          "to": "A language certificate is not required. Applicants will be asked to evaluate their level of English (or Swedish for those planning to take courses taught in Swedish) in the application form. Students are expected to have at least a B2 level on the Common European Framework of Reference for Languages."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Swedish CEFR B2"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Please see Fact Sheet",
+          "to": "*Business Studies – entry requirements vary considerably and are generally high. Master level courses require a finished Bachelor’s degree majoring in business. must have a finished business Limited space on certain courses.\n\n*Biomedicin - Students must have a very strong academic background. Limited space.\n\n*Economics – no courses available from the Department of Economics.\n\n*Government - limited space on certain courses.\n\n*History - limited space on certain courses.\n\n*Immunology – Students must have a very strong academic background. Very limited space on courses.\n\n*Law – entry requirement is a minimum of two years of completed full time Law studies.\n\n*Medicine – Clinical Medicine courses are not offered on university-wide exchange agreements. No entry-level courses taught in English. Students must have a strong academic background within Medicine and meet the entry requirements described in the course description.\n\n*Natural Sciences including Physics, Chemistry, Biology and Engineering - few to no entry-level courses taught in English. Students must have a very strong academic background within these subjects and meet the entry requirements described in the course description.\n\n*Pharmacy - Students must have a very strong academic background. Limited space.\n\n*Philosophy – only few courses available with high entry requirements.\n\n*Psychology – only few courses, on a basic level, taught in English with very limited space on courses.\n\n*Physiology and Anatomy – no courses available.\n\n*Sociology – only very few courses available with high entry requirements.\n\n*Courses from Bachelor’s or Master Programmes not offered in the Course Catalogue for Exchange Students.\n\n*Places on courses taught in Swedish for those with enough Swedish language skills can be offered if there are vacancies. Students will be notified of the decision only after the national (Swedish) admission process has been completed."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Economics, Clinical Medicine and Physiology and Anatomy are not open; several other subjects have high entry requirements and limited places.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "stockholm-school-of-economics",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "person",
+          "to": "slot"
+        },
+        {
+          "field": "accepts_undergrad",
+          "from": "N",
+          "to": "Y"
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "B2 level is expected",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "available_areas",
+          "from": "Only CEMS students can study CEMS courses",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        },
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Specific majors only"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "SSE is a business and economics school; CEMS courses are open only to CEMS students.",
+          "to": "SSE is a business and economics school."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "sgh-warsaw-school-of-economics",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "The minimum required level is B2 on the CEFR scale which corresponds to one of the below certificates:\n\nCAE (grade C)\nFCE (grade A)\nTOEFL iBT 79\nIELTS 6.0\nTOEIC 750",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Polish B2"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Courses for undergraduates: https://www.sgh.waw.pl/en/student/deans-office/undergraduate-studies-office\n\nCourses for graduates: https://www.sgh.waw.pl/en/student/deans-office/graduate-studies-office"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Undergraduate students have access to all majors. \nGraduate students have restricted access to CEMS core courses, ACCA, Big data courses",
+          "to": ""
+        },
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Specific majors only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "norwegian-school-of-economics-and-business-administration-nhh",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 62,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Aka a score indicating a competency of B2 or above. However there are no formal language requirements and students do not need any tests. We trust our partners to select suitably strong students, who should have a B2 level or higher.",
+          "to": "A minimum of level B2 (CEFR level) of English proficiency is expected. No English test is required."
+        },
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Specific majors only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vrije-university-amsterdam",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "See: factsheet",
+          "to": "C1, TOEFL IBT at least 110, academic IELTS 7.5"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Dutch C1 (advanced level, NT2)\n\nProof of Dutch language proficiency is mandatory for visiting students who wish to participate in courses taught in Dutch. Exempted are only students who have completed at least two years of a fully Dutch taught programme no longer than two years prior to the exchange."
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "[Bachelor's (or undergraduate) courses]\n- You are allowed to take courses across faculties, as long as you meet the entry requirements for each course. Exceptions are the courses from the department of Psychology: these courses are only available to full-time students in psychology.\n- Please carefully check the entry requirements and recommended background knowledge on each course page. \n- Levels 100, 200 and 300 usually (but not always) mean these are first-year, second-year and third-year bachelor's courses, respectively. You can find the level of each course in the course descriptions in the exchange study guide.\n- Level 300 normally means that you need to be a full-time student in this field of study. Exceptions are the level 300 courses that are part of minor programmes that are available to all students, regardless of your academic background.\nYou are only allowed to take courses that are listed in the exchange study guide.\n\n[Master's (or graduate) courses]\n- To be able to take master's courses, you have to submit your bachelor’s diploma. You can find more information on our page about nomination and application. \n- You can only choose master's courses that are related to your own field of study.\n- Please carefully check the entry requirements and recommended background knowledge on each course page. \n- Levels 400, 500 and 600 are all master's courses. You can find the level of each course in the course descriptions in the exchange study guide. \n- You are only allowed to take courses that are listed in the exchange study guide."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://vu.nl/en/education/more-about/exchange-courses?slug=en%2Feducation%2Fmore-about%2Fcourses",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Faculty of Medicine minors require at least 90 ECTS in a relevant programme.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "rwth-aachen-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Generally, B1.1 in English or German (CEFR) based on course selection is sufficient.\n∙ For \"Earth Sciences and Geography\" and \"Medicine\", at least B2.1 in German (CEFR) is required.\n∙ Most courses are in German; courses in English available mostly on Master level.\n∙ For more information visit our Language Preparation website∙ Learning German language with RWTH Language Center.",
+          "to": "https://www.rwth-aachen.de/cms/root/studium/Im-Studium/Internationales/Exchange-Incomings/Bewerbung/~iply/Sprachliche-Vorbereitung/lidx/1/"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Generally, B1.1 in English or German (CEFR) based on course selection is sufficient.\n∙ For \"Earth Sciences and Geography\" and \"Medicine\", at least B2.1 in German (CEFR) is required.\n∙ Most courses are in German; courses in English available mostly on Master level.\n∙ For more information visit our Language Preparation website∙ Learning German language with RWTH Language Center.",
+          "to": "B1.1 or B2.1 level German or English depending on your choice of courses and faculty\n*Earth Sciences and Geography – German C1 and English B2.2"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Medicine\nFor „Earth Sciences and Geography“ at least B2.1 in German (CEFR) is \nrequired",
+          "to": "Medicine"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine is not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "sorbonne-university-faculty-of-letters",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "quota_unit",
+          "from": "slot",
+          "to": "person"
+        },
+        {
+          "field": "gpa_required",
+          "from": 2.0,
+          "to": 2.8
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French B2 minimum",
+          "to": "At Sorbonne Université, most courses are taught in French, with the exception of certain language departments where courses are often taught in both the learned language and French.\nSorbonne Université accepts students with a B2 level of French, however, a C1 level is highly recommended for students that are not studying in a language department. Especially for those studying History, History of Art, Philosophy and Sociology, a good understanding of the French language is necessary. Students can provide a certification written by a French teacher from their home university to prove their French language level."
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/23",
+          "to": "03/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "04/20",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/30",
+          "to": "09/20"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/28",
+          "to": "10/20"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to courses in the Faculty of Letters, taught in French.",
+          "to": "Exchange is limited to courses in the Faculty of Letters."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "institut-national-des-sciences-appliquees-de-lyon",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Specific majors only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "esce-ecole-superieure-du-commerce-exterieur",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "N/A",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aalborg-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "vienna-university-of-economics-and-business",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Level B2 according to the Common European Framework of Reference (CEFR). No official certificate required, as we trust our partners only nominate students who fulfill this requirement.",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "CEFR C1 German"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "available_areas",
+          "from": "Business and Economics",
+          "to": "More than 350 English-taught courses are offered each term, covering all core fields of business and\neconomics as well as related areas."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Specific majors only"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "WU is a business and economics university; exchange students may choose courses from all its course topics.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "aoyama-gakuin-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "11/31",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "emory-university",
+      "date": "2026-12-11",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "02/13"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-10T07:17:50.590223+00:00"
+  "generated_at": "2026-12-11T08:49:26.085780+00:00"
 }
