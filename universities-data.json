@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:23:51.349067Z",
+  "generated_at": "2026-12-12T13:47:52.097908Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -17862,12 +17862,12 @@
       }
     },
     {
-      "slug": "university-of-toronto-mississauge-campus",
+      "slug": "university-of-toronto-mississauga-campus",
       "last_updated": null,
       "cover_image_url": "",
       "cover_image_credit": "",
       "cover_image_kind": "",
-      "university_name": "University of Toronto- Mississauge campus",
+      "university_name": "University of Toronto- Mississauga campus",
       "website": "https://learningabroad.utoronto.ca/schools/yonsei-university/",
       "continent": "Americas",
       "country": "Canada",
@@ -17908,8 +17908,8 @@
       "recent_factsheet": "",
       "additional_link": "https://learningabroad.utoronto.ca/inbound-visiting/student-exchange-fact-sheet/#UTSG",
       "campus_map_url": "",
-      "campus_lat": null,
-      "campus_lng": null,
+      "campus_lat": 43.5502208,
+      "campus_lng": -79.6626584,
       "scholarship": "",
       "notes": "",
       "transcript_info": "",

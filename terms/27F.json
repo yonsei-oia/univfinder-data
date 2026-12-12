@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-12T13:23:52.164824+00:00",
+  "generated_at": "2026-12-12T13:47:53.588244+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -630,13 +630,13 @@
     },
     "simon-fraser-university": {
       "round_status": "open",
-      "quota": 7,
+      "quota": 4,
       "term_note": ""
     },
     "simon-fraser-university-beedie-school-of-business": {
-      "round_status": "not_offered",
-      "quota": null,
-      "term_note": "Places are shared with Simon Fraser University (university-wide). Apply via Simon Fraser University (university-wide); places are shared."
+      "round_status": "open",
+      "quota": 3,
+      "term_note": ""
     },
     "singapore-management-university": {
       "round_status": "open",
@@ -1208,7 +1208,7 @@
       "quota": 2,
       "term_note": ""
     },
-    "university-of-toronto-mississauge-campus": {
+    "university-of-toronto-mississauga-campus": {
       "round_status": "open",
       "quota": 8,
       "term_note": ""
