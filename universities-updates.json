@@ -6585,7 +6585,315 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "bishop-s-university",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_one_semester",
+          "from": "N",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "ge3",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "English test requirements (test type and minimum score) vary by host university. All non-native English speakers must submit an English test score with the application. Check the brochures of all preferred hosts, since you may be placed at a school other than your first choice."
+        },
+        {
+          "field": "available_areas",
+          "from": "Engineering Only",
+          "to": "Engineering only. Students in other majors may be considered case by case only if they show a demonstrated commitment to engineering. Course offerings and eligibility vary by host university, so check each host's brochure before listing it as a preference."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Except Engineering",
+          "to": "Non-engineering study (except case-by-case exceptions). Restrictions differ by host university."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "western-washington-university",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "Exchange students are allowed to take any courses at WWU. However, there are some limitations to enrollment in the following areas: College of Business courses, Environmental Studies, Chemistry, Computer Science, Political Science, Biology, Geology, Physical Education, Kinesiology, Health and Recreation, Communications, English, Psychology, Education and Teaching English to Speakers of Other Languages (TESOL) courses. Audition or portfolio is required for admission to some Music and Art classes.\n\nRegarding Physical Education classes: All Physical Education classes have additional charges. This means that the normal exchange tuition waivers provided by WWU will not cover PE classes. So, PE classes will not be an option unless students choose to pay the additional charge per credit fee themselves.\nRegarding online classes: Online courses are not available for exchange students. Please do not register for online courses.\nThere is no guarantee of being able to enroll in all desired courses, so flexibility is required and the courses requested may not be the actual courses taken while at WWU. Course enrollment is often at the discretion of the course instructor and/or academic department, or depends on the space available in any given course. Information about academic departments https://www.wwu.edu/department-directory and courses offered, https://admin.wwu.edu/pls/wwis/wwsktime.SelClass .",
+          "to": "Undergraduate courses in all of WWU's colleges are open to exchange students: https://catalog.wwu.edu/"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Exchange students are allowed to take any courses at WWU. However, there are some limitations to enrollment in the following areas: College of Business courses, Environmental Studies, Chemistry, Computer Science, Political Science, Biology, Geology, Physical Education, Kinesiology, Health and Recreation, Communications, English, Psychology, Education and Teaching English to Speakers of Other Languages (TESOL) courses. Audition or portfolio is required for admission to some Music and Art classes.\nRegarding Physical Education classes: All Physical Education classes have additional charges. This means that the normal exchange tuition waivers provided by WWU will not cover PE classes. So, PE classes will not be an option unless students choose to pay the additional charge per credit fee themselves.\nRegarding online classes: Online courses are not available for exchange students. Please do not register for online courses.\nThere is no guarantee of being able to enroll in all desired courses, so flexibility is required and the courses requested may not be the actual courses taken while at WWU. Course enrollment is often at the discretion of the course instructor and/or academic department, or depends on the space available in any given course. Information about academic departments https://www.wwu.edu/department-directory and courses offered,courses offered: https://wwu.via-trm.com/visitor-programs-v2.",
+          "to": "Exchange students can usually take any course. Upper-level Music and Art classes may require an audition or portfolio, and Design program courses are not available. Physical Education classes carry an extra per-credit fee that the exchange tuition waiver does not cover. Courses offered 100% online are not available. Enrollment in specific courses is not guaranteed and often depends on the instructor, department or available space. Departments: https://www.wwu.edu/department-directory · Classes: https://registrar.wwu.edu/browse-classes"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-washington",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.2
+        },
+        {
+          "field": "toefl_total",
+          "from": 83,
+          "to": 76
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "105 recommended",
+          "to": "Recommended 92 (tests before January 21, 2026). New TOEFL scale: minimum 4.0, recommended 5.0."
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/15"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "03/15",
+          "to": "04/01"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "08/01",
+          "to": "08/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "08/15",
+          "to": "09/01"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-wharton-school-of-business",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.2
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "TOEFL iBT 100 (new TOEFL score of 5), IELTS 7.0, or Duolingo 130. The English test must be taken within two years of the application deadline."
+        },
+        {
+          "field": "available_areas",
+          "from": "1. A nominated student’s major must be within the list of majors in the Wharton School of Business\n See here for a list of majors: https://admissions.upenn.edu/academics/exploring-academics\n 2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.",
+          "to": "1. A nominated student’s major as listed on the transcript must be within the list of majors in the Wharton School of Business. Students cannot be nominated for a minor or second major only. See here for a list of majors: https://admissions.upenn.edu/learning-at-penn/majors-minors\n2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "• Exchange students are eligible to take undergraduate courses up to the 4999-level.\n • Two of the four courses must be in the admitting college/school. The remaining two\n courses can be within the admitting college/school or in another college/school.\n • If a student takes five courses, three of the five courses need to be within the\n admitting college/school.\n • Students are not permitted to take graduate-level courses OR courses in Penn’s\n Law, Medical, Dental, or Veterinary Schools.",
+          "to": "• Exchange students are eligible to take undergraduate courses up to the 4999-level and must enroll in at least four course units per semester.\n• Students may enroll in up to two courses outside their admitting school per semester. Non-Wharton students may enroll in no more than one Wharton course per semester.\n• Students are not permitted to take graduate-level courses OR courses in Penn’s Law, Medical, Dental, or Veterinary Schools.\n• Exchange students to the Wharton School may not enroll in more than two finance courses per semester."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pennsylvania-arts-and-sciences-engineering-and-applied-science",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": 3.2
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "TOEFL iBT 100 (new TOEFL score of 5), IELTS 7.0, or Duolingo 130. The English test must be taken within two years of the application deadline."
+        },
+        {
+          "field": "available_areas",
+          "from": "1. A nominated student’s major must be within the list of majors in the College of Arts and Sciences or Engineering. \n See here for a list of majors: https://admissions.upenn.edu/academics/exploring-academics\n 2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.",
+          "to": "1. A nominated student’s major as listed on the transcript must be within the list of majors in the College of Arts and Sciences or Engineering. Students cannot be nominated for a minor or second major only. See here for a list of majors: https://admissions.upenn.edu/learning-at-penn/majors-minors\n2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.\n3. Architecture majors must submit a portfolio for studio placement."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "• Exchange students are eligible to take undergraduate courses up to the 4999-level.\n • Two of the four courses must be in the admitting college/school. The remaining two\n courses can be within the admitting college/school or in another college/school.\n\n • Wharton School of Business\n\n• If a student takes five courses, three of the five courses need to be within the\n admitting college/school.\n • Students are not permitted to take graduate-level courses OR courses in Penn’s\n Law, Medical, Dental, or Veterinary Schools.",
+          "to": "• Exchange students are eligible to take undergraduate courses up to the 4999-level and must enroll in at least four course units per semester.\n• Students may enroll in up to two courses outside their admitting school per semester. Non-Wharton students may enroll in no more than one Wharton course per semester.\n• Students are not permitted to take graduate-level courses OR courses in Penn’s Law, Medical, Dental, or Veterinary Schools."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "stony-brook-university",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "TOEFL iBT 80 (score of 4 on the new TOEFL scale for tests taken after January 21, 2026), IELTS 6.5, or Duolingo 105. TOEFL MyBest Scores are not accepted."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "1. All except for areas of Health Science programs, Education and Graduate level students.\n2. Courses in Dance, Languages, Theatre Arts and Cinema & Cultural Studies will be limited.\n3. Business/Accounting major students are only allowed to register for a maximum of 3 BUS/ACC courses per semester, the courses will be selected every semester adn a list will be sent our to the students prior to registration. To meet the minimum course load, business major students will be require to also select courses from other academic departments on campus.\n4. Restricted courses: Health-sciences and Pharmacology subjects and Writing 101 & 102, CSE 316, CSE 320, CSE 416\n5. Limited courses: Theater Arts, Dance and some language courses\n6. CSE/ISE: Limit 2 courses per semester\n7. ACC/BUS: Limit 2 courses per semester",
+          "to": "1.Restricted: Health Sciences (HAD/HCW), School of Medicine, School of Nursing, School of Dental Medicine, and Pharmacology subjects; AMS 325; BUS 301, BUS 487, BUS 488, and BUS graduate courses; CSE 316, CSE 320, CSE 416, and CSE graduate courses; ECO 108, ECO 359; EEO (Electrical Engineering Online); EGL 204, EGL 301, EGL 360, EGL 440, EGL 441, EGL 454; MEC 225, MEC 316, MEC 317, MEC 325, MEC 411, MEC 440, MEC 441; PSY 310; WRT 101 & 102.\n2. Limited: Arts, Biology, Chemistry, Dance, Mechanical Engineering, Political Science, Theater, and some language courses.\n3. CSE/ISE: limit of 2 courses per semester. ACC/BUS: limit of 2 courses per semester.\n4. Course load: minimum 12 and maximum 17 U.S. credits in the first semester (academic year students may take up to 19 credits in the second semester with a GPA of 3.0 or higher)."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "arizona-state-university",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "https://studyabroad.asu.edu/_customtags/ct_FileRetrieve.cfm?File_ID=213572",
+          "to": "Ira A. Fulton Schools of Engineering: engineering majors (including Computer Science) face additional enrollment restrictions. John Shufeldt School of Medicine and Medical Engineering: exchange students cannot enroll in any of its courses. Other colleges may also limit enrollment; see Academic Program Restrictions: https://mystudyabroad.asu.edu/international/academic-info"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-waterloo",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/restricted-courses-undergraduate",
+          "to": "Undergraduate exchange students may take at most two Computer Science courses per term, including cross-listed courses. Architecture has very limited space at all levels; architecture applicants need at least two years of study and a 75% average. Full list of restricted courses: https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/restricted-courses-undergraduate"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-montreal",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "03/01",
+          "to": "03/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba-asper-school-of-business",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_nomination_deadline",
+          "from": "06/15",
+          "to": "03/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "1. Limited: Architecture, Engineering, Social Work\n 2. Unavailable Faculties and schools: Health Sciences, Education, I.H. Asper School of Business\n 3. Unavailable Courses: Honours courses in Psychology and English, Computer Science courses(1000-4000 level)",
+          "to": "1. Unavailable faculties and schools: Architecture, Education, Engineering, Health Sciences, I.H. Asper School of Business\n2. Limited: Law, Social Work\n3. Unavailable courses: Honours courses in Psychology and English, Computer Science courses (1000-4000 level)"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-british-columbia",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/coming-ubc-exchange/register-courses-ubc-exchange",
+          "to": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration/arts-program-restrictions",
+          "to": "Engineering courses: engineering majors only. Computer Science (CPSC): Computer Science majors nominated in the first round only, with proof of prerequisites. Law: first-round nomination only. Commerce and Arts have their own restrictions: https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration/arts-program-restrictions"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "simon-fraser-university-beedie-school-of-business",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "With minimum score of 20 in each of the four components",
+          "to": "No section below 20 (TOEFL tests taken before the January 2026 scale change). New TOEFL scale: overall 4.5 with no section below 4.0."
+        },
+        {
+          "field": "available_areas",
+          "from": "SFU Beedie offers courses in a variety of different concentrations: Entreprenuership and Innovation, Fianance, Human Resources Management, International Business, Management Information Systems, Marketing, Operations Management, Strategic Analaysis",
+          "to": "SFU Beedie offers courses in eight concentrations: Entrepreneurship and Innovation, Finance, Human Resource Management, International Business, Management Information Systems, Marketing, Operations Management and Strategic Analysis. Course outlines: https://www.sfu.ca/beedie/current-students/undergraduate/academic-advising/plan-your-term/course-outlines.html"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "simon-fraser-university",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "With minimum score of 20 in each of the four components",
+          "to": "No section below 20 (TOEFL tests taken before the January 2026 scale change). New TOEFL scale: overall 4.5 with no section below 4.0."
+        },
+        {
+          "field": "available_areas",
+          "from": "1. Undergraduate courses are numbered 100-400. Undegraduate students may take courses from multiple subject areas. \n2. For courses with pre-requiste, students need to check if they completed any equivalent courses in their home university and ensure that the courses are indicated in their home university transcript. Please see the below link for course outlines. \nhttps://www.sfu.ca/outlines.html",
+          "to": "Undergraduate courses are numbered 100-400. Undegraduate students may take courses from multiple subject areas. 2. For courses with pre-requiste, students need to check if they completed any equivalent courses in their home university and ensure that the courses are indicated in their home university transcript. Please see the below link for course outlines. https://www.sfu.ca/outlines.html 3. On the application, undergraduates list at least eight preferred courses (most take three to five). SFU tries to accommodate requests but cannot guarantee specific courses."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Please note that some subjects and courses have restrictions for inbound exchange/sutdy abroad students. Please see these restrictions here; they are updated each summer: www.sfu.ca/students/exchange/academic-information.html",
+          "to": "Some subjects and courses are restricted for exchange students; the list is updated each summer: http://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html. The Stephens Family School of Medicine is not open to exchange students. Most Beedie School of Business courses are open only to students coming through business exchange agreements. Writing-intensive (W) and quantitative (Q) courses require proof of English literacy or quantitative background."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "brock-university",
+      "date": "2026-12-12",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "Course Restrictions:\n – Internship and experiential placement courses (such as Co-op and community placements)\n – GAME program courses\n – Teacher Service Education courses (8P00/8F00 and above)",
+          "to": "Closed to exchange students: Nursing, upper-level Accounting, GAME Design, teacher education courses (EDUC 8P**), Education (EDBE), upper-level English/Creative Writing, Film Production (FLIC), Masters Preparation Certificate in Education, Professional Masters Preparation, and co-op/internship courses. Very limited: Education, Computer Science, Child and Youth Studies, Visual Arts (Studio Art), Dramatic Arts, Music and Accounting. Courses with \"0N\" codes carry no credit and are not available. Some art courses require a portfolio."
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-12T09:03:13.237387+00:00"
+  "generated_at": "2026-12-12T13:15:25.580422+00:00"
 }

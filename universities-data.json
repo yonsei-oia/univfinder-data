@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:03:13.237387Z",
+  "generated_at": "2026-12-12T13:15:25.580422Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -18282,7 +18282,7 @@
       "gpa_required": 3.1,
       "fall_one_semester": "Y",
       "fall_calendar_year": "Y",
-      "spring_one_semester": "N",
+      "spring_one_semester": "Y",
       "spring_calendar_year": "N",
       "academic_system": "Semester",
       "toefl_total": 90,
@@ -18299,16 +18299,16 @@
       "major_restriction": "",
       "major_restriction_note": "",
       "major_restriction_source": "",
-      "admission_notes": "",
+      "admission_notes": "Your exchange courses should match your field of study at Yonsei unless the agreement says otherwise, and Yonsei must approve your course selection. Course offerings are posted only a few months before each semester, so some courses may not be available. English proof: IELTS 6.5 or TOEFL 90; see https://www.ubishops.ca/future-current-students/admission-process/providing-proof-of-english-language-proficiency/ Bishop's also accepts a letter from Yonsei confirming English proficiency.",
       "fall_nomination_deadline": "03/15",
       "fall_application_deadline": "04/01",
       "spring_nomination_deadline": "09/15",
       "spring_application_deadline": "10/01",
       "academic_calendar": "https://www.ubishops.ca/academic-programs/academic-calendar/",
-      "housing_info": "https://www.ubishops.ca/future-current-students/student-campus-%20life/residence/apply-to-residence/",
+      "housing_info": "https://www.ubishops.ca/future-current-students/student-campus-life/residence/ — Exchange students are welcome to apply for on-campus residence; applications open around mid-June for fall and early November for winter. On-campus students can usually move in on the Saturday before classes. Estimated cost per semester: accommodation about CAD 2,950 and meals about CAD 3,266 (amounts may change each year). Off-campus listings: https://off-campus-housing.ubishops.ca/",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
-      "additional_link": "https://www.ubishops.ca/wp-content/uploads/Factsheet-2026-2027-updated-Sept16.pdf",
+      "recent_factsheet": "https://drive.google.com/file/d/13PnkR8JKafK1h9ACBzN-rwqutEdNLs_r/view?usp=drivesdk",
+      "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 45.3612321,
       "campus_lng": -71.8413609,
@@ -18320,36 +18320,48 @@
       "content": {
         "about_text": "",
         "why_yonsei": "",
-        "campus_location": "Google Maps\n\nCampus Map\n\nVirtual Campus Tour",
+        "campus_location": "",
         "accommodation": "",
-        "student_tips": "☀️교환대학의 크기, 지리적 위치, 기후 등\n\n“ 캐나다의 작은 유럽으로 유명한 Quebec city 까지도 차로 2시간 반, Ottawa를 거쳐 Toronto까지는 차로 6시간 반 정도 걸립니다. 미국 국경을 넘어 New York 까지 고속버스로 약 10시간이니, 한 번쯤 다녀올 만 하다고 생각합니다.” \n출처: “겨울학기 Bishop's University (2016 봄학기)”\n\n“날씨는 9월 한달은 딱 가을 날씨로 한낮에는 가끔 덥지만 선선하니 좋았고…” \n출처: “Bishop에서의 가을 학기 (2019 가을학기)”\n\n🏞️ 대학 주변 환경\n\n“또한 쉐브룩은 여름과 가을의 아름다운 경치로 유명한데, 사람들이 자전거를 타고 경치를 즐길 수 있도록 여러 경로의 자전거 도로를 잘 정비해 놓았습니다. 자전거는 학교나 쉐브룩의 자전거 대여점에서 빌릴 수 있습니다” \n출처: “후회없었던 선택, BU!! (2013 가을학기)”\n\n“치안에 관해서 쉐브룩과 레녹스빌은 모두 안전한 편입니다. 목요일 밤부터 시작되는 주말이면 새벽 2~3시에도 학생들이 거리를 활보하고 다니는 것을 볼 수 있으며, 학교 안 역시 씨큐리티가 항상 순찰을 돌기 때문에 치안에 관해서 걱정하지 않아도 됩니다.” \n출처: “후회없었던 선택, BU!! (2013 가을학기)”\n\n“Lion에서는 요일마다 다른 파티가 있으며, 가면 학교 친구들을 만날 수 있으니 가보는 것도 좋다. 예들 들어 수요일에는 Chicken Wing night, 금요일에는 Karaoke night 등 다양하다.” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n🍽️ 거주 형태, 식사\n\n“경쟁률이 높은 기숙사입니다. 거실과 주방이 있고 각자의 개인실과 두 개의 화장실이 있는 일반 가정집 같은 형태입니다. 4명이 사용하고, 항상 파티 분위기에 서로 친구들을 스스럼없이 초대하는 분위기입니다. ” \n출처: “겨울학기 Bishop's University(2016 봄학기)”\n\n“가장 조용한 기숙사 중 하나입니다. 룸메이트와 함께 사용하는 2인실과 혼자 사는 1인실이 있습니다. ” \n출처: “겨울학기 Bishop's University(2016 봄학기)”\n\n“개인적으로 위치는 가장 좋다고 생각합니다. 식당까지 1분, gym까지 1분, paterson까지 3분, 강의동까지 7분이 걸립니다. ” \n출처: “겨울학기 Bishop's University(2016 봄학기)”\n\n📚 수업, 도서관\n\n“일단 수업 내용들은 생각보다 그렇게 어렵지도 쉽지도 않고 그냥 연세대학교 전공 수업 2천-3천 단위…”\n출처: “Bishop에서의 가을 학기 (2019 가을학기)”\n\n“이 학교는 모든 과목이 절대평가로 50점 이상이면 pass, 미만이면 fail로 성적이 나온다.” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n“ 도서관의 경우는 캠퍼스 학생 수가 얼마 되지 않는 것 처럼, 아담한 사이즈를 자랑하지만, 다양한 공부 장소와 방대한 책을 보유하고 있으며, 스터디룸도 각 층 별로 많기에 쉽게 자주 이용이 가능합니다” \n출처: “Bishop's University (2016 봄학기)”\n\n➕ 기타\n\n“교환학생을 가기까지 준비하는 과정, 결정하는 데에 들었던 시간 등이 짧지 않았지만 그만큼 가치 있고, 잊을 수 없는 경험을 가지고 돌아왔다” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n“영어를 배우는 가장 좋은 방법은 영어권 나라에서 생활하는 것이라는 것을 또 크게 느꼈다” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n“가장 큰 도움을 받을 수 있는 곳은 학교 내에 유일한 한국인 교수님이신 이경영교수님 이시겠죠. 학교 내에 한국 학생은 교환학생 제외 아무도 없을 뿐더러, 한국인 교수님도 한 분 뿐이 안계셔서 정말 큰 힘이 됩니다” \n출처: “Bishop's University (2016 봄학기)”",
-        "academic_requirements": "",
+        "student_tips": "All courses are taught in English, but Sherbrooke is French-speaking, and French courses and the OUI Experience help you practise. Bishop's is small (about 2,800 full-time students), about 1.5 hours from Montreal and 45 minutes from the Vermont border. Each semester has a reading week (late October for fall, early March for winter). International Welcome runs a few days before classes; Orientation Week is optional and may charge a fee.\n\n☀️교환대학의 크기, 지리적 위치, 기후 등\n\n“ 캐나다의 작은 유럽으로 유명한 Quebec city 까지도 차로 2시간 반, Ottawa를 거쳐 Toronto까지는 차로 6시간 반 정도 걸립니다. 미국 국경을 넘어 New York 까지 고속버스로 약 10시간이니, 한 번쯤 다녀올 만 하다고 생각합니다.” \n출처: “겨울학기 Bishop's University (2016 봄학기)”\n\n“날씨는 9월 한달은 딱 가을 날씨로 한낮에는 가끔 덥지만 선선하니 좋았고…” \n출처: “Bishop에서의 가을 학기 (2019 가을학기)”\n\n🏞️ 대학 주변 환경\n\n“또한 쉐브룩은 여름과 가을의 아름다운 경치로 유명한데, 사람들이 자전거를 타고 경치를 즐길 수 있도록 여러 경로의 자전거 도로를 잘 정비해 놓았습니다. 자전거는 학교나 쉐브룩의 자전거 대여점에서 빌릴 수 있습니다” \n출처: “후회없었던 선택, BU!! (2013 가을학기)”\n\n“치안에 관해서 쉐브룩과 레녹스빌은 모두 안전한 편입니다. 목요일 밤부터 시작되는 주말이면 새벽 2~3시에도 학생들이 거리를 활보하고 다니는 것을 볼 수 있으며, 학교 안 역시 씨큐리티가 항상 순찰을 돌기 때문에 치안에 관해서 걱정하지 않아도 됩니다.” \n출처: “후회없었던 선택, BU!! (2013 가을학기)”\n\n“Lion에서는 요일마다 다른 파티가 있으며, 가면 학교 친구들을 만날 수 있으니 가보는 것도 좋다. 예들 들어 수요일에는 Chicken Wing night, 금요일에는 Karaoke night 등 다양하다.” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n🍽️ 거주 형태, 식사\n\n“경쟁률이 높은 기숙사입니다. 거실과 주방이 있고 각자의 개인실과 두 개의 화장실이 있는 일반 가정집 같은 형태입니다. 4명이 사용하고, 항상 파티 분위기에 서로 친구들을 스스럼없이 초대하는 분위기입니다. ” \n출처: “겨울학기 Bishop's University(2016 봄학기)”\n\n“가장 조용한 기숙사 중 하나입니다. 룸메이트와 함께 사용하는 2인실과 혼자 사는 1인실이 있습니다. ” \n출처: “겨울학기 Bishop's University(2016 봄학기)”\n\n“개인적으로 위치는 가장 좋다고 생각합니다. 식당까지 1분, gym까지 1분, paterson까지 3분, 강의동까지 7분이 걸립니다. ” \n출처: “겨울학기 Bishop's University(2016 봄학기)”\n\n📚 수업, 도서관\n\n“일단 수업 내용들은 생각보다 그렇게 어렵지도 쉽지도 않고 그냥 연세대학교 전공 수업 2천-3천 단위…”\n출처: “Bishop에서의 가을 학기 (2019 가을학기)”\n\n“이 학교는 모든 과목이 절대평가로 50점 이상이면 pass, 미만이면 fail로 성적이 나온다.” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n“ 도서관의 경우는 캠퍼스 학생 수가 얼마 되지 않는 것 처럼, 아담한 사이즈를 자랑하지만, 다양한 공부 장소와 방대한 책을 보유하고 있으며, 스터디룸도 각 층 별로 많기에 쉽게 자주 이용이 가능합니다” \n출처: “Bishop's University (2016 봄학기)”\n\n➕ 기타\n\n“교환학생을 가기까지 준비하는 과정, 결정하는 데에 들었던 시간 등이 짧지 않았지만 그만큼 가치 있고, 잊을 수 없는 경험을 가지고 돌아왔다” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n“영어를 배우는 가장 좋은 방법은 영어권 나라에서 생활하는 것이라는 것을 또 크게 느꼈다” \n출처: “Unforgettable memories in BU (2019 가을학기)”\n\n“가장 큰 도움을 받을 수 있는 곳은 학교 내에 유일한 한국인 교수님이신 이경영교수님 이시겠죠. 학교 내에 한국 학생은 교환학생 제외 아무도 없을 뿐더러, 한국인 교수님도 한 분 뿐이 안계셔서 정말 큰 힘이 됩니다” \n출처: “Bishop's University (2016 봄학기)”",
+        "academic_requirements": "Quebec regulations require all international and exchange students to buy the mandatory Cowan health insurance (about CAD 443 for fall, CAD 530 for winter, or CAD 711 for two terms; amounts may change each year). One-term students need only a TRV or eTA to enter Canada; students staying more than six months also need a Quebec Acceptance Certificate (CAQ) and a study permit. Internships are not allowed during the exchange.\n\nhttps://www.ubishops.ca/admissions/admission-requirements/exchange-students/\n\nhttps://www.ubishops.ca/academics/academic-calendar/\n\nhttps://www.ubishops.ca/living-on-campus/",
         "useful_links": [
           {
-            "label": "Academic calendar",
-            "url": "https://www.ubishops.ca/academic-programs/academic-calendar/"
+            "label": "https://www.ubishops.ca/bishops-international/student-exchange-and-study-abroad-programs/",
+            "url": "https://www.ubishops.ca/bishops-international/student-exchange-and-study-abroad-programs/"
           },
           {
-            "label": "Incoming exchange students",
-            "url": "https://www.ubishops.ca/bishops-international/international-students/incoming-exchange-students/"
+            "label": "https://www.ubishops.ca/academic-programs/academic-calendar/sessional-dates/",
+            "url": "https://www.ubishops.ca/academic-programs/academic-calendar/sessional-dates/"
           },
           {
-            "label": "ubishops.ca",
-            "url": "https://www.ubishops.ca/"
+            "label": "https://www.ubishops.ca/bishops-international/international-students/immigration-procedures/",
+            "url": "https://www.ubishops.ca/bishops-international/international-students/immigration-procedures/"
           },
           {
-            "label": "Data=!3m1!4b1!4m6!3m5!1s0x4cb7b2aab5780cbb:0x16a45007822d3009!8m2!3d45.3620588!4d 71.8455367!16zL20vMDF5OWNq",
-            "url": "https://www.google.com/maps/place/Bishop’s+University/@45.3620588,-71.8481063,17z/data=!3m1!4b1!4m6!3m5!1s0x4cb7b2aab5780cbb:0x16a45007822d3009!8m2!3d45.3620588!4d-71.8455367!16zL20vMDF5OWNq?entry=ttu"
+            "label": "https://www.ubishops.ca/bishops-international/international-students/health-insurance/",
+            "url": "https://www.ubishops.ca/bishops-international/international-students/health-insurance/"
           },
           {
-            "label": "Directions and maps",
-            "url": "https://www.ubishops.ca/contact-us/directions-and-maps/"
+            "label": "https://off-campus-housing.ubishops.ca/",
+            "url": "https://off-campus-housing.ubishops.ca/"
+          },
+          {
+            "label": "https://www.ubishops.ca/future-current-students/money-matters/tuition-and-fees/",
+            "url": "https://www.ubishops.ca/future-current-students/money-matters/tuition-and-fees/"
           }
         ],
         "video_links": [
           {
-            "label": "YouTube",
-            "url": "https://www.youtube.com/watch?v=b3jXSX349GE"
+            "label": "Accommodations and Conference Services from Bishop's University",
+            "url": "https://www.youtube.com/watch?v=jBaUpuqCxgo"
+          },
+          {
+            "label": "Join the Multiversity",
+            "url": "https://youtu.be/cTUe39Zfgp4?si=clQlNFE8IZ9zY_FT"
+          },
+          {
+            "label": "You’re Going to LOVE it Here! - Bishop’s University",
+            "url": "https://www.youtube.com/watch?v=Vc4LsiACFlY"
           }
         ],
         "gallery_urls": [],
@@ -18421,7 +18433,7 @@
       "academic_calendar": "https://registrar.yorku.ca/enrol/dates/",
       "housing_info": "https://www.yorku.ca/housing/",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1xgIkSnQWkC1N0f27ow3qAN2s3UK51JlQ/view?usp=drivesdk",
       "additional_link": "https://yorkinternational.yorku.ca/files/2025/09/2026-27-Incoming-Exchange-Fact-Sheet-Updated.pdf?x49746",
       "campus_map_url": "",
       "campus_lat": 43.7743325,
@@ -18521,7 +18533,7 @@
       "website": "https://globale3.studioabroad.com/index.cfm?FuseAction=Programs.ListAll",
       "continent": "Other",
       "country": "Other",
-      "language_of_instruction_1": "",
+      "language_of_instruction_1": "English",
       "language_of_instruction_2": "",
       "quota": 4,
       "quota_unit": "slot",
@@ -18541,13 +18553,13 @@
       "toefl_new_speaking": null,
       "toefl_new_writing": null,
       "lang2_level": "",
-      "language_other_notes": "",
-      "available_areas": "Engineering Only",
-      "restricted_areas": "Except Engineering",
+      "language_other_notes": "English test requirements (test type and minimum score) vary by host university. All non-native English speakers must submit an English test score with the application. Check the brochures of all preferred hosts, since you may be placed at a school other than your first choice.",
+      "available_areas": "Engineering only. Students in other majors may be considered case by case only if they show a demonstrated commitment to engineering. Course offerings and eligibility vary by host university, so check each host's brochure before listing it as a preference.",
+      "restricted_areas": "Non-engineering study (except case-by-case exceptions). Restrictions differ by host university.",
       "major_restriction": "Specific majors only",
       "major_restriction_note": "GE3 is open to engineering students only.",
       "major_restriction_source": "https://www.iie.org/programs/global-e3",
-      "admission_notes": "Students are highly encouraged to list 3-5 placement preferences in their application. We try to honor every student’s first preference but due to the number of applications received and the availability at each institution, we are not always able to honor the first preference.\nIf the student is not placed at their first-choice school, this does not mean they were “rejected” from that school. It simply means that, due to a variety of factors, we were unable to accommodate their first-choice request and their application was forwarded to the next available placement preference.",
+      "admission_notes": "Students are highly encouraged to list 3-5 placement preferences in their application. We try to honor every student’s first preference but due to the number of applications received and the availability at each institution, we are not always able to honor the first preference.\nIf the student is not placed at their first-choice school, this does not mean they were “rejected” from that school. It simply means that, due to a variety of factors, we were unable to accommodate their first-choice request and their application was forwarded to the next available placement preference.\nSome hosts require a letter of recommendation; be prepared to submit one if your final placement requires it, even if your first choice does not. Students applying to the United States must upload a bank statement showing sufficient funds. List any courses you must take at the host in your application.",
       "fall_nomination_deadline": "03/01",
       "fall_application_deadline": "03/01",
       "spring_nomination_deadline": "09/15",
@@ -18561,18 +18573,23 @@
       "campus_lat": null,
       "campus_lng": null,
       "scholarship": "",
-      "notes": "GE3 (Global Engineering Education Exchange) is not a single university but a global consortium of engineering schools administered by the Institute of International Education (IIE), with around 70 member universities in more than 20 countries. It is open to undergraduate engineering students only. Through GE3 you study for a semester or a full year at a member university abroad while continuing to pay tuition at Yonsei. The available host universities and their course offerings vary, so please review the GE3 member list and consult OIA when choosing a destination.",
+      "notes": "GE3 (Global Engineering Education Exchange) is not a single university but a consortium of engineering schools administered by the Institute of International Education (IIE). As of August 2026, Yonsei students can be placed at 65 member universities outside Korea (29 in the United States and 36 in 15 other countries and regions). You do not apply to one university directly: list 3-5 preferred host universities, and IIE places you at one of them based on availability. Your first choice is not guaranteed. Host capacity changes every cycle, and some members may not accept students in a given semester. Open to undergraduate engineering students only. You continue to pay tuition at Yonsei.",
       "transcript_info": "",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
-        "about_text": "",
-        "why_yonsei": "",
+        "about_text": "Global E3 (Global Engineering Education Exchange) was founded in 1995 by a group of U.S. universities and is administered by the Institute of International Education (IIE). It lets engineering students spend a semester or a year at a member university abroad on a tuition-swap basis, and some hosts also offer internships or research placements. Yonsei joined in 2025.",
+        "why_yonsei": "One application gives you access to engineering schools that Yonsei has no bilateral exchange with. Member universities open to Yonsei students (Capacity Chart, August 2026):\n\nUnited States (29): Boise State University, Case Western Reserve University, City College of New York, Clemson University, Embry-Riddle Aeronautical University, Georgia Institute of Technology, Illinois Institute of Technology, Lehigh University, Louisiana State University, Michigan Technological University, Mississippi State University, Missouri University of Science & Technology, New Jersey Institute of Technology, New York University, Olin College of Engineering, Rensselaer Polytechnic Institute, Rose-Hulman Institute of Technology, Stevens Institute of Technology, Texas Tech University, University of Florida, University of Illinois at Urbana-Champaign, University of Michigan, University of Pittsburgh, University of Portland, University of Rochester, University of Tulsa, University of Utah, University of Wisconsin-Madison, Western Carolina University\n\nEurope (19): Bilbao School of Engineering, Universidad Politécnica de Madrid, Universidad Pontificia Comillas (Spain); Chalmers University of Technology, Lund University (Sweden); DTU - Technical University of Denmark; ENSEA, INSA Lyon, Université de Technologie de Troyes (France); HAW Hamburg, HM Munich University of Applied Sciences, RWTH Aachen University (Germany); KU Leuven (Belgium); LUT University (Finland); Politecnico di Milano, Sapienza University (Italy); University of Leeds, University of Sheffield (UK); University of Twente (Netherlands)\n\nAsia-Pacific (11): Chinese University of Hong Kong, City University of Hong Kong, Hong Kong Polytechnic University (Hong Kong); Xiamen University (China); Tohoku University (Japan); Nanyang Technological University (Singapore); Institut Teknologi Bandung (Indonesia); Universiti Teknologi PETRONAS (Malaysia); University of Melbourne, University of New South Wales, University of Newcastle (Australia)\n\nMiddle East (3): Khalifa University (UAE); Koç University (Türkiye); Technion - Israel Institute of Technology (Israel) Latin America (3): Instituto Tecnológico de Buenos Aires (Argentina); Tecnológico de Monterrey (Mexico); Universidad de los Andes (Colombia)",
         "campus_location": "",
         "accommodation": "",
         "student_tips": "",
         "academic_requirements": "",
-        "useful_links": [],
+        "useful_links": [
+          {
+            "label": "https://globale3.studioabroad.com/",
+            "url": "https://globale3.studioabroad.com/"
+          }
+        ],
         "video_links": [],
         "gallery_urls": [],
         "social_links": []
@@ -18665,7 +18682,7 @@
       "cover_image_credit": "Wikimedia Commons",
       "cover_image_kind": "logo",
       "university_name": "Western Washington University",
-      "website": "",
+      "website": "https://isss.wwu.edu/",
       "continent": "Americas",
       "country": "United States",
       "language_of_instruction_1": "English",
@@ -18689,19 +18706,19 @@
       "toefl_new_writing": null,
       "lang2_level": "",
       "language_other_notes": "",
-      "available_areas": "Exchange students are allowed to take any courses at WWU. However, there are some limitations to enrollment in the following areas: College of Business courses, Environmental Studies, Chemistry, Computer Science, Political Science, Biology, Geology, Physical Education, Kinesiology, Health and Recreation, Communications, English, Psychology, Education and Teaching English to Speakers of Other Languages (TESOL) courses. Audition or portfolio is required for admission to some Music and Art classes.\n\nRegarding Physical Education classes: All Physical Education classes have additional charges. This means that the normal exchange tuition waivers provided by WWU will not cover PE classes. So, PE classes will not be an option unless students choose to pay the additional charge per credit fee themselves.\nRegarding online classes: Online courses are not available for exchange students. Please do not register for online courses.\nThere is no guarantee of being able to enroll in all desired courses, so flexibility is required and the courses requested may not be the actual courses taken while at WWU. Course enrollment is often at the discretion of the course instructor and/or academic department, or depends on the space available in any given course. Information about academic departments https://www.wwu.edu/department-directory and courses offered, https://admin.wwu.edu/pls/wwis/wwsktime.SelClass .",
-      "restricted_areas": "Exchange students are allowed to take any courses at WWU. However, there are some limitations to enrollment in the following areas: College of Business courses, Environmental Studies, Chemistry, Computer Science, Political Science, Biology, Geology, Physical Education, Kinesiology, Health and Recreation, Communications, English, Psychology, Education and Teaching English to Speakers of Other Languages (TESOL) courses. Audition or portfolio is required for admission to some Music and Art classes.\nRegarding Physical Education classes: All Physical Education classes have additional charges. This means that the normal exchange tuition waivers provided by WWU will not cover PE classes. So, PE classes will not be an option unless students choose to pay the additional charge per credit fee themselves.\nRegarding online classes: Online courses are not available for exchange students. Please do not register for online courses.\nThere is no guarantee of being able to enroll in all desired courses, so flexibility is required and the courses requested may not be the actual courses taken while at WWU. Course enrollment is often at the discretion of the course instructor and/or academic department, or depends on the space available in any given course. Information about academic departments https://www.wwu.edu/department-directory and courses offered,courses offered: https://wwu.via-trm.com/visitor-programs-v2.",
+      "available_areas": "Undergraduate courses in all of WWU's colleges are open to exchange students: https://catalog.wwu.edu/",
+      "restricted_areas": "Exchange students can usually take any course. Upper-level Music and Art classes may require an audition or portfolio, and Design program courses are not available. Physical Education classes carry an extra per-credit fee that the exchange tuition waiver does not cover. Courses offered 100% online are not available. Enrollment in specific courses is not guaranteed and often depends on the instructor, department or available space. Departments: https://www.wwu.edu/department-directory · Classes: https://registrar.wwu.edu/browse-classes",
       "major_restriction": "Open",
       "major_restriction_note": "College of Business, Computer Science, Psychology, Education and several other areas have limited enrollment; Physical Education carries extra fees and online courses are not available.",
       "major_restriction_source": "",
-      "admission_notes": "English requirements(others): IELTS 6.5",
+      "admission_notes": "English requirements (others): IELTS 6.0 or Duolingo 105.",
       "fall_nomination_deadline": "03/15",
       "fall_application_deadline": "04/01",
       "spring_nomination_deadline": "10/01",
       "spring_application_deadline": "10/15",
       "academic_calendar": "https://registrar.wwu.edu/important-dates-deadlines",
-      "housing_info": "https://housing.wwu.edu/life-on-campus/birnam-wood",
-      "housing_guaranteed": "",
+      "housing_info": "https://housing.wwu.edu/ — Exchange students live on campus in four-person Birnam Wood Apartments (with kitchens) or Buchanan Towers. Married or family housing is not available; single rooms may be available at extra cost. Housing application deadlines: early May for fall, mid-November for winter and early March for spring quarter. Estimated cost: about US$2,000 per quarter for Birnam Wood; meal plans are optional (the unlimited plan is about US$2,200 per quarter, and cheaper plans exist). Amounts may change each year.",
+      "housing_guaranteed": "No",
       "recent_factsheet": "https://wwu2.sharepoint.com/:f:/r/sites/GPO/Shared%20Documents/Western%20Washington%20University%20-%20Exchange%20Outreach%20Materials?d=wb266da796a194284834839e72cd3568b&csf=1&web=1&e=5cWrFl",
       "additional_link": "https://housing.wwu.edu/life-on-campus/birnam-wood",
       "campus_map_url": "",
@@ -18717,20 +18734,40 @@
         "why_yonsei": "WWU offers Yonsei students an English-taught exchange in the scenic Pacific Northwest, with small classes (a student-to-faculty ratio of about 17 to 1) and easy access to mountains, sea, and the cities of Seattle and Vancouver. Exchange students may take courses across most areas, with some enrolment limitations in certain subjects.",
         "campus_location": "WWU's campus sits in Bellingham, a relaxed coastal city between Bellingham Bay and Mount Baker, with the San Juan Islands offshore and both Seattle and Vancouver within easy reach.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "WWU runs on quarters (fall: September–December, winter: January–March, spring: April–June). 12-18 quarter credits are generally equal to 8-12 US semester credits or 16-24 ECTS. Course enrollment is often at the instructor's or department's discretion, so prepare alternatives. Students ride Bellingham buses free with a student pass, and the WWU Outdoor Center rents gear and runs guided trips. A typical one-quarter budget with Birnam Wood and the unlimited meal plan is about US$6,900; amounts may change each year.",
+        "academic_requirements": "Exchange students must register for at least 12 credits per quarter (usually 3-4 courses) to keep J-1 visa status; a typical load is 12-15 credits. All international students are automatically enrolled in the WWU LewerMark health insurance plan (about US$520 per quarter) unless they waive it with proof of equivalent coverage through the J-1 insurance compliance form. A quarterly International Student Support Fee (about US$175) also applies. Amounts may change each year. After acceptance, WWU issues a DS-2019 for the J-1 visa.",
         "useful_links": [
           {
-            "label": "Exchanges (Education Abroad)",
+            "label": "https://studyabroad.wwu.edu/exchanges",
             "url": "https://studyabroad.wwu.edu/exchanges"
           },
           {
-            "label": "Incoming Students (ISSS)",
+            "label": "https://isss.wwu.edu/incoming-students",
             "url": "https://isss.wwu.edu/incoming-students"
           },
           {
-            "label": "International",
+            "label": "https://www.wwu.edu/international",
             "url": "https://www.wwu.edu/international"
+          },
+          {
+            "label": "https://registrar.wwu.edu/term-dates",
+            "url": "https://registrar.wwu.edu/term-dates"
+          },
+          {
+            "label": "https://registrar.wwu.edu/browse-classes",
+            "url": "https://registrar.wwu.edu/browse-classes"
+          },
+          {
+            "label": "https://catalog.wwu.edu/",
+            "url": "https://catalog.wwu.edu/"
+          },
+          {
+            "label": "https://housing.wwu.edu/",
+            "url": "https://housing.wwu.edu/"
+          },
+          {
+            "label": "https://www.lewermark.com/school-detail/?SID=wwu",
+            "url": "https://www.lewermark.com/school-detail/?SID=wwu"
           }
         ],
         "video_links": [],
@@ -19062,14 +19099,14 @@
       "quota_unit": "slot",
       "accepts_undergrad": "Y",
       "accepts_grad": "N",
-      "gpa_required": 3.4,
+      "gpa_required": 3.2,
       "fall_one_semester": "Y",
       "fall_calendar_year": "Y",
       "spring_one_semester": "Y",
       "spring_calendar_year": "Y",
       "academic_system": "Quarter",
-      "toefl_total": 83,
-      "toefl_subscores": "105 recommended",
+      "toefl_total": 76,
+      "toefl_subscores": "Recommended 92 (tests before January 21, 2026). New TOEFL scale: minimum 4.0, recommended 5.0.",
       "toefl_new_overall": null,
       "toefl_new_reading": null,
       "toefl_new_listening": null,
@@ -19082,21 +19119,21 @@
       "major_restriction": "Restricted",
       "major_restriction_note": "Professional and fee-based programmes (Business, Information School, Medicine, Nursing, Pharmacy) and Art/Design studio courses are not open; Business, CSE and other popular areas are very limited.",
       "major_restriction_source": "https://www.washington.edu/studyabroad/visitingexchange/academics-2/",
-      "admission_notes": "English requirements(others): We also accept the IELTS (minimum 6, recommended 7), and Duolingo (minimum 105, recommedned 120)",
-      "fall_nomination_deadline": "03/01",
-      "fall_application_deadline": "03/15",
-      "spring_nomination_deadline": "08/01",
-      "spring_application_deadline": "08/15",
+      "admission_notes": "English requirements (others): IELTS minimum 6.0 (recommended 7.0), Duolingo minimum 110 (recommended 131).",
+      "fall_nomination_deadline": "03/15",
+      "fall_application_deadline": "04/01",
+      "spring_nomination_deadline": "08/15",
+      "spring_application_deadline": "09/01",
       "academic_calendar": "https://www.washington.edu/students/reg/calendar.html",
-      "housing_info": "https://www.ielp.uw.edu/life-at-uw/housing",
+      "housing_info": "http://www.washington.edu/studyabroad/visitingexchange/practical-matters/housing/ — On-campus housing is available to exchange students who indicate interest in the UW exchange application and apply by the housing priority deadline; there are also many off-campus options. On-campus housing: https://hfs.uw.edu/Home",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1XZvzlDyR3BHI1hAfcDGSuoQ5xOPiKC4P/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 47.6554303,
       "campus_lng": -122.3001692,
       "scholarship": "",
-      "notes": "",
+      "notes": "UW requirement: minimum GPA 3.0 out of 4.0",
       "transcript_info": "Transcripts usually arrive in August for spring and around June for fall.",
       "change_note": "",
       "hide_from_students": "N",
@@ -19105,8 +19142,8 @@
         "why_yonsei": "Yonsei students on a university-wide exchange are admitted through the College of Arts & Sciences, which spans art, humanities, natural sciences, and social sciences. While students are admitted through this college, they are not strictly limited to its courses and may take classes in other areas, though departments may require evidence of relevant prior coursework or prerequisites. Please note that professional and fee-based programs, including the Foster School of Business, Information School, and the Schools of Medicine, Nursing, and Pharmacy, are not open to exchange students, and Business and STEM courses such as Computer Science and Engineering have limited availability because degree students are given priority.",
         "campus_location": "The university's main campus is in Seattle, a major city in the Pacific Northwest of the United States. The campus is known for its setting near the city and waterfront.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "Exchange students are admitted to the College of Arts & Sciences but may take other courses if they meet the requirements. Business and STEM courses (especially Computer Science and Engineering) give priority to degree-seeking and departmental exchange students, so plan alternatives. No course is guaranteed, and you are responsible for confirming credit transfer with Yonsei. There are more than 1,000 student organizations, and CIRCLE supports international students.",
+        "academic_requirements": "UW runs on 10-week quarters, and full-time enrollment is 12-18 credits (typically 3-4 courses). The exchange tuition waiver covers tuition and technology fees up to 18 credits but not the U-PASS transit pass, ISHIP health insurance or course fees. Students come on a J-1 visa: after acceptance they submit proof of finances and receive an electronic DS-2019. University-wide exchanges are for undergraduates only.",
         "useful_links": [
           {
             "label": "Visiting and Exchange Study Abroad",
@@ -19119,6 +19156,30 @@
           {
             "label": "College of Arts & Sciences Departments",
             "url": "https://artsci.washington.edu/all-departments"
+          },
+          {
+            "label": "http://www.washington.edu/studyabroad/visitingexchange/practical-matters/housing/",
+            "url": "http://www.washington.edu/studyabroad/visitingexchange/practical-matters/housing/"
+          },
+          {
+            "label": "https://iss.washington.edu/resources/health-insurance/",
+            "url": "https://iss.washington.edu/resources/health-insurance/"
+          },
+          {
+            "label": "http://www.washington.edu/students/crscat",
+            "url": "http://www.washington.edu/students/crscat"
+          },
+          {
+            "label": "http://www.washington.edu/students/timeschd",
+            "url": "http://www.washington.edu/students/timeschd"
+          },
+          {
+            "label": "https://www.washington.edu/studyabroad/proof-of-finances/",
+            "url": "https://www.washington.edu/studyabroad/proof-of-finances/"
+          },
+          {
+            "label": "https://www.washington.edu/circle/",
+            "url": "https://www.washington.edu/circle/"
           }
         ],
         "video_links": [],
@@ -19374,7 +19435,7 @@
       "quota_unit": "slot",
       "accepts_undergrad": "Y",
       "accepts_grad": "N",
-      "gpa_required": 3.4,
+      "gpa_required": 3.2,
       "fall_one_semester": "Y",
       "fall_calendar_year": "Y",
       "spring_one_semester": "Y",
@@ -19388,13 +19449,13 @@
       "toefl_new_speaking": 4.5,
       "toefl_new_writing": 4.5,
       "lang2_level": "",
-      "language_other_notes": "",
-      "available_areas": "1. A nominated student’s major must be within the list of majors in the Wharton School of Business\n See here for a list of majors: https://admissions.upenn.edu/academics/exploring-academics\n 2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.",
-      "restricted_areas": "• Exchange students are eligible to take undergraduate courses up to the 4999-level.\n • Two of the four courses must be in the admitting college/school. The remaining two\n courses can be within the admitting college/school or in another college/school.\n • If a student takes five courses, three of the five courses need to be within the\n admitting college/school.\n • Students are not permitted to take graduate-level courses OR courses in Penn’s\n Law, Medical, Dental, or Veterinary Schools.",
+      "language_other_notes": "TOEFL iBT 100 (new TOEFL score of 5), IELTS 7.0, or Duolingo 130. The English test must be taken within two years of the application deadline.",
+      "available_areas": "1. A nominated student’s major as listed on the transcript must be within the list of majors in the Wharton School of Business. Students cannot be nominated for a minor or second major only. See here for a list of majors: https://admissions.upenn.edu/learning-at-penn/majors-minors\n2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.",
+      "restricted_areas": "• Exchange students are eligible to take undergraduate courses up to the 4999-level and must enroll in at least four course units per semester.\n• Students may enroll in up to two courses outside their admitting school per semester. Non-Wharton students may enroll in no more than one Wharton course per semester.\n• Students are not permitted to take graduate-level courses OR courses in Penn’s Law, Medical, Dental, or Veterinary Schools.\n• Exchange students to the Wharton School may not enroll in more than two finance courses per semester.",
       "major_restriction": "Specific majors only",
       "major_restriction_note": "Exchange is limited to business students admitted to the Wharton School; at least half of courses must be in Wharton.",
       "major_restriction_source": "https://global.upenn.edu/pennabroad/exchangeatpenn",
-      "admission_notes": "UPenn would accept the TOEFL results within 18 months",
+      "admission_notes": "The English test must be taken within two years of the application deadline. Extensions from one semester to a full academic year are not allowed. Students who wish to study two semesters must be nominated for the full academic year.",
       "fall_nomination_deadline": "03/01",
       "fall_application_deadline": "03/20",
       "spring_nomination_deadline": "09/01",
@@ -19402,19 +19463,19 @@
       "academic_calendar": "https://almanac.upenn.edu/penn-academic-calendar",
       "housing_info": "https://residential-services.business-services.upenn.edu/room-selection#Exchange",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1QJee-u2iHuRTjcJ7fou5pZaj8U6goOfM/view?usp=drivesdk",
       "additional_link": "https://drive.google.com/file/d/1dYMr0waIZ-7Y5gWZjie3lRQ-ArNAnNPD/view?usp=share_link",
       "campus_map_url": "",
       "campus_lat": null,
       "campus_lng": null,
       "scholarship": "",
-      "notes": "",
+      "notes": "Penn requirement: minimum GPA 3.0 out of 4.0",
       "transcript_info": "Transcripts usually arrive around June for spring and around February for fall.",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
         "about_text": "The Wharton School is the undergraduate and graduate business school of the University of Pennsylvania, an Ivy League institution founded in 1740 in Philadelphia. Established in 1881, Wharton is the world's first collegiate business school and is consistently ranked among the top business schools internationally. The language of instruction is English.",
-        "why_yonsei": "Wharton is suited to Yonsei students whose major falls within the list of majors offered by the Wharton School of Business and who wish to study at a leading United States business school. Exchange students may take undergraduate courses up to the 4999 level, and at least two of four courses (or three of five) must be in the admitting school. Please note that students are not permitted to take graduate-level courses or any courses in Penn's Law, Medical, Dental, or Veterinary Schools, and some courses require proof of completed prerequisites or instructor permission.",
+        "why_yonsei": "Wharton is suited to Yonsei students whose major falls within the list of majors offered by the Wharton School of Business and who wish to study at a leading United States business school. Exchange students may take undergraduate courses up to the 4999 level and up to two courses per semester outside the Wharton School, and they may take no more than two finance courses per semester. Please note that students are not permitted to take graduate-level courses or any courses in Penn's Law, Medical, Dental, or Veterinary Schools, and some courses require proof of completed prerequisites or instructor permission.",
         "campus_location": "Wharton is part of the University of Pennsylvania's campus on the western edge of Philadelphia, Pennsylvania, which covers more than 300 acres of urban landscape.",
         "accommodation": "",
         "student_tips": "",
@@ -19450,7 +19511,7 @@
       "quota_unit": "slot",
       "accepts_undergrad": "Y",
       "accepts_grad": "N",
-      "gpa_required": 3.4,
+      "gpa_required": 3.2,
       "fall_one_semester": "Y",
       "fall_calendar_year": "Y",
       "spring_one_semester": "Y",
@@ -19464,13 +19525,13 @@
       "toefl_new_speaking": 4.5,
       "toefl_new_writing": 4.5,
       "lang2_level": "",
-      "language_other_notes": "",
-      "available_areas": "1. A nominated student’s major must be within the list of majors in the College of Arts and Sciences or Engineering. \n See here for a list of majors: https://admissions.upenn.edu/academics/exploring-academics\n 2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.",
-      "restricted_areas": "• Exchange students are eligible to take undergraduate courses up to the 4999-level.\n • Two of the four courses must be in the admitting college/school. The remaining two\n courses can be within the admitting college/school or in another college/school.\n\n • Wharton School of Business\n\n• If a student takes five courses, three of the five courses need to be within the\n admitting college/school.\n • Students are not permitted to take graduate-level courses OR courses in Penn’s\n Law, Medical, Dental, or Veterinary Schools.",
+      "language_other_notes": "TOEFL iBT 100 (new TOEFL score of 5), IELTS 7.0, or Duolingo 130. The English test must be taken within two years of the application deadline.",
+      "available_areas": "1. A nominated student’s major as listed on the transcript must be within the list of majors in the College of Arts and Sciences or Engineering. Students cannot be nominated for a minor or second major only. See here for a list of majors: https://admissions.upenn.edu/learning-at-penn/majors-minors\n2. Some courses require proof of successful completion of pre-requisites or instructor permission to register. Students should work with the appropriate academic advisor or instructor upon arrival at Penn for registration in these courses.\n3. Architecture majors must submit a portfolio for studio placement.",
+      "restricted_areas": "• Exchange students are eligible to take undergraduate courses up to the 4999-level and must enroll in at least four course units per semester.\n• Students may enroll in up to two courses outside their admitting school per semester. Non-Wharton students may enroll in no more than one Wharton course per semester.\n• Students are not permitted to take graduate-level courses OR courses in Penn’s Law, Medical, Dental, or Veterinary Schools.",
       "major_restriction": "Specific majors only",
       "major_restriction_note": "Exchange is limited to students whose major is in Arts and Sciences or Engineering; at least half of courses must be in the admitting school.",
       "major_restriction_source": "https://global.upenn.edu/pennabroad/exchangeatpenn",
-      "admission_notes": "UPenn would accept the TOEFL results within 18 months\nStudents who are not in their leave of absence more than 1 semester before the exchange program.",
+      "admission_notes": "The English test must be taken within two years of the application deadline. Students who are not in their leave of absence more than 1 semester before the exchange program. Extensions from one semester to a full academic year are not allowed. Students who wish to study two semesters must be nominated for the full academic year.",
       "fall_nomination_deadline": "03/01",
       "fall_application_deadline": "03/20",
       "spring_nomination_deadline": "09/01",
@@ -19478,19 +19539,19 @@
       "academic_calendar": "https://almanac.upenn.edu/penn-academic-calendar",
       "housing_info": "https://residential-services.business-services.upenn.edu/room-selection#Exchange (We do not offer summer housing for calendar year students)",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1X0On04B8OSTNbqk3o5nVjg2aus8xNrnw/view?usp=drivesdk",
       "additional_link": "https://drive.google.com/file/d/1dYMr0waIZ-7Y5gWZjie3lRQ-ArNAnNPD/view?usp=share_link",
       "campus_map_url": "",
       "campus_lat": null,
       "campus_lng": null,
       "scholarship": "",
-      "notes": "",
+      "notes": "Penn requirement: minimum GPA 3.0 out of 4.0",
       "transcript_info": "Transcripts usually arrive in June for spring and around June for fall.",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
         "about_text": "The University of Pennsylvania is a private Ivy League research university in the United States, founded in 1740. This exchange covers its College of Arts and Sciences and the School of Engineering and Applied Science, which together span the humanities, natural and social sciences, and a wide range of engineering disciplines. The language of instruction is English.",
-        "why_yonsei": "Penn offers Yonsei students a place at a leading Ivy League institution, with English-taught undergraduate coursework in arts, sciences, and engineering. A nominated student's major must fall within the list of majors in the College of Arts and Sciences or Engineering, and exchange students may take undergraduate courses up to the 4999 level. Please note that courses in the Wharton School of Business and in Penn's Law, Medical, Dental, and Veterinary Schools, as well as graduate-level courses, are not open to exchange students, and at least half of a student's courses must be within the admitting college.",
+        "why_yonsei": "Penn offers Yonsei students a place at a leading Ivy League institution, with English-taught undergraduate coursework in arts, sciences, and engineering. A nominated student's major must fall within the list of majors in the College of Arts and Sciences or Engineering, and exchange students may take undergraduate courses up to the 4999 level. Students may take up to two courses per semester outside the admitting school, including no more than one Wharton course per semester. Please note that courses in Penn's Law, Medical, Dental, and Veterinary Schools, as well as graduate-level courses, are not open to exchange students.",
         "campus_location": "The university occupies an urban campus in the University City district of Philadelphia, Pennsylvania, close to the city centre and well connected by public transit.",
         "accommodation": "",
         "student_tips": "",
@@ -19946,7 +20007,7 @@
       "academic_calendar": "https://registrar.miami.edu/dates-and-deadlines/academic-calendars/index.html",
       "housing_info": "https://hrl.studentaffairs.miami.edu/",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1cmk1yHvkhD0vpkd5TbM8m2oNtvz5bRqc/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 25.7172725,
@@ -20577,7 +20638,7 @@
         "why_yonsei": "UC offers Yonsei students an English-taught exchange at one of nine California campuses through UCEAP Reciprocity, with access to the same courses and services as UC students and a UC transcript at the end. Students usually take 14 to 17 units per term and may begin in the fall (August/September) or the January term, but not the spring quarter. Please note that \"impacted\" (very popular) courses and some majors may be closed to reciprocity students, who are placed after UC degree-seeking students for those classes.",
         "campus_location": "The UC system spans nine undergraduate campuses across California, from the San Francisco Bay Area and the Central Valley to Los Angeles, San Diego, and the coast — offering a wide range of settings from large urban campuses to seaside college towns.",
         "accommodation": "",
-        "student_tips": "",
+        "student_tips": "Prepare study plans for three or four UC campuses, because UCEAP places many students at campuses other than their first choice. Living costs in California are high, especially at coastal or urban campuses; inland campuses tend to be cheaper. Most UC campuses use 10-week quarters (Davis, Irvine, Los Angeles, Riverside, Santa Cruz, Santa Barbara, San Diego), while Berkeley and Merced use 15-week semesters. Architecture and related majors have very few places for exchange students. Following UCEAP guidance, Yonsei nominates no more than 2 students to the UC Berkeley College of Environmental Design (Architecture, Landscape Architecture, Urban Studies) and no more than 2 to UCLA Architecture for Fall 2027. For the January 2028 start, Yonsei nominates no more than 2 students to UC Berkeley Architecture and no more than 2 to UCLA Architecture; a UC Berkeley Urban Studies applicant may be nominated in addition. Landscape Architecture is also offered at UC Davis, and Urban Studies at UC Irvine and UC San Diego.",
         "academic_requirements": "",
         "useful_links": [
           {
@@ -20971,7 +21032,7 @@
       "academic_calendar": "http://registrar.osu.edu/staff/bigcal.asp",
       "housing_info": "http://www.housing.osu.edu/",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1lOLyHlj2YkaOmlXxyYEr39U27fyHgaHQ/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 40.0056982,
@@ -21269,9 +21330,9 @@
       "toefl_new_speaking": 3.0,
       "toefl_new_writing": 3.0,
       "lang2_level": "",
-      "language_other_notes": "",
+      "language_other_notes": "TOEFL iBT 80 (score of 4 on the new TOEFL scale for tests taken after January 21, 2026), IELTS 6.5, or Duolingo 105. TOEFL MyBest Scores are not accepted.",
       "available_areas": "All except restricted -https://www.stonybrook.edu/sb/bulletin/current/courses/browse/byabbreviation/",
-      "restricted_areas": "1. All except for areas of Health Science programs, Education and Graduate level students.\n2. Courses in Dance, Languages, Theatre Arts and Cinema & Cultural Studies will be limited.\n3. Business/Accounting major students are only allowed to register for a maximum of 3 BUS/ACC courses per semester, the courses will be selected every semester adn a list will be sent our to the students prior to registration. To meet the minimum course load, business major students will be require to also select courses from other academic departments on campus.\n4. Restricted courses: Health-sciences and Pharmacology subjects and Writing 101 & 102, CSE 316, CSE 320, CSE 416\n5. Limited courses: Theater Arts, Dance and some language courses\n6. CSE/ISE: Limit 2 courses per semester\n7. ACC/BUS: Limit 2 courses per semester",
+      "restricted_areas": "1.Restricted: Health Sciences (HAD/HCW), School of Medicine, School of Nursing, School of Dental Medicine, and Pharmacology subjects; AMS 325; BUS 301, BUS 487, BUS 488, and BUS graduate courses; CSE 316, CSE 320, CSE 416, and CSE graduate courses; ECO 108, ECO 359; EEO (Electrical Engineering Online); EGL 204, EGL 301, EGL 360, EGL 440, EGL 441, EGL 454; MEC 225, MEC 316, MEC 317, MEC 325, MEC 411, MEC 440, MEC 441; PSY 310; WRT 101 & 102.\n2. Limited: Arts, Biology, Chemistry, Dance, Mechanical Engineering, Political Science, Theater, and some language courses.\n3. CSE/ISE: limit of 2 courses per semester. ACC/BUS: limit of 2 courses per semester.\n4. Course load: minimum 12 and maximum 17 U.S. credits in the first semester (academic year students may take up to 19 credits in the second semester with a GPA of 3.0 or higher).",
       "major_restriction": "Restricted",
       "major_restriction_note": "Health Sciences, Medicine, Nursing, Dental Medicine, Pharmacology and Education are not open to exchange students; some other courses are limited.",
       "major_restriction_source": "https://www.stonybrook.edu/commcms/studyabroad/incoming/semester-program",
@@ -21289,7 +21350,7 @@
       "campus_lat": 40.9090809,
       "campus_lng": -73.1205518,
       "scholarship": "",
-      "notes": "",
+      "notes": "SBU requirement: minimum GPA 2.8 out of 4.0",
       "transcript_info": "Transcripts usually arrive in June for spring and in January for fall.",
       "change_note": "",
       "hide_from_students": "N",
@@ -22303,7 +22364,7 @@
       "academic_calendar": "https://www.linfield.edu/academics/academic-calendars/index.html",
       "housing_info": "https://www.linfield.edu/life-at-linfield/residence-life/housing/index.html",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1A2upMAOANXRN-owhkq8-KNd8_7FqeLa8/view?usp=drivesdk",
       "additional_link": "https://www.linfield.edu/ipo/friendship-families.html",
       "campus_map_url": "",
       "campus_lat": 45.1984734,
@@ -23135,7 +23196,7 @@
       "lang2_level": "",
       "language_other_notes": "",
       "available_areas": "https://studyabroad.asu.edu/_customtags/ct_FileRetrieve.cfm?File_ID=213572",
-      "restricted_areas": "https://studyabroad.asu.edu/_customtags/ct_FileRetrieve.cfm?File_ID=213572",
+      "restricted_areas": "Ira A. Fulton Schools of Engineering: engineering majors (including Computer Science) face additional enrollment restrictions. John Shufeldt School of Medicine and Medical Engineering: exchange students cannot enroll in any of its courses. Other colleges may also limit enrollment; see Academic Program Restrictions: https://mystudyabroad.asu.edu/international/academic-info",
       "major_restriction": "Restricted",
       "major_restriction_note": "Medicine, Journalism (JMC) and Barrett Honors College courses are not open to exchange students; most Nursing and Teacher's College courses are restricted.",
       "major_restriction_source": "https://goglobal.asu.edu/international/academic-info",
@@ -23145,7 +23206,7 @@
       "spring_nomination_deadline": "08/01",
       "spring_application_deadline": "09/01",
       "academic_calendar": "https://studyabroad.asu.edu/_customtags/ct_FileRetrieve.cfm?File_ID=060575767B733F02720670060703721C010D05011A017007721C027770747573010505767103047B0271",
-      "housing_info": "https://goglobal.asu.edu/international/housing — On-campus housing is limited and not guaranteed; exchange students are usually placed in upper-division (3rd/4th-year) housing. Submitting the ASU Housing application is a binding contract and requires a non-refundable application fee (US$225; amounts may change each year). For spring, applications usually open in late October and close in mid-November, and placement notices may arrive as late as December. Traditional residence halls require a meal plan. Spring-only students who cancel more than 14 days after their placement notice or after check-in may be charged a late fee (US$550), and releases from mid-January onward carry a cancellation fee (US$750). Never hold an ASU housing contract and an off-campus lease at the same time. Off-campus listings: https://offcampushousing.asu.edu/listing",
+      "housing_info": "Apply for on-campus housing only if you genuinely intend to live there if assigned, not as a back-up while signing an off-campus lease. If you accept a placement and later choose to live off campus, you may still be charged under the ASU Housing contract, and moving out early does not guarantee a refund or prorated charges. The Global Education Office cannot waive housing fees. Housing fees and deadlines: https://housing.asu.edu/resources",
       "housing_guaranteed": "No",
       "recent_factsheet": "",
       "additional_link": "https://studyabroad.asu.edu/_customtags/ct_FileRetrieve.cfm?File_ID=213572",
@@ -23153,7 +23214,7 @@
       "campus_lat": 33.4213174,
       "campus_lng": -111.9331631,
       "scholarship": "",
-      "notes": "",
+      "notes": "Costs at ASU (approximate, per semester; amounts may change each year): mandatory ASU health insurance US$1,300–2,000 (cannot be waived), student-initiated fees US$402–550, and an Advanced Technology Fee of US$100 (new from Fall 2026). Tuition is waived under the exchange agreement. Applicants complete a Cost Quiz as part of the ASU application.",
       "transcript_info": "Transcripts usually arrive in June for spring and in February for fall.",
       "change_note": "",
       "hide_from_students": "N",
@@ -23540,7 +23601,7 @@
       "lang2_level": "",
       "language_other_notes": "",
       "available_areas": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/undergraduate-course-selection",
-      "restricted_areas": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/restricted-courses-undergraduate",
+      "restricted_areas": "Undergraduate exchange students may take at most two Computer Science courses per term, including cross-listed courses. Architecture has very limited space at all levels; architecture applicants need at least two years of study and a 75% average. Full list of restricted courses: https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/restricted-courses-undergraduate",
       "major_restriction": "Restricted",
       "major_restriction_note": "Several programmes, including Accounting and Financial Management, Arts and Business, GBDA, HRM and Science and Business, are not open; Architecture, Optometry and Pharmacy require a matching home major, and many other courses are restricted.",
       "major_restriction_source": "https://uwaterloo.ca/international-experience/exchange-and-study-abroad/come-waterloo/how-to-apply/undergraduate-course-selection/course-restrictions-undergraduate-exchange-students",
@@ -23550,8 +23611,8 @@
       "spring_nomination_deadline": "08/01",
       "spring_application_deadline": "09/01",
       "academic_calendar": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/once-im-accepted",
-      "housing_info": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/once-im-accepted",
-      "housing_guaranteed": "",
+      "housing_info": "On-campus housing is extremely limited and not guaranteed, especially in fall and winter, so most exchange students live off campus and should start searching as soon as they receive their offer. Housing is easier to find in the spring term. Options: Waterloo Co-operative Residence (https://www.wcri.coop/), Off-Campus Housing (https://uwaterloo.ca/off-campus-housing/) and Campus Housing (https://uwaterloo.ca/campus-housing/upper-year).",
+      "housing_guaranteed": "No",
       "recent_factsheet": "https://uwaterloo.ca/international-experience/sites/default/files/uploads/documents/sso-25-128-inbound-exchange-fact-sheet-2026-2027-compressed.pdf",
       "additional_link": "",
       "campus_map_url": "",
@@ -23559,7 +23620,7 @@
       "campus_lng": -80.5452429,
       "scholarship": "",
       "notes": "70% on 100% scale",
-      "transcript_info": "",
+      "transcript_info": "Students receive an electronic official transcript to share with Yonsei about two months after the term ends (around late February for fall and late June for winter). Waterloo does not send transcripts to Yonsei directly.",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
@@ -23567,20 +23628,40 @@
         "why_yonsei": "Waterloo offers Yonsei students English-taught coursework with particular strength in mathematics, computer science, and engineering. Exchange students should consult Waterloo's undergraduate course-selection and restricted-courses pages, because certain courses are limited or closed to incoming exchange students and some require prerequisites or department approval.",
         "campus_location": "The main campus is located in the city of Waterloo, Ontario, in the Kitchener-Waterloo region of southern Canada, a recognized centre for technology and research.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "Waterloo has three full terms (fall, winter, and spring from May to mid-August), each counting as half a year; the spring term offers full programming and easier housing. Course registration happens after admission, and specific courses are not guaranteed. Offer letters arrive about eight weeks after the application deadline. Exchange Orientation, the International Peer Community and the ICSN help new students settle in.",
+        "academic_requirements": "Undergraduates need a 70% cumulative average (75% for architecture) and must meet Waterloo's English requirements. A full-time load is five courses (2.5 units) per term, with a minimum of three. Fees charged every term include mandatory health insurance (UHIP plus the Studentcare health and dental plan, which can be waived with equivalent coverage) and a student services fee covering unlimited regional transit; fees must be paid before arrival.",
         "useful_links": [
           {
-            "label": "Come to Waterloo on exchange",
+            "label": "https://uwaterloo.ca/student-success/come-waterloo-exchange",
             "url": "https://uwaterloo.ca/student-success/come-waterloo-exchange"
           },
           {
-            "label": "Undergraduate course selection",
+            "label": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/undergraduate-course-selection",
             "url": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/undergraduate-course-selection"
           },
           {
-            "label": "Restricted courses (undergraduate)",
+            "label": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/restricted-courses-undergraduate",
             "url": "https://uwaterloo.ca/student-success/exchange-and-study-abroad/come-waterloo/exchange/restricted-courses-undergraduate"
+          },
+          {
+            "label": "https://uwaterloo.ca/international-student-guide/resources/prepare/prepare-exchange-waterloo",
+            "url": "https://uwaterloo.ca/international-student-guide/resources/prepare/prepare-exchange-waterloo"
+          },
+          {
+            "label": "https://uwaterloo.ca/future-students/admissions/english-language-requirements",
+            "url": "https://uwaterloo.ca/future-students/admissions/english-language-requirements"
+          },
+          {
+            "label": "https://uwaterloo.ca/finance/student-financial-services/incidental-fees",
+            "url": "https://uwaterloo.ca/finance/student-financial-services/incidental-fees"
+          },
+          {
+            "label": "https://www.wcri.coop/",
+            "url": "https://www.wcri.coop/"
+          },
+          {
+            "label": "https://uwaterloo.ca/off-campus-housing/",
+            "url": "https://uwaterloo.ca/off-campus-housing/"
           }
         ],
         "video_links": [],
@@ -23625,12 +23706,12 @@
       "major_restriction_note": "Engineering, Business, Architecture/Design/Planning, Dentistry, Medicine and Psychoeducation are not open to exchange students; many other programmes have extra conditions, so check the source page.",
       "major_restriction_source": "https://international.umontreal.ca/english/international-students/student-exchange-program/",
       "admission_notes": "1. https://international.umontreal.ca/english/international-students/student-exchange-program/\n 2. English (B2 level) for Bachelor in English Studies: https://admission.umontreal.ca/programmes/baccalaureat-en-etudes-anglaises/structure-du-programme/",
-      "fall_nomination_deadline": "03/01",
+      "fall_nomination_deadline": "03/15",
       "fall_application_deadline": "03/25",
       "spring_nomination_deadline": "09/01",
       "spring_application_deadline": "09/15",
       "academic_calendar": "file:///C:/Users/dai/Downloads/Plus de de.tails sur le calendrier >",
-      "housing_info": "https://vieetudiante.umontreal.ca/a-propos/service/logement-hors-campus",
+      "housing_info": "On-campus housing is mainly for regular UdeM students: very few spots are available for exchange students in the fall term and none in the winter term, so plan for off-campus housing. Help for off-campus housing: https://vieetudiante.umontreal.ca/a-propos/service/logement-hors-campus",
       "housing_guaranteed": "",
       "recent_factsheet": "https://drive.google.com/file/d/1woT3GMDpK1PlMMBfqZpHyh_7y7OW5OrY/view?usp=drivesdk",
       "additional_link": "https://international.umontreal.ca/fileadmin/international/documents/Mobilite/Factsheet_UdeM.pdf",
@@ -23638,7 +23719,7 @@
       "campus_lat": 45.508393,
       "campus_lng": -73.580417,
       "scholarship": "",
-      "notes": "",
+      "notes": "Courses must be chosen from a single program of study (one elective course per term is allowed), and a full-time course load is mandatory. All exchange students are automatically enrolled in UdeM's mandatory group medical insurance (about CAD 300 per term in 2026-27; some students may request an exemption). Non-French-speaking students may take one 3-credit French language course per term (course material about CAD 75).",
       "transcript_info": "",
       "change_note": "",
       "hide_from_students": "N",
@@ -23675,7 +23756,7 @@
       "cover_image_credit": "Wikimedia Commons",
       "cover_image_kind": "photo",
       "university_name": "University of Manitoba - Asper School of Business",
-      "website": "https://umanitoba.ca/international/inbound-exchange",
+      "website": "https://umanitoba.ca/asper/student-experience/asper-exchange-program#inbound-students-coming-to-asper",
       "continent": "Americas",
       "country": "Canada",
       "language_of_instruction_1": "English",
@@ -23705,20 +23786,20 @@
       "major_restriction_note": "Exchange is with the Asper School of Business; courses in other faculties need department approval and may be hard to access.",
       "major_restriction_source": "https://umanitoba.ca/asper/student-experience/asper-exchange-program",
       "admission_notes": "",
-      "fall_nomination_deadline": "06/15",
+      "fall_nomination_deadline": "03/15",
       "fall_application_deadline": "04/01",
       "spring_nomination_deadline": "08/15",
       "spring_application_deadline": "09/01",
       "academic_calendar": "https://umanitoba.ca/registrar/academic-calendar",
-      "housing_info": "",
+      "housing_info": "Apply online for on-campus residence as early as possible; you do not need to wait for your acceptance, and space is limited. Most exchange students have lived in Arthur V. Mauro Residence (single room in a two-bedroom suite, optional meal plan). Residence students pay council and programming fees of about CAD 150, and there is a surcharge for staying over the December/January break. Off-campus apartments usually require a one-year lease. Housing: https://umanitoba.ca/housing",
       "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1248f1VUlkeWpRdQwFX4aebyJQiZHkh3K/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": null,
       "campus_lng": null,
       "scholarship": "",
-      "notes": "",
+      "notes": "All students pay Organization Fees of about CAD 150 per term (varies by number of courses). Exchange students are not covered by Manitoba public health insurance and must buy travel medical insurance for their whole stay. An optional U-Pass bus pass costs about CAD 230 per term. Three to four courses per term are recommended. Students must stay in Winnipeg for the exam period; early exams and resits are not permitted. Estimated costs for a full academic year: CAD 16,750–24,750 including on-campus housing.",
       "transcript_info": "",
       "change_note": "",
       "hide_from_students": "N",
@@ -23776,7 +23857,7 @@
       "lang2_level": "",
       "language_other_notes": "",
       "available_areas": "Agricultural and Food Science(includes Nutrition), School of Art(Fine Arts), Arts(Humanities, Social Sciences), Environment, Earth, and Resources, Kinesiology and Recreation Management, Law, Music, Science",
-      "restricted_areas": "1. Limited: Architecture, Engineering, Social Work\n 2. Unavailable Faculties and schools: Health Sciences, Education, I.H. Asper School of Business\n 3. Unavailable Courses: Honours courses in Psychology and English, Computer Science courses(1000-4000 level)",
+      "restricted_areas": "1. Unavailable faculties and schools: Architecture, Education, Engineering, Health Sciences, I.H. Asper School of Business\n2. Limited: Law, Social Work\n3. Unavailable courses: Honours courses in Psychology and English, Computer Science courses (1000-4000 level)",
       "major_restriction": "Restricted",
       "major_restriction_note": "Architecture, Education, Engineering, Health Sciences and the Asper School of Business are not available to exchange students.",
       "major_restriction_source": "https://umanitoba.ca/sites/default/files/2026-05/2026-27-exchange-info-sheet.pdf",
@@ -23786,8 +23867,8 @@
       "spring_nomination_deadline": "08/01",
       "spring_application_deadline": "09/01",
       "academic_calendar": "https://umanitoba.ca/registrar/academic-calendar",
-      "housing_info": "https://www.umanitoba.ca/housing",
-      "housing_guaranteed": "",
+      "housing_info": "https://www.umanitoba.ca/housing — Housing is not officially guaranteed, but so far every inbound exchange student has secured a room, and living on campus is strongly recommended. Online housing applications open on April 1 for fall and May 1 for winter starts; second-round (winter-only) students should apply as early as possible. Residences run events through the year, with the Active Living Centre (gym) and grocery stores nearby.",
+      "housing_guaranteed": "No",
       "recent_factsheet": "https://umanitoba.ca/sites/default/files/2026-05/2026-27-exchange-info-sheet.pdf",
       "additional_link": "",
       "campus_map_url": "",
@@ -23795,7 +23876,7 @@
       "campus_lng": -97.1617229,
       "scholarship": "",
       "notes": "",
-      "transcript_info": "",
+      "transcript_info": "An electronic official transcript is sent to Yonsei's coordinator (copying the student): mid-to-late January for fall and mid-to-late May for winter and full-year students.",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
@@ -23803,8 +23884,8 @@
         "why_yonsei": "Manitoba offers Yonsei exchange students English-taught courses across faculties including Agricultural and Food Sciences, Art, Arts (Humanities and Social Sciences), Environment, Earth and Resources, Kinesiology and Recreation Management, Law, Music, and Science. Please note that Architecture, Engineering, and Social Work are limited; that Health Sciences, Education, and the I.H. Asper School of Business are not available through this agreement; and that Honours courses in Psychology and English, as well as Computer Science courses (1000-4000 level), cannot be taken. The International Centre supports inbound exchange students with advising and orientation.",
         "campus_location": "The main Fort Garry campus is located on the southern edge of Winnipeg, the capital of Manitoba, along the Red River.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "Winter-only students can be nominated in either the main (March) or second (August) round; the main round is recommended. Main-round students get early course registration from mid-to-late July, and second-round students register as soon as they are accepted. The learning agreement needs many back-up courses, and registrations can be adjusted during the revision period after classes start. The IC Exchange Buddy program pairs you with a Manitoba student who has been on exchange.",
+        "academic_requirements": "Exchange students take at least 9 credit hours (three 3-credit courses) per term; 15 credit hours (five courses) is not recommended unless required. Some 6-credit courses run all year and need both terms for a grade. Graduate admission is competitive and requires a completed four-year bachelor's degree.",
         "useful_links": [
           {
             "label": "Inbound exchange",
@@ -23907,7 +23988,7 @@
       "cover_image_credit": "Wikimedia Commons",
       "cover_image_kind": "photo",
       "university_name": "University of Alberta",
-      "website": "https://www.ualberta.ca/admissions-programs/exchange-programs/incoming-exchange-application-guide/index.html",
+      "website": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/index.html",
       "continent": "Americas",
       "country": "Canada",
       "language_of_instruction_1": "English",
@@ -23942,15 +24023,15 @@
       "spring_nomination_deadline": "08/01",
       "spring_application_deadline": "09/01",
       "academic_calendar": "https://calendar.ualberta.ca/content.php?catoid=39&navoid=12423",
-      "housing_info": "",
-      "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "housing_info": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/housing.html — On-campus housing is guaranteed only for exchange students starting in September who apply in time. Students starting in January should check the housing page and apply as early as possible.",
+      "housing_guaranteed": "No",
+      "recent_factsheet": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/index.html",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 53.52682,
       "campus_lng": -113.5244937,
       "scholarship": "",
-      "notes": "2.9/4.3, Business: 3.2/4.3, Engineering: 3.4/4.3",
+      "notes": "2.9/4.3, Business: 3.2/4.3, Engineering: 3.4/4.3 On-campus housing is guaranteed only for exchange students starting in the fall (September)",
       "transcript_info": "",
       "change_note": "",
       "hide_from_students": "N",
@@ -23959,20 +24040,44 @@
         "why_yonsei": "Alberta offers Yonsei students a fully English-taught exchange in Edmonton, taking three to five courses per term across many faculties. Please note that courses in the Schools of Business, Engineering, Law, and Kinesiology are only available if you are admitted to that faculty for your exchange, and that Art & Design, Computing Science, Drama, and Economics courses are in very high demand and difficult to secure.",
         "campus_location": "The university's North Campus spreads across some 150 buildings on the south bank of the North Saskatchewan River in Edmonton, one of the northernmost major cities in the world and a gateway to the Canadian Rockies.",
         "accommodation": "",
-        "student_tips": "",
+        "student_tips": "UAlberta accepts exchange students for fall (September-December), winter (January-April) or a full year. The course list in your application is not a registration: register as soon as you receive your admission letter, because courses fill quickly. Choose the faculty that offers most of the courses you want, or your application may be denied. Admission letters usually take four to six weeks after a complete application, and there is no application fee for exchange students.",
         "academic_requirements": "",
         "useful_links": [
           {
-            "label": "Incoming Exchange Application Guide",
-            "url": "https://www.ualberta.ca/en/admissions-programs/exchange-programs/incoming-exchange-application-guide/index.html"
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/index.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/index.html"
           },
           {
-            "label": "Programs and Courses",
-            "url": "https://www.ualberta.ca/programs/exchange-students-incoming/incoming-exchange-application-guide/programs-and-courses"
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/admission-requirements/admission-requirements.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/admission-requirements/admission-requirements.html"
           },
           {
-            "label": "Course Restrictions",
-            "url": "https://www.ualberta.ca/programs/exchange-students-incoming/incoming-exchange-application-guide/programs-and-courses/program-restrictions"
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/how-to-apply/deadlines.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/how-to-apply/deadlines.html"
+          },
+          {
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/programs-and-courses/index.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/programs-and-courses/index.html"
+          },
+          {
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/programs-and-courses/program-restrictions.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/programs-and-courses/program-restrictions.html"
+          },
+          {
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/programs-and-courses/course-offerings.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/programs-and-courses/course-offerings.html"
+          },
+          {
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/housing.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/housing.html"
+          },
+          {
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/health-insurance-requirements/index.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/health-insurance-requirements/index.html"
+          },
+          {
+            "label": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/tutition-cost-of-living/index.html",
+            "url": "https://www.ualberta.ca/en/international/study-here/incoming-exchange-application-guide/tutition-cost-of-living/index.html"
           }
         ],
         "video_links": [],
@@ -24011,8 +24116,8 @@
       "toefl_new_writing": null,
       "lang2_level": "",
       "language_other_notes": "",
-      "available_areas": "https://global.ubc.ca/go-global/coming-ubc-study-abroad/coming-ubc-exchange/register-courses-ubc-exchange",
-      "restricted_areas": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration/arts-program-restrictions",
+      "available_areas": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration",
+      "restricted_areas": "Engineering courses: engineering majors only. Computer Science (CPSC): Computer Science majors nominated in the first round only, with proof of prerequisites. Law: first-round nomination only. Commerce and Arts have their own restrictions: https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration/arts-program-restrictions",
       "major_restriction": "Restricted",
       "major_restriction_note": "Medicine, Dentistry, Nursing, Pharmacy, Law, Journalism and several health schools are not open to exchange students.",
       "major_restriction_source": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration",
@@ -24022,9 +24127,9 @@
       "spring_nomination_deadline": "08/25",
       "spring_application_deadline": "09/15",
       "academic_calendar": "https://vancouver.calendar.ubc.ca/",
-      "housing_info": "https://vancouver.housing.ubc.ca/",
-      "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "housing_info": "https://vancouver.housing.ubc.ca/ — On-campus housing at UBC Vancouver is limited and not guaranteed; usually only about 50-60% of exchange students receive an offer, after priority groups and a random lottery. Apply online as soon as you receive your UBC student number (non-refundable application fee CAD 50; amounts may change each year). Offers arrive by email with a deadline to accept and pay a deposit. Split-year students are not guaranteed housing for their second (fall) term. At UBC Okanagan, housing is also not guaranteed, but exchange applicants who apply by the deadline are prioritized.",
+      "housing_guaranteed": "No",
+      "recent_factsheet": "https://drive.google.com/file/d/1SZBmoJeNPLwQT8iZghlBKTU4pFEF2QUR/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 49.2824047,
@@ -24039,20 +24144,44 @@
         "why_yonsei": "UBC offers Yonsei students a fully English-taught exchange in spectacular Vancouver (or at the Okanagan campus), earning credit across undergraduate or graduate courses open to exchange students. A minimum GPA of around B (3.0/4.0) and English proficiency are required, and exchange students pay no tuition, though health insurance and transit fees apply. Please note that the Faculty of Arts has some course-registration restrictions for exchange students.",
         "campus_location": "UBC's main Vancouver campus sits on a forested headland at Point Grey, surrounded by ocean and mountains at the edge of one of the world's most scenic cities.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "Spring (Term 2) students are usually nominated in UBC's second round, so they register later (around November to January) from a more limited set of courses, and Law and Computer Science are not open to them. Second-round students submit course requests through a course survey in late October, after an online information session. Fall and full-year students register over the summer. Registration is not final until the add/drop deadline in the third week of classes, and UBC cannot guarantee specific courses even if Yonsei requires them. Apply only through the Go Global link emailed after nomination, not the regular UBC undergraduate admission portal. After admission, accept the offer in the Applicant Service Centre by the stated deadline (the emailed login link expires after 15 minutes), then create your Campus-Wide Login (CWL). Recommended arrival: the last week of August for fall, the first week of January for spring.",
+        "academic_requirements": "Students must have completed at least one full-time term at Yonsei and hold an average of at least 70% or a B (2.8/4.33 or 3.0/4.0), or rank in the top half of their class. Health insurance is mandatory: one-term students are automatically enrolled in iMED (about CAD 306 per term including the billing fee); full-year students are covered by iMED for the first three months and must then join the BC Medical Services Plan (about CAD 75 per month). Every student taking three or more credits pays the mandatory U-Pass transit fee (about CAD 191 per term). Amounts may change each year.",
         "useful_links": [
           {
-            "label": "Coming to UBC on Exchange",
+            "label": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange",
             "url": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange"
           },
           {
-            "label": "Course Registration (Arts Restrictions)",
+            "label": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration/arts-program-restrictions",
             "url": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-4-course-registration/arts-program-restrictions"
           },
           {
-            "label": "Exchange FAQs",
+            "label": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/exchange-faqs",
             "url": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/exchange-faqs"
+          },
+          {
+            "label": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-3-housing",
+            "url": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/step-3-housing"
+          },
+          {
+            "label": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/key-dates-applying-ubc-exchange",
+            "url": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/key-dates-applying-ubc-exchange"
+          },
+          {
+            "label": "https://courses.students.ubc.ca/",
+            "url": "https://courses.students.ubc.ca/"
+          },
+          {
+            "label": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/english-language-requirements-coming-ubc-exchange",
+            "url": "https://goglobal.ubc.ca/go-global/coming-ubc/coming-ubc-exchange/english-language-requirements-coming-ubc-exchange"
+          },
+          {
+            "label": "https://students.ok.ubc.ca/career-experience/go-global/study-abroad-at-ubc-okanagan-2/",
+            "url": "https://students.ok.ubc.ca/career-experience/go-global/study-abroad-at-ubc-okanagan-2/"
+          },
+          {
+            "label": "https://students.ubc.ca/international-student-guide",
+            "url": "https://students.ubc.ca/international-student-guide"
           }
         ],
         "video_links": [],
@@ -24067,7 +24196,7 @@
       "cover_image_credit": "Wikimedia Commons",
       "cover_image_kind": "logo",
       "university_name": "Simon Fraser University - Beedie School of Business",
-      "website": "http://beedie.sfu.ca/international",
+      "website": "https://www.sfu.ca/beedie/student-experience/study-abroad/overview.html",
       "continent": "Americas",
       "country": "Canada",
       "language_of_instruction_1": "English",
@@ -24083,7 +24212,7 @@
       "spring_calendar_year": "N",
       "academic_system": "Other",
       "toefl_total": 88,
-      "toefl_subscores": "With minimum score of 20 in each of the four components",
+      "toefl_subscores": "No section below 20 (TOEFL tests taken before the January 2026 scale change). New TOEFL scale: overall 4.5 with no section below 4.0.",
       "toefl_new_overall": null,
       "toefl_new_reading": null,
       "toefl_new_listening": null,
@@ -24091,27 +24220,27 @@
       "toefl_new_writing": null,
       "lang2_level": "",
       "language_other_notes": "",
-      "available_areas": "SFU Beedie offers courses in a variety of different concentrations: Entreprenuership and Innovation, Fianance, Human Resources Management, International Business, Management Information Systems, Marketing, Operations Management, Strategic Analaysis",
+      "available_areas": "SFU Beedie offers courses in eight concentrations: Entrepreneurship and Innovation, Finance, Human Resource Management, International Business, Management Information Systems, Marketing, Operations Management and Strategic Analysis. Course outlines: https://www.sfu.ca/beedie/current-students/undergraduate/academic-advising/plan-your-term/course-outlines.html",
       "restricted_areas": "For business exchange and study abroad students, 75 per cent or more of your courses must be BUS courses. Students may take additional courses from any faculty at SFU, subject to standard restrictions.",
       "major_restriction": "Specific majors only",
       "major_restriction_note": "Exchange is through the Beedie School of Business; at least three Beedie business courses are required.",
       "major_restriction_source": "https://www.sfu.ca/beedie/student-experience/global-learning-experiences/inbound-exchange.html",
-      "admission_notes": "Other ways to provide a proof of English Langugae Proficiency: https://www.sfu.ca/students/exchange/prospective/application.html (Click \"Proof of English Language Proficiency\")",
+      "admission_notes": "English proficiency must come from a single test taken within 24 months of application: IELTS Academic 6.5 (no band below 6.0), Duolingo 125, PTE Academic 65 (no part below 60), CAEL 70 (no part below 60), Cambridge B2 First/C1 Advanced/C2 Proficiency 176 (no part below 169), or LanguageCert Academic 70 (no part below 65). TOEFL MyBest and TOEFL Essentials are not accepted. Other accepted proofs: https://www.sfu.ca/students/exchange/prospective/application.html Undergraduates who passed a three-unit (about 6 ECTS) English-taught university course, or who study in an English-taught degree program, may use that instead (official transcript or a letter from the exchange coordinator).",
       "fall_nomination_deadline": "03/15",
       "fall_application_deadline": "03/31",
       "spring_nomination_deadline": "09/01",
       "spring_application_deadline": "09/15",
       "academic_calendar": "http://www.sfu.ca/students/calendar/",
-      "housing_info": "http://www.sfu.ca/students/residences.html",
-      "housing_guaranteed": "",
-      "recent_factsheet": "",
+      "housing_info": "https://www.sfu.ca/students/residences.html — On-campus residence is at the Burnaby campus, with private single bedrooms, 5-15 minutes' walk from most buildings and about 45-60 minutes by transit from the Surrey and Vancouver campuses. Places are first come, first served and not guaranteed, so apply as early as possible. Off-campus housing: http://www.sfu.ca/students/exchange/housing/off-campus.html",
+      "housing_guaranteed": "No",
+      "recent_factsheet": "https://drive.google.com/file/d/1mnIYWRytd8IMG2BWU1xO5L73-0HWNIKi/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": null,
       "campus_lng": null,
       "scholarship": "",
       "notes": "",
-      "transcript_info": "",
+      "transcript_info": "After the exchange ends and any outstanding SFU fees are paid, SFU sends one official PDF transcript directly to Yonsei's international office (usually around April for fall).",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
@@ -24119,16 +24248,28 @@
         "why_yonsei": "Beedie suits a Yonsei student focused on business who wants an English-taught semester in Canada, with a broad spread of business concentrations to choose from and a structured mentorship program for incoming exchange students. Please note that for business exchange and study abroad students, at least seventy-five per cent of your courses must be BUS (business) courses; you may take additional courses from other faculties at SFU, subject to standard restrictions. The school's Office of International Programs and its Beedie Abroad Network provide pre-arrival guidance and peer mentors to support your transition.",
         "campus_location": "The Beedie School of Business is based at Simon Fraser University's main campus on Burnaby Mountain in Burnaby, British Columbia, in the Greater Vancouver area, with additional SFU campuses located in downtown Vancouver and Surrey.",
         "accommodation": "",
-        "student_tips": "",
+        "student_tips": "At SFU Beedie, exchange students must take at least 75% of their courses in Beedie (BUS courses); other courses can be taken across SFU, subject to availability and prerequisites. Beedie enrolls business exchange students in their first-term courses about two months before the term. The Beedie Abroad Network matches each incoming student with an SFU Beedie Lead for advice on academics and campus life, and Beedie runs a welcome event and social activities such as live NHL hockey games.",
         "academic_requirements": "",
         "useful_links": [
           {
-            "label": "Beedie Study Abroad",
+            "label": "https://www.sfu.ca/beedie/student-experience/study-abroad.html",
             "url": "https://www.sfu.ca/beedie/student-experience/study-abroad.html"
           },
           {
-            "label": "Beedie Abroad Network",
+            "label": "https://www.sfu.ca/beedie/student-experience/study-abroad/beedie-abroad-network.html",
             "url": "https://www.sfu.ca/beedie/student-experience/study-abroad/beedie-abroad-network.html"
+          },
+          {
+            "label": "https://www.sfu.ca/beedie/current-students/undergraduate/academic-advising/plan-your-term/course-outlines.html",
+            "url": "https://www.sfu.ca/beedie/current-students/undergraduate/academic-advising/plan-your-term/course-outlines.html"
+          },
+          {
+            "label": "http://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html",
+            "url": "http://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html"
+          },
+          {
+            "label": "https://www.sfu.ca/students/residences.html",
+            "url": "https://www.sfu.ca/students/residences.html"
           }
         ],
         "video_links": [],
@@ -24143,7 +24284,7 @@
       "cover_image_credit": "Wikimedia Commons",
       "cover_image_kind": "logo",
       "university_name": "Simon Fraser University",
-      "website": "",
+      "website": "https://www.sfu.ca/students/exchange.html",
       "continent": "Americas",
       "country": "Canada",
       "language_of_instruction_1": "English",
@@ -24159,7 +24300,7 @@
       "spring_calendar_year": "Y",
       "academic_system": "Trimester",
       "toefl_total": 88,
-      "toefl_subscores": "With minimum score of 20 in each of the four components",
+      "toefl_subscores": "No section below 20 (TOEFL tests taken before the January 2026 scale change). New TOEFL scale: overall 4.5 with no section below 4.0.",
       "toefl_new_overall": 4.5,
       "toefl_new_reading": 4.0,
       "toefl_new_listening": 4.0,
@@ -24167,19 +24308,19 @@
       "toefl_new_writing": 4.0,
       "lang2_level": "",
       "language_other_notes": "",
-      "available_areas": "1. Undergraduate courses are numbered 100-400. Undegraduate students may take courses from multiple subject areas. \n2. For courses with pre-requiste, students need to check if they completed any equivalent courses in their home university and ensure that the courses are indicated in their home university transcript. Please see the below link for course outlines. \nhttps://www.sfu.ca/outlines.html",
-      "restricted_areas": "Please note that some subjects and courses have restrictions for inbound exchange/sutdy abroad students. Please see these restrictions here; they are updated each summer: www.sfu.ca/students/exchange/academic-information.html",
+      "available_areas": "Undergraduate courses are numbered 100-400. Undegraduate students may take courses from multiple subject areas. 2. For courses with pre-requiste, students need to check if they completed any equivalent courses in their home university and ensure that the courses are indicated in their home university transcript. Please see the below link for course outlines. https://www.sfu.ca/outlines.html 3. On the application, undergraduates list at least eight preferred courses (most take three to five). SFU tries to accommodate requests but cannot guarantee specific courses.",
+      "restricted_areas": "Some subjects and courses are restricted for exchange students; the list is updated each summer: http://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html. The Stephens Family School of Medicine is not open to exchange students. Most Beedie School of Business courses are open only to students coming through business exchange agreements. Writing-intensive (W) and quantitative (Q) courses require proof of English literacy or quantitative background.",
       "major_restriction": "Restricted",
       "major_restriction_note": "Business courses are open only through a business-specific agreement; the Education PDP and many individual courses are restricted.",
       "major_restriction_source": "https://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html",
-      "admission_notes": "Other ways to provide a proof of English Langugae Proficiency: https://www.sfu.ca/students/exchange/prospective/application.html (Click \"Proof of English Language Proficiency\")",
+      "admission_notes": "English proficiency must come from a single test taken within 24 months of application: IELTS Academic 6.5 (no band below 6.0), Duolingo 125, PTE Academic 65 (no part below 60), CAEL 70 (no part below 60), Cambridge B2 First/C1 Advanced/C2 Proficiency 176 (no part below 169), or LanguageCert Academic 70 (no part below 65). TOEFL MyBest and TOEFL Essentials are not accepted. Other accepted proofs: https://www.sfu.ca/students/exchange/prospective/application.html Undergraduates who passed a three-unit (about 6 ECTS) English-taught university course, or who study in an English-taught degree program, may use that instead (official transcript or a letter from the exchange coordinator).",
       "fall_nomination_deadline": "03/15",
       "fall_application_deadline": "03/31",
       "spring_nomination_deadline": "09/01",
       "spring_application_deadline": "09/15",
       "academic_calendar": "http://www.sfu.ca/students/calendar/",
-      "housing_info": "http://www.sfu.ca/students/residences.html",
-      "housing_guaranteed": "",
+      "housing_info": "https://www.sfu.ca/students/residences.html — On-campus residence is at the Burnaby campus, with private single bedrooms, 5-15 minutes' walk from most buildings and about 45-60 minutes by transit from the Surrey and Vancouver campuses. Places are first come, first served and not guaranteed, so apply as early as possible. Off-campus housing: http://www.sfu.ca/students/exchange/housing/off-campus.html",
+      "housing_guaranteed": "No",
       "recent_factsheet": "https://www.sfu.ca/students/exchange/sa-partners.html",
       "additional_link": "https://drive.google.com/file/d/1YqJpomFeuispRcHWGobn0tt65heF75Ob/view?usp=sharing",
       "campus_map_url": "",
@@ -24187,7 +24328,7 @@
       "campus_lng": -122.917803,
       "scholarship": "",
       "notes": "",
-      "transcript_info": "Transcripts usually arrive around April for fall.",
+      "transcript_info": "After the exchange ends and any outstanding SFU fees are paid, SFU sends one official PDF transcript directly to Yonsei's international office (usually around April for fall).",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
@@ -24195,23 +24336,72 @@
         "why_yonsei": "Courses are taught in English, and undergraduate exchange students may take courses numbered 100 to 400 across multiple subject areas, subject to meeting any course prerequisites with equivalent coursework documented on their home transcript. Some subjects and courses carry restrictions for inbound exchange and study abroad students; these are updated each summer and should be checked before course selection. Students should review the academic information and course outlines pages provided by SFU when planning their study.",
         "campus_location": "The main Burnaby campus sits atop Burnaby Mountain, a short walk from on-campus residence and roughly 45 to 60 minutes by public transport from the Vancouver and Surrey campuses. The setting combines a self-contained mountaintop campus with access to the greater Vancouver area.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "SFU runs three equal terms a year. Exchange can start in fall (September-December) or spring (January-April), and full-year students may continue into the summer term (May-August, with about 80% of regular courses). SFU enrolls exchange students in their first-term courses about two months before the term, based on the courses listed in the application, so list realistic options and check restrictions and prerequisites first. Admission letters arrive by the end of May for fall and by the end of October for spring. Students who need academic accommodations should contact the Centre for Accessible Learning well before the term. British Columbia now stays on Pacific Time all year, with no clock changes.",
+        "academic_requirements": "Full-time status requires at least 9 units (about 3 courses); SFU recommends 9-12 units (3-4 courses) for exchange students, and the maximum is 18 units. Three SFU units equal about 6 ECTS. SFU sets no minimum GPA or credit requirement for exchange students. All exchange students are enrolled in the mandatory GuardMe@SFU health insurance plan and must buy the U-Pass BC transit pass. One-term students can usually study as visitors without a study permit; students staying more than one term need a study permit (exchange students who do not pay tuition to SFU do not need a provincial attestation letter). Everyone completes the online pre-arrival program \"SFU 101: Exchange to SFU\" before orientation.",
         "useful_links": [
           {
-            "label": "Exchange and Study Abroad to SFU (Prospective Students)",
+            "label": "https://www.sfu.ca/students/exchange/prospective.html",
             "url": "https://www.sfu.ca/students/exchange/prospective.html"
           },
           {
-            "label": "Academic Information and Restrictions",
+            "label": "https://www.sfu.ca/students/exchange/academic-information.html",
             "url": "https://www.sfu.ca/students/exchange/academic-information.html"
           },
           {
-            "label": "Course Outlines",
+            "label": "https://www.sfu.ca/outlines.html",
             "url": "https://www.sfu.ca/outlines.html"
+          },
+          {
+            "label": "http://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html",
+            "url": "http://www.sfu.ca/students/exchange/academic-information/restricted-subjects-and-courses.html"
+          },
+          {
+            "label": "https://www.sfu.ca/students/exchange/prospective/application.html",
+            "url": "https://www.sfu.ca/students/exchange/prospective/application.html"
+          },
+          {
+            "label": "https://www.sfu.ca/students/residences.html",
+            "url": "https://www.sfu.ca/students/residences.html"
+          },
+          {
+            "label": "http://www.sfu.ca/students/exchange/housing/off-campus.html",
+            "url": "http://www.sfu.ca/students/exchange/housing/off-campus.html"
+          },
+          {
+            "label": "https://www.sfu.ca/students/exchange/medical.html",
+            "url": "https://www.sfu.ca/students/exchange/medical.html"
+          },
+          {
+            "label": "http://www.sfu.ca/students/exchange/new/immigration-documents.html",
+            "url": "http://www.sfu.ca/students/exchange/new/immigration-documents.html"
+          },
+          {
+            "label": "http://www.sfu.ca/students/exchange/new/orientation.html",
+            "url": "http://www.sfu.ca/students/exchange/new/orientation.html"
+          },
+          {
+            "label": "https://www.sfu.ca/students/calendar.html",
+            "url": "https://www.sfu.ca/students/calendar.html"
+          },
+          {
+            "label": "https://www.sfu.ca/students/admission/tours-events/virtual-campus-tours.html",
+            "url": "https://www.sfu.ca/students/admission/tours-events/virtual-campus-tours.html"
           }
         ],
-        "video_links": [],
+        "video_links": [
+          {
+            "label": "SEE Yourself at SFU",
+            "url": "https://www.youtube.com/watch?v=l4jLHlV2KVU"
+          },
+          {
+            "label": "Exchange to SFU",
+            "url": "https://www.youtube.com/watch?v=tAjQBPTZwWk"
+          },
+          {
+            "label": "SFU ranked No. 1 in Canada on climate action, sustainable cities in 2024 Impact rankings",
+            "url": "https://www.youtube.com/watch?v=yEN9U-oCoJI"
+          }
+        ],
         "gallery_urls": [],
         "social_links": []
       }
@@ -24488,7 +24678,7 @@
       "lang2_level": "",
       "language_other_notes": "",
       "available_areas": "A comprehensive list of all available courses, by subject, is listed the “Current Web Calendar”. Please note that not all courses listed here will be available during the academic year.\n Courses offered during the upcoming academic year will be listed in the “Returning Fall/Winter Timetable” or “Spring and Summer Timetable” respectively. https://brocku.ca/guides-and-timetables/registration/undergraduate/",
-      "restricted_areas": "Course Restrictions:\n – Internship and experiential placement courses (such as Co-op and community placements)\n – GAME program courses\n – Teacher Service Education courses (8P00/8F00 and above)",
+      "restricted_areas": "Closed to exchange students: Nursing, upper-level Accounting, GAME Design, teacher education courses (EDUC 8P**), Education (EDBE), upper-level English/Creative Writing, Film Production (FLIC), Masters Preparation Certificate in Education, Professional Masters Preparation, and co-op/internship courses. Very limited: Education, Computer Science, Child and Youth Studies, Visual Arts (Studio Art), Dramatic Arts, Music and Accounting. Courses with \"0N\" codes carry no credit and are not available. Some art courses require a portfolio.",
       "major_restriction": "Restricted",
       "major_restriction_note": "GAME program and Teacher Education courses are not open to exchange students.",
       "major_restriction_source": "https://brocku.ca/international/learning/inbound-study-abroad/",
@@ -24498,16 +24688,16 @@
       "spring_nomination_deadline": "09/15",
       "spring_application_deadline": "10/01",
       "academic_calendar": "https://brocku.ca/webcal/undergrad",
-      "housing_info": "Students have 2 options to choose from:\non-campus residences or off-campus living.",
-      "housing_guaranteed": "",
-      "recent_factsheet": "",
-      "additional_link": "https://drive.google.com/file/d/1E-2qg6m1NMGnyglz4F4emVAxANbnGekp/view?usp=share_link",
+      "housing_info": "https://brocku.ca/housing/ — Students choose on-campus residence or off-campus living. On campus: private or shared rooms in traditional, semi-suite or self-catered residences; a meal plan and tenant insurance are mandatory, and accommodation with meals costs about CAD 6,500-8,000 per semester. Fall applications (with deposit) are due in early June; winter-term students are accepted first come, first served. Apply through the my.brocku.ca portal. Off campus: rent is about CAD 500-1,000 a month, and the Off-Campus Living Office can help: http://www.brockocl.ca/. Amounts may change each year.",
+      "housing_guaranteed": "No",
+      "recent_factsheet": "https://drive.google.com/file/d/1HYOL6He5fVIxOpeSssBAEgT0lprcHVDr/view?usp=drivesdk",
+      "additional_link": "",
       "campus_map_url": "",
       "campus_lat": 43.1177355,
       "campus_lng": -79.2498568,
       "scholarship": "Y",
       "notes": "Go Abroad Scholarship: KRW 2,000,000 to each student studying at this university for a semester as an exchange student. Recipients must submit promotional materials and an experience report at the end of their exchange.\n\nLocated about 1 hour from Toronto and just 15 minutes from Niagara Falls — many students take weekend trips to New York\n~9,000 students; affordable cost of living compared to Toronto\nStudent fees consist of a Health Care Fee (CAD $66) and a bus pass only\nHome to an on-campus winery producing icewine; wine-related courses are open to all students with no prerequisites required\n150+ student clubs; diverse and inclusive campus community\nExperiential Learning courses offered across programs\nExcellent support services for students with disabilities and mental health challenges — students requiring additional care are encouraged to apply",
-      "transcript_info": "Transcripts usually arrive around March for fall.",
+      "transcript_info": "Official transcripts are issued electronically through MyCreds (one free share): mid-February for fall-term students and mid-June for winter-term and full-year students.",
       "change_note": "",
       "hide_from_students": "N",
       "content": {
@@ -24515,16 +24705,44 @@
         "why_yonsei": "Brock University offers Yonsei exchange students an English-medium curriculum with a broad range of courses across its faculties, including business administration, computer science, international relations, and sport management. Incoming students apply after being nominated by their home institution and can choose courses from the university's published timetables, supported by Brock International. Please note that internship and experiential placement courses (such as Co-op and community placements), GAME program courses, and Teacher Service Education courses are not open to exchange students.",
         "campus_location": "The main campus sits atop the Niagara Escarpment in St. Catharines, Ontario, within the Niagara wine region and close to Niagara Falls. The setting combines an established campus with access to surrounding natural and recreational areas.",
         "accommodation": "",
-        "student_tips": "",
-        "academic_requirements": "",
+        "student_tips": "Brock has a single course registration period that starts in June, so spring (January-start) students may find some courses already full; prepare alternatives. The timetable is published each spring, and not every course in the calendar runs every term. With the right background, students may request courses from any faculty. Fall and winter terms each have a reading week (mid-October and mid-February). Students with a disability should note it on the Brock application so they can be connected with Student Accessibility Services. Niagara Falls is about 15 minutes away and Toronto about an hour.",
+        "academic_requirements": "Exchange students pay mandatory UHIP health insurance (about CAD 316 per semester) and a bus pass (about CAD 365) with unlimited travel in the Niagara region; fees are due in the first week of each term, so send payments a few weeks early. An optional BUSU drug and dental plan (about CAD 180) can be added within the first month. Amounts may change each year. A single-term course (0.5 Brock credit) equals about 6 ECTS, and the maximum load is 2.5 credits (30 ECTS) per term. Students staying more than six months need a Canadian Study Permit. Plan to stay until the last day of the exam period, as re-sits do not exist.",
         "useful_links": [
           {
-            "label": "Inbound Exchange",
+            "label": "https://brocku.ca/international/learning/inbound-exchange/",
             "url": "https://brocku.ca/international/learning/inbound-exchange/"
           },
           {
-            "label": "Guides and Timetables",
+            "label": "https://brocku.ca/guides-and-timetables/registration/undergraduate/",
             "url": "https://brocku.ca/guides-and-timetables/registration/undergraduate/"
+          },
+          {
+            "label": "https://calendar.brocku.ca/",
+            "url": "https://calendar.brocku.ca/"
+          },
+          {
+            "label": "https://brocku.ca/guides-and-timetables/timetables/",
+            "url": "https://brocku.ca/guides-and-timetables/timetables/"
+          },
+          {
+            "label": "https://brocku.ca/admissions/english-proficiency/",
+            "url": "https://brocku.ca/admissions/english-proficiency/"
+          },
+          {
+            "label": "https://brocku.ca/housing/",
+            "url": "https://brocku.ca/housing/"
+          },
+          {
+            "label": "http://www.brockocl.ca/",
+            "url": "http://www.brockocl.ca/"
+          },
+          {
+            "label": "https://brocku.ca/international/mobility/inbound-mobility-welcome-guide/",
+            "url": "https://brocku.ca/international/mobility/inbound-mobility-welcome-guide/"
+          },
+          {
+            "label": "https://virtualtour.brocku.ca/brocku/home/featured-tours/",
+            "url": "https://virtualtour.brocku.ca/brocku/home/featured-tours/"
           }
         ],
         "video_links": [],
