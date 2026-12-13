@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-12T14:05:49.144996+00:00",
+  "generated_at": "2026-12-13T05:43:33.750252+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -679,9 +679,9 @@
       "term_note": ""
     },
     "study-abroad-foundation-vsp-visiting-student-program": {
-      "round_status": "tbd",
-      "quota": null,
-      "term_note": ""
+      "round_status": "open",
+      "quota": 5,
+      "term_note": "Yonsei holds 5 semester slots for SAF visiting programs. Host universities, eligibility, and deadlines vary by program; please check the SAF website for details."
     },
     "suffolk-university": {
       "round_status": "open",

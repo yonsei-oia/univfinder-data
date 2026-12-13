@@ -6900,7 +6900,71 @@
       "kind": "added",
       "changes": [],
       "note": null
+    },
+    {
+      "slug": "uic-exclusive-dartmouth-college",
+      "date": "2026-12-13",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "N/A",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-toronto-mississauga-campus",
+      "date": "2026-12-13",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "N/A",
+          "to": ""
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "Not Available",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "study-abroad-foundation-vsp-visiting-student-program",
+      "date": "2026-12-13",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_one_semester",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "fall_calendar_year",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_one_semester",
+          "from": "",
+          "to": "Y"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-12T14:05:47.970460+00:00"
+  "generated_at": "2026-12-13T05:43:32.409034+00:00"
 }
