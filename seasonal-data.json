@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T07:40:32.147746Z",
+  "generated_at": "2026-12-14T00:05:57.245617Z",
   "schema_version": 1,
   "config": {
-    "season_code": "27W",
+    "season_code": "26W",
     "season_label": "Winter 2027",
     "is_live": true,
     "seasonal_only": [
