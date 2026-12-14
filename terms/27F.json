@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-13T07:15:53.055663+00:00",
+  "generated_at": "2026-12-14T07:20:04.424456+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -909,8 +909,8 @@
       "term_note": ""
     },
     "universite-paris-1-pantheon-sorbonne": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "universite-sorbonne-nouvelle-paris-3": {

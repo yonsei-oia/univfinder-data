@@ -6964,7 +6964,498 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "universite-de-bordeaux",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/exchange-programmes\n\nSee 'Step 3: Application'"
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B1"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For French program applicants only]: \n• Science and technology: B1 \n• Health and human sciences, education, sports: B2 \n• Law, political science, economics, management: B2 \nHome university language certificates are accepted",
+          "to": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/exchange-programmes\n\nSee 'Step 3: Application'"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Some colleges do not offer courses in English so students must check the below link for French/English courses*\nhttps://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/exchange-programmes\na) Campus Pessac - Law, Political Science, Economics, and Management\nb) Campus Talence - Sciences and Technology - Students can choose courses in Undergraduate level (3 years) and/or Graduate level (2 years).\nc) Campus Carreire - Life and Health Sciences",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "technical-university-of-munich",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 72,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "72~95 vary according to faculty or degree level (refer to 'Admission requirements')",
+          "to": "https://www.global.tum.de/en/global/exchange-programs-at-tum/#c14951\n\nPlease check your department's website to see whether the B1 or B2 level is required."
+        },
+        {
+          "field": "lang2_level",
+          "from": "B2",
+          "to": "B1"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: Home university language certificate certifying his/her [German] proficiency in B2 level can be accepted",
+          "to": "Please check your department's website to see whether the B1 or B2 level is required."
+        },
+        {
+          "field": "available_areas",
+          "from": "<TUM Departments Open to Exchange Students> : https://tum.adv-pub.moveon4.de/report-page-5027/\n* Students select their home country under ‘Country’ and their home university under ‘Institution’ and click on ‘Search’. Under the tab ‘Relations’ / ‘Subject Area’ a list of all TUM Departments open for exchange can be found. \n<Course Catalogue> : https://campus.tum.de/tumonline/ee/ui/ca2/app/desktop/#/slc.tm.cp/student/courses?$ctx=design=ca;lang=en&$skip=0&objTermId=196&orgId=1\n*Students should NOT login in TUMonline, only click button “continue without login”!\nNext, students need to choose the relevant TUM Department /School. The Module Catalog and Courses can be found under the section “Teaching and Research”. If there are no courses listed for the semester they want to study in (which usually is the case as they are planning their studies in advance of faculty timetabling), they should just choose the same semester for which they are planning to come but for the previous year (the offered courses in each semester usually stay the same).\n* The number of courses offered in English is constantly increasing. About half of TUM’s Master’s programs are entirely conducted in English and some more are taught bilingually in German and English. Students are advised to check the language of instruction for the desired courses in advance.\n\nSubject areas open to exchange students: \nCIT-Electrical and Computer Engineering / Electricity and Energy, \nCIT-Informatics, \nCIT-Mathematics, \nCS-Campus Straubing for Biotechnology and Sustainability, \nED-Aerospace and ESPACE, \nED-Civil and Environmental Engineering, \nED-Geodesy, Cartography and Land Management\nED-Mechanical Engineering, \nED-Munich School of Engineering, \nLS-Agricultural and Horticultural Sciences,\nLS-Biosciences, \nLS-Brewing and Food Technology, \nLS-Nutrition, \nLS-Forest Science and Resource Management, \nLS-Landscape Architecture and Landscape Planning, \nMGT-Business Administration, \nNAT-Chemistry,\nNAT-Physics, \nSOT-Education, \nSOT-Governance",
+          "to": "CIT-Electrical and Computer Engineering / Electricity and Energy\nCIT-Informatics\nCIT-Mathematics\nCIT-Electrical and Computer Engineering / Electricity, Energy, Electronics and Automation\nCS-Campus Straubing for Biotechnology and Sustainability\nED-Mechanical Engineering\nED-Geology\nED-Medical Technology\nED-Interdisciplinary Engineering\nED-Aerospace\nED-Geodesy\nED-Civil / Environmental / Geo Engineering\nLS-Agricultural and Horticultural Sciences\nLS-Biosciences\nLS-Brewing and Food Technology\nLS-Nutritional Sciences\nLS-Forest Science and Resource Management\nLS-Landscape Architecture and Planning\nMGT-Business Administration (Heilbronn)\nMGT-Business Administration (Munich)\nNAT-Chemistry\nNAT-Physics\nSOT-Education\nSOT-Governance\n\nhttps://www.global.tum.de/en/global/school-contacts/#c11948"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Architecture, Medicine, Sport and Health Sciences, TUM School of Education, Munich Center for Technology in Society, Center for Digital Technology Management\nContact the department/school directly: https://www.international.tum.de/en/global/school-contacts/#c11948",
+          "to": "Architecture, Medicine, Sport and Health Sciences, TUM School of Education, Munich Center for Technology in Society, Center for Digital Technology Management"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "05/15",
+          "to": "04/30"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/15",
+          "to": "05/10"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/31",
+          "to": "10/17"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Architecture, Medicine and Sport and Health Sciences are not part of the Yonsei agreement; Education, Engineering, Natural Sciences, Informatics, Management and Life Sciences are included.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-nottingham",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "80 (minimum 17 in Writing and Listening, 18 in Reading and 20 in speaking)",
+          "to": "minimum 17 in writing and listening, 18 in reading, 20 in speaking\n\nhttps://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Faculty of Arts\nFaculty of Engineering\nFaculty of Science\nFaculty of Social Science (excluding School of Law)\nSchool of Life Science"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.nottingham.ac.uk/studywithus/international-applicants/spend-part-of-your-degree-here/approved-modules-for-visiting-students.aspx",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only modules on the approved list can be taken; Medicine, Veterinary Medicine and Nursing have no modules open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-manchester",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.2,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Min 21 in each component; From September 2026, the minimum English language requirement will increase to IELTS 6.5 overall (minimum 6.0 in each component) or an equivalent score.\nCurrently, IELTS 6.0 (minimum 5.5) is accepted only for Physics and Materials Science, while other subjects require higher departmental scores. Under the new policy, IELTS 6.5 will be accepted across all subject areas, simplifying admissions and removing subject-specific language thresholds. Updated equivalency scores will be published in January 2026.",
+          "to": "an English language test (IELTS, TOEFL iBT, Pearson Test of English or Cambridge Certificate) with a minimum overall IELTS score (or equivalent) of 6.5, and 6.0 or higher in every component."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.manchester.ac.uk/study/international/study-abroad-exchange/unit-search/",
+          "to": "Architecture / Dentistry / Electrical Engineering / Medicine / Midwifery / Pharmacy"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Architecture, Dentistry, Electrical Engineering, Medicine, Midwifery and Pharmacy are not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "durham-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "scholarship",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-lausanne",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "scholarship",
+          "from": "",
+          "to": "Y"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-de-navarra",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.7,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "No minimum for each section"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Spanish B2 required for Spanish-taught courses, to be demonstrated during the admission process. To take Spanish language courses, you must have taken the placement test and be enrolled in the correct level.",
+          "to": ""
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universidad-carlos-iii-de-madrid",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 0,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "B2 level, no certificate required, we rely on our partners selection process.",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Same for Spanish: B2 level, no certificate required, we rely on our partners selection process",
+          "to": "공식 어학 성적 불요\nNo official language test score required"
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.uc3m.es/studies/international-exchange-students-in-UC3M-/bachelor-degrees",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.uc3m.es/studies/international-exchage-students-in-UC3M/bachelor-degrees/course-offer",
+          "to": ""
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "05/05",
+          "to": "05/25"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Some individual courses may not be offered to exchange students.",
+          "to": "Students from Non European Universities are allowed to take courses from any School and Campus but some courses may be restricted."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tilburg-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "*No proof is required\n\nhttps://www.tilburguniversity.edu/education/exchange-programs/language-requirements",
+          "to": "공식 어학 성적 불요\nNo official language test score required\n\nminimum subscores of 19 for Writing and 17 for Speaking\n\nhttps://www.tilburguniversity.edu/education/exchange-programs/language-requirements"
+        },
+        {
+          "field": "available_areas",
+          "from": "Students can take courses in all of our faculties and English-taught programs",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "None",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-hague-university-of-applied-sciences",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "IELTS 6.0"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Faculty of Business, Finance & Marketing\nFaculty of Health, Nutrition & Sports\nFaculty of IT & Design\nFaculty of Management & Organisation\nFaculty of Public Management, Law & Safety\nFaculty of Social Work & Education\nFaculty of Technology, Innovation & Society"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "technological-university-dublin-faculty-of-business",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "rwth-aachen-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "scholarship",
+          "from": "Y",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "pforzheim-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "scholarship",
+          "from": "Y",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universite-sorbonne-nouvelle-paris-3",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "spring_nomination_deadline",
+          "from": "11/01",
+          "to": "10/30"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/01",
+          "to": "10/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universite-paris-1-pantheon-sorbonne",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 72,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "If you choose classes taught in English, you must also provide a letter written by an English teacher from your home university or an equivalent language certificate of English (IELTS, TOEFL, etc.)."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French B2 : DELF/DALF, TCF or a letter written by a French teacher from the home university.",
+          "to": "Language certificate of minimum level B2 to take Bachelor's and/or Master's classes (DELF/DALF, TCF or a letter written by a French teacher from your home university)"
+        },
+        {
+          "field": "available_areas",
+          "from": "Demographics / Law / Economy / Development studies / Management / History / Art history / Cinema history / International relations / Political science\nhttps://international.pantheonsorbonne.fr/en/venir-paris-1-pantheon-sorbonne/exchange-student/module-catalogue",
+          "to": "Demographics / Law / Economy / Development studies / Management / History / Art history / Cinema history / International relations / Political science"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "We only accept the departments indicated in the Available study area.",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Only the departments covered by the agreement are open: Law, Economics, Management, History, Art history, Cinema history, International relations, Political science, Demographics and Development studies.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universite-bordeaux-montaigne",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "https://www.u-bordeaux-montaigne.fr/en/study/application/exchange-program/organize-your-stay.html",
+          "to": "Faculty of Humanities\nFaculty of Languages and Civilisations\nSTC Faculty"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "",
+          "to": "Some courses are only open to students participating in a specific partnership programme (e.g. Bachelor’s in Fine Arts). You must have been nominated by your home university to take these courses. Modules entitled “internship”; “bonus1”; “bonus2”; “specialised pathways”, as well as introductory teaching units, are not open to exchange students. A Teaching Unit (UE) generally consists of ECUE (constituent elements of a UE). These ECUE may be lectures or tutorials (training courses/tutorial classes/seminars, etc.)."
+        },
+        {
+          "field": "scholarship",
+          "from": "Y",
+          "to": ""
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Some courses, such as the Bachelor's in Fine Arts, are open only to students of a specific partnership programme.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-california",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "fall_one_semester",
+          "from": "Y",
+          "to": "N"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-13T07:15:51.819945+00:00"
+  "generated_at": "2026-12-14T07:20:03.298023+00:00"
 }
