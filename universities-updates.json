@@ -7455,7 +7455,722 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "institut-polytechnique-de-paris",
+      "date": "2026-12-14",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "universite-paris-cite",
+      "date": "2026-12-14",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "iteso-universidad-jesuita-de-guadalajara",
+      "date": "2026-12-14",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "western-kentucky-university",
+      "date": "2026-12-14",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "university-of-padua",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": null,
+          "to": 2.8
+        },
+        {
+          "field": "language_other_notes",
+          "from": "Italian-taught courses require A2 Italian.",
+          "to": "Italin CEFR B1"
+        },
+        {
+          "field": "available_areas",
+          "from": "Open across most Schools (humanities, sciences, engineering, law, economics, psychology, political and statistical sciences).",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "",
+          "to": "Check documents of each School/Department to see its own special conditions and restrictions."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Some Master's degree programmes are not open, and Veterinary Medicine courses are open only to veterinary students; check the School guides.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-south-florida",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-york",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.7,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 87,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-sheffield",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.7,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "equivalent to 6.5 IELTS;\nhttps://sheffield.ac.uk/globalopps/inbound/partner\nhttps://sheffield.ac.uk/globalopps/inbound/apply/entry-requirements\n(subscores: R18 L17 S20 W17)",
+          "to": "19 in Listening, 20 in Reading, 22 in Speaking and 19 in Writing"
+        },
+        {
+          "field": "available_areas",
+          "from": "English and Sociological Studies, Politics and International Relations are heavily oversubscribed so please ensure students can be flexible in their course choices\n\nAccommodation is guaranteed for year long students who apply by the deadline, we unfortunately cannot guarantee accommodation for semester only students",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "All subject areas listed as 'No' under University-wide partners on above webpages",
+          "to": "All subject areas listed as 'No' under University-wide partners on above webpages\n\nLimited capacity in English Literature and Linguistics, Sociological Studies and Politics. Students with those majors must be willing to consider alternative courses."
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Open"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Health (Medicine, Dentistry, Nursing, Allied Health) and Law are not open to students from university-wide partners.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-leeds",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Some departments have higher language requirements. Please see: https://www.leeds.ac.uk/international-exchange-and-study-abroad/doc/language-requirements",
+          "to": "Reading 17, Listening 18, Writing 19, Speaking 20"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-bristol",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.3,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-birmingham",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.2,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-aberdeen",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.2,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-lausanne",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        },
+        {
+          "field": "lang2_level",
+          "from": "B1",
+          "to": "B2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French B1-B2 level for regular degree courses taught in french. For courses offered by the School of French as a Foreign Language, complete beginners in french are accepted.",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-et-etudiants-d-echange.html",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-et-etudiants-d-echange.html",
+          "to": "School of Medicine\nSchool of Criminal Justice"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Open"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine, Criminal Justice and several master's programmes are not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-oslo",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": 60
+        },
+        {
+          "field": "restricted_areas",
+          "from": "See each course page for restrictions: https://www.uio.no/english/studies/courses/",
+          "to": "Medicine and Dentistry accept exchange students only under separate faculty-level agreements"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 3.5
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Open"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine and Dentistry accept exchange students only under separate faculty-level agreements; most courses should be within the agreement's subject area.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-amsterdam",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-college-maastricht",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "English reading and writing skills are important",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "only courses from UCM",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-tubingen",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "https://uni-tuebingen.de/en/international/study-in-tuebingen/erasmus-and-exchange-to-tuebingen/application-and-preparation/",
+          "to": "B2"
+        },
+        {
+          "field": "lang2_level",
+          "from": "B1",
+          "to": "B2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For German program applicants only]: For German track - At least 'B1' level of German is required and 'B2’ level is recommended. You generally do not need to submit language certificates with your application - however, for students applying for Law/ Ethnology on B. A. level/ Biology on B. Sc. level are required to submit the proof of their German proficiency. Home university language certificates are accepted.",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "https://uni-tuebingen.de/en/international/study-in-tuebingen/erasmus-and-exchange-to-tuebingen/courses-for-exchange-students/",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://uni-tuebingen.de/en/international/study-in-tuebingen/erasmus-and-exchange-to-tuebingen/courses-for-exchange-students/#c1657356",
+          "to": "Human Medicine / Biology / Pharmacy"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Human Medicine is not open; Biology and Pharmacy courses are open only to students majoring in those fields.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "universite-sorbonne-nouvelle-paris-3",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "English B2 (test or letter from a teacher)",
+          "to": "If students only wish to take courses in English, a B2 level of English is required. What language proficiency certificates are accepted? An official test such as the DELF or TCF for French, the TOEFL or IELTS for English, or a written attestation from a language professor at the student's home university."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French B2",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "Here is our general page for exchange students : https://www.sorbonne-nouvelle.fr/venir-dans-le-cadre-d-un-programme-d-echange-23187.kjsp?RH=1248098578154&RF=1248098578154",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "- professional courses at Undergraduated and Graduated Levels are not available to exchange students\n- ESIT is closed\n- Language courses not available to beginners\n- courses with partners are not accessible.",
+          "to": "- Professional pathways\n- Internship\n- Courses in partnership with the universities Paris 1, Paris 4 and Paris 7 and INALCO\n- SEL (Language Teaching Service)\n- SIEM (Interdisciplinary Service for Shared Teaching)\n- ESIT (Higher School of Interpreters and Translators)"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/01",
+          "to": "05/02"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/30",
+          "to": "11/01"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "ESIT (interpreting and translation) and professional-track programmes are not open; beginner language courses are not available.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "paris-school-of-business",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.3,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 72
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "All students who do not study in an anglophone\ninstitution must submit a language proficiency\ndocument:\n IELTS 6.0\n TOEFL iBT 80\n Cambridge 170\n Duolingo 100\n We also accept letter from the students’ home\nuniversity attesting their language proficiency\n(B2).\nPlease note the issuance of the language proficiency tests or letter shouldn’t be older than 2 years old at the moment of the application.",
+          "to": "IELTS: 5.5\nCambridge English: 170\nDuolingo English Test: 100\nOfficial letter from your home university confirming a B2 level in English"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "French as a Foreign Language (Beginner) course is available to exchange students as a module only in the Study Abroad track program.\nStudents studying in French must submit a DELF B2 proficiency test or a letter from the language department of their home university attesting their language proficiency.",
+          "to": "DELF B2 / Official letter from your home university confirming a B2 level in French"
+        },
+        {
+          "field": "available_areas",
+          "from": "Students should have studied for at least one year in business or economics",
+          "to": ""
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Specific majors only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-vienna",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": null
+        },
+        {
+          "field": "lang2_level",
+          "from": "",
+          "to": "B2"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "koc-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.2,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "deakin-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.6,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "thammasat-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "bond-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "kyoto-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-hong-kong-polytechnic-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.7,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tsinghua-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-pittsburgh",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-oregon",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-notre-dame",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-massachusetts-amherst",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-texas-at-arlington",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-ohio-state-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "purdue-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "linfield-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.75,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "cornell-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "case-western-reserve-university",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-all-other-faculties",
+      "date": "2026-12-14",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.0,
+          "to": null
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-14T07:20:03.298023+00:00"
+  "generated_at": "2026-12-14T14:48:03.576995+00:00"
 }

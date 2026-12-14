@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-14T07:20:04.424456+00:00",
+  "generated_at": "2026-12-14T14:48:04.901469+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -288,6 +288,11 @@
       "quota": 4,
       "term_note": ""
     },
+    "institut-polytechnique-de-paris": {
+      "round_status": "open",
+      "quota": 12,
+      "term_note": ""
+    },
     "international-student-exchange-program-isep-us-and-multi": {
       "round_status": "open",
       "quota": 4,
@@ -301,6 +306,11 @@
     "isc-paris-school-of-management": {
       "round_status": "other_round",
       "quota": 4,
+      "term_note": ""
+    },
+    "iteso-universidad-jesuita-de-guadalajara": {
+      "round_status": "open",
+      "quota": 5,
       "term_note": ""
     },
     "kadir-has-university": {
@@ -510,7 +520,7 @@
     },
     "national-university-of-singapore": {
       "round_status": "open",
-      "quota": 10,
+      "quota": 6,
       "term_note": ""
     },
     "new-york-university": {
@@ -559,8 +569,8 @@
       "term_note": ""
     },
     "paris-school-of-business": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 4,
       "term_note": ""
     },
     "peking-university": {
@@ -779,8 +789,8 @@
       "term_note": ""
     },
     "the-university-of-sydney": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 3,
       "term_note": ""
     },
     "the-university-of-texas-at-arlington": {
@@ -913,6 +923,11 @@
       "quota": 2,
       "term_note": ""
     },
+    "universite-paris-cite": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": ""
+    },
     "universite-sorbonne-nouvelle-paris-3": {
       "round_status": "open",
       "quota": 3,
@@ -945,7 +960,7 @@
     },
     "university-of-amsterdam": {
       "round_status": "open",
-      "quota": 4,
+      "quota": 3,
       "term_note": ""
     },
     "university-of-auckland": {
@@ -1014,8 +1029,8 @@
       "term_note": ""
     },
     "university-of-exeter": {
-      "round_status": "not_offered",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "university-of-florida": {
@@ -1085,7 +1100,7 @@
     },
     "university-of-leeds": {
       "round_status": "open",
-      "quota": 4,
+      "quota": 7,
       "term_note": ""
     },
     "university-of-liverpool": {
@@ -1317,6 +1332,11 @@
       "round_status": "open",
       "quota": 4,
       "term_note": ""
+    },
+    "western-kentucky-university": {
+      "round_status": "open",
+      "quota": 2,
+      "term_note": "Requirements and deadlines are being confirmed with WKU."
     },
     "western-university": {
       "round_status": "open",
