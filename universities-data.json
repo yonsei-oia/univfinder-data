@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:55:57.075917Z",
+  "generated_at": "2026-12-14T23:58:55.373742Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -12840,8 +12840,8 @@
       "campus_map_url": "",
       "campus_lat": 3.11954,
       "campus_lng": 101.6566603,
-      "scholarship": "Y",
-      "notes": "Go Abroad Scholarship: KRW 2,000,000 to each student studying at this university for a semester as an exchange student. Recipients must submit promotional materials and an experience report at the end of their exchange.",
+      "scholarship": "",
+      "notes": "",
       "transcript_info": "",
       "change_note": "",
       "hide_from_students": "N",
