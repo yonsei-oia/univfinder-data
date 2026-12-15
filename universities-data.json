@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:58:55.373742Z",
+  "generated_at": "2026-12-15T00:04:46.370955Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -18446,8 +18446,8 @@
       "campus_map_url": "",
       "campus_lat": 48.4620599,
       "campus_lng": -123.3114198,
-      "scholarship": "",
-      "notes": "",
+      "scholarship": "Y",
+      "notes": "Go Abroad Scholarship: KRW 2,000,000 to each student studying at this university for a semester as an exchange student. Recipients must submit promotional materials and an experience report at the end of their exchange.",
       "transcript_info": "",
       "change_note": "",
       "hide_from_students": "N",
@@ -24963,8 +24963,8 @@
       "campus_map_url": "",
       "campus_lat": 43.1177355,
       "campus_lng": -79.2498568,
-      "scholarship": "Y",
-      "notes": "Go Abroad Scholarship: KRW 2,000,000 to each student studying at this university for a semester as an exchange student. Recipients must submit promotional materials and an experience report at the end of their exchange.\n\nLocated about 1 hour from Toronto and just 15 minutes from Niagara Falls — many students take weekend trips to New York\n~9,000 students; affordable cost of living compared to Toronto\nStudent fees consist of a Health Care Fee (CAD $66) and a bus pass only\nHome to an on-campus winery producing icewine; wine-related courses are open to all students with no prerequisites required\n150+ student clubs; diverse and inclusive campus community\nExperiential Learning courses offered across programs\nExcellent support services for students with disabilities and mental health challenges — students requiring additional care are encouraged to apply",
+      "scholarship": "N",
+      "notes": "Located about 1 hour from Toronto and just 15 minutes from Niagara Falls — many students take weekend trips to New York\n~9,000 students; affordable cost of living compared to Toronto\nStudent fees consist of a Health Care Fee (CAD $66) and a bus pass only\nHome to an on-campus winery producing icewine; wine-related courses are open to all students with no prerequisites required\n150+ student clubs; diverse and inclusive campus community\nExperiential Learning courses offered across programs\nExcellent support services for students with disabilities and mental health challenges — students requiring additional care are encouraged to apply",
       "transcript_info": "Official transcripts are issued electronically through MyCreds (one free share): mid-February for fall-term students and mid-June for winter-term and full-year students.",
       "change_note": "",
       "hide_from_students": "N",
