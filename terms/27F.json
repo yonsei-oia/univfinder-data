@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-15T13:38:15.135740+00:00",
+  "generated_at": "2026-12-16T08:19:22.499643+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -864,7 +864,7 @@
       "term_note": ""
     },
     "uic-exclusive-swinburne-university-of-technology": {
-      "round_status": "tbd",
+      "round_status": "not_offered",
       "quota": null,
       "term_note": ""
     },

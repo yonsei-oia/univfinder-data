@@ -8209,7 +8209,39 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "universidad-de-navarra",
+      "date": "2026-12-16",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "available_areas",
+          "from": "Engineering · Humanities · Education field only - You may take courses from other schools if available.",
+          "to": "School of Communication \nSchool of Law\nSchool of Applied Management\nSchool of Humanities and Social Sciences\nSchool of Architecture \nSchool of Engineering \nSchool of Sciences\nSchool of Medicine\nSchool of Pharmacy \nSchool of Nursing"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Exchange is limited to the Schools of Engineering, Humanities and Education; some courses from other schools may be taken if places are available.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "uic-exclusive-swinburne-university-of-technology",
+      "date": "2026-12-16",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "not_offered"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-15T13:38:13.939672+00:00"
+  "generated_at": "2026-12-16T08:19:22.499643+00:00"
 }
