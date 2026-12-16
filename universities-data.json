@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:19:21.142748Z",
+  "generated_at": "2026-12-16T23:43:03.361623Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -1936,7 +1936,7 @@
       "lang2_level": "B1",
       "language_other_notes": "Please check your department's website to see whether the B1 or B2 level is required.",
       "available_areas": "CIT-Electrical and Computer Engineering / Electricity and Energy\nCIT-Informatics\nCIT-Mathematics\nCIT-Electrical and Computer Engineering / Electricity, Energy, Electronics and Automation\nCS-Campus Straubing for Biotechnology and Sustainability\nED-Mechanical Engineering\nED-Geology\nED-Medical Technology\nED-Interdisciplinary Engineering\nED-Aerospace\nED-Geodesy\nED-Civil / Environmental / Geo Engineering\nLS-Agricultural and Horticultural Sciences\nLS-Biosciences\nLS-Brewing and Food Technology\nLS-Nutritional Sciences\nLS-Forest Science and Resource Management\nLS-Landscape Architecture and Planning\nMGT-Business Administration (Heilbronn)\nMGT-Business Administration (Munich)\nNAT-Chemistry\nNAT-Physics\nSOT-Education\nSOT-Governance\n\nhttps://www.global.tum.de/en/global/school-contacts/#c11948",
-      "restricted_areas": "Architecture, Medicine, Sport and Health Sciences, TUM School of Education, Munich Center for Technology in Society, Center for Digital Technology Management",
+      "restricted_areas": "Architecture, Medicine, Sport and Health Sciences, Munich Center for Technology in Society, Center for Digital Technology Management",
       "major_restriction": "Restricted",
       "major_restriction_note": "",
       "major_restriction_source": "https://tum.adv-pub.moveon4.de/report-page-5027/",

@@ -8241,7 +8241,20 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "technical-university-of-munich",
+      "date": "2026-12-16",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "Architecture, Medicine, Sport and Health Sciences, TUM School of Education, Munich Center for Technology in Society, Center for Digital Technology Management",
+          "to": "Architecture, Medicine, Sport and Health Sciences, Munich Center for Technology in Society, Center for Digital Technology Management"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-16T08:19:22.499643+00:00"
+  "generated_at": "2026-12-16T23:43:03.361623+00:00"
 }
