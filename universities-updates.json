@@ -8282,7 +8282,177 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "university-of-birmingham",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "80~95 may vary according to faculty or degree level (refer to 'Admission requirements')",
+          "to": "https://www.birmingham.ac.uk/study/international/study-abroad-exchange/entry-requirements/english\n\nCheck 'Country specific and approved English test with score requirement per course grouping'\n\n- Group A: 80 overall with no less than 19 in Reading, 19 in Listening, 21 in Speaking and 19 in Writing\n- Group B: 88 overall with no less than 21 in Reading, 20 in Listening, 22 in Speaking and 21 in Writing\n- Group C: 95 overall with no less than 22 in any band"
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.birmingham.ac.uk/International/study-abroad/study-abroad-incoming/study.aspx",
+          "to": "College of Arts and Law / College of Engineering and Physical Sciences / College of Life and Environmental Sciences / College of Soical Sciecnes"
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Specific majors only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-bath",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "https://www.bath.ac.uk/corporate-information/english-language-requirements-for-qualifications-category-c/\n(subscores: R21 L21 S21 W21)",
+          "to": "90 overall with 21 in each component\n\nhttps://www.bath.ac.uk/corporate-information/english-language-requirements-for-qualifications-category-c/"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "Biology/Biochemistry, Chemical Engineering, Civil Engineering, Computer Science, Economics, Education, Health, Mathematical Sciences, Natural Sciences, Politics, Languages & International Studies, Physics, Psychology and Social & Policy Sciences (in other words, all subject areas taught at Bath except Accounting & Finance, Architecture, Business Administration and Mechanical Engineering)"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Specific majors only"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-basel",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.5,
+          "to": 2.8
+        },
+        {
+          "field": "toefl_total",
+          "from": 90,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We do recommend at least a B2 level of the language of instruction.",
+          "to": "B2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "We do recommend at least a B2 level of the language of instruction.",
+          "to": ""
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "10/31",
+          "to": "11/30"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-amsterdam",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "https://www.uva.nl/en/education/exchange/global-exchange-programme/entry-requirements-and-course-selection/entry-requirements-and-course-selection.html#anker-language-requirements-global-exchange-programme",
+          "to": "Reading 22, Listening 22, Speaking 22, Writing 22\n\nhttps://www.uva.nl/en/exchange/global-exchange-programme/entry-requirements-and-course-selection#anker-language-requirements-global-exchange-programme"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Check entry requirements for each faculty: https://www.uva.nl/en/education/exchange/global-exchange-programme/entry-requirements-and-course-selection/entry-requirements-and-course-selection.html\nHumanities, Science, Law School, Economics and Business Economics, Social and Behavioural Sciences, PPLE (Politics, Psychology, Law and Economics)",
+          "to": "Faculty of Economics and Business / Faculty of Humanities / Faculty of Science / Amsterdam Law School / College of Politics, Psychology, Law and Economics (PPLE) / Faculty of Social and Behavioural Sciences / Amsterdam University College (AUC)"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Faculty of Medicine (Amsterdam UMC-AMC), Faculty of Dentistry (ACTA), Graduate School of Social Sciences (except Research Master Urban Studies), MSc. Business Studies (Amsterdam Business School)",
+          "to": "Faculty of Medicine (Amsterdam UMC-AMC), Faculty of Dentistry (ACTA) / Graduate School of Social Sciences (except Research Master Urban Studies) / MSc. Business Studies (Amsterdam Business School)"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine and Dentistry are not open; at master's level the Graduate School of Social Sciences (except Urban Studies) and MSc Business Studies are also closed.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-bologna",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "(https://www.unibo.it/en/study/incoming-outgoing-international-mobility/incoming-exchange-students/exchange-students-unibo-learning-italian)\nThere are no language requirements to be accepted to the University of Bologna. However, to make the most of the lectures and your studies, you are strongly recommended to have acquired the following levels before starting your mobility:\n- For course units in Italian: knowledge of Italian to at least CEFR level A2\n- For first cycle (bachelor’s degree) course units in English: knowledge of English to at least CEFR level B1\n- For second cycle (master’s degree) course units in English: knowledge of English to at least CEFR level B2.\n- For Medicine, Veterinary and Nursing students there may be specific requirements and recommended higher levels of language proficiency.",
+          "to": "https://www.unibo.it/en/study/incoming-outgoing-international-mobility/incoming-exchange-students/exchange-students-unibo-learning-italian"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Italian A2"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "(please see the online walking through while uploading the nominations)\n\nMedical and Surgical Sciences, Biomedical and Neuromotor Science, Dentistry, Physiotherapy and English taught Medicine and Surgery are restricted (Italian Medicine and Surgery is just open for incoming students from a partner School of Medicine). \n\nBusiness and Economics is generally open to incoming students, but some courses may have limited spots, so nominated students should inquiry with the International Department Office with the chosen courses in order to know if these are available",
+          "to": "Medical and Surgical Sciences, Biomedical and Neuromotor Science, Dentistry, Physiotherapy and English taught Medicine and Surgery are restricted (Italian Medicine and Surgery is just open for incoming students from a partner School of Medicine). Business and Economics is generally open to incoming students, but some courses may have limited spots, so nominated students should inquiry with the International Department Office with the chosen courses in order to know if these are available."
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-17T01:07:29.851088+00:00"
+  "generated_at": "2026-12-17T02:28:35.943692+00:00"
 }
