@@ -8470,7 +8470,478 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "university-of-hertfordshire",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "R: 18 L: 17 S: 20 W: 17 (based on the minimum requirements for UK Visa)",
+          "to": "reading 18, writing 17, listening 17, speaking 20"
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.herts.ac.uk/international/global-study-opportunities/study-abroad-and-semester-exchange/inbound-study-abroad",
+          "to": "https://www.herts.ac.uk/international/apply/courses"
+        },
+        {
+          "field": "major_restriction",
+          "from": "Open",
+          "to": "Restricted"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-glasgow",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "accepts_grad",
+          "from": "",
+          "to": "N"
+        },
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": null
+        },
+        {
+          "field": "toefl_total",
+          "from": 77,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Revised TOEFL (from 21 Jan 2026): overall 77, with 4.0 in each section (1.0-6.0 scale)\nPrevious TOEFL: overall 80, with R 18 / L 17 / S 20 / W 17 - iBT, MyBest, and TOEFL at Home are all accepted.\nTest waiver: at least two years of an undergraduate degree taught in English in a country where English is the primary language - official confirmation from your home institution is accepted instead of a test score.\nConfirmed by Glasgow (Aug 2026); not published on their website.",
+          "to": "IELTS 6.0 with no subtest less than 5.5\n\nhttps://www.gla.ac.uk/study/visiting/studyabroadexchange/englishlanguageforvisitingstudents/"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Course catalogue: https://www.gla.ac.uk/study/visiting/studyabroadexchange/studyabroadprogramme/coursecatalogue/\n* Students should read the application guidance notes and Course Selection Guide on the website carefully before selecting courses.\n* Students can apply to study at either the main campus or the Dumfries Campus. Due to the distance between the two campuses, students cannot choose courses across both campuses.\n* Students must choose specific courses and NOT general subject areas. Courses are listed on our course catalogue and students should refer to the Visiting Students Course Selection Guide when choosing. Students do not need to look at the pre-requisites on the course catalogue. These apply to degree-seeking students only.\n* They can choose courses from multiple colleges across the University, regardless of which college they have selected on their application.\n* Level 1 and 2 courses are lower-level courses that require no/little previous experience. Level 3 and 4 courses are upper-level courses that require at least two years background experience in the subject area that will be studied at Glasgow.",
+          "to": "https://www.gla.ac.uk/media/Media_487640_smxx.pdf"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "< Unavailable >\nMedicine, Vet Medicine and Dentistry\nlevel 5 courses in all subjects\nSemester 1 only students are not permitted to take level 3 and 4 Computing Science, Maths or Stats courses due to course structure.",
+          "to": "Medicine, Vet Medicine, Dentistry, Level 5 courses in all subjects\n\nSemester 1 only students are not permitted to take Level 3 and 4 Computing Science, Maths or Stats courses due to course structure as exams take place during the semester 2 exam diet in May."
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine, Dentistry and Veterinary Medicine are not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-erfurt",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "B2 level English according to CEFR. For English program applicant, German A2 strongly recommended; German skills are not a hard requirement, if students want to attend courses taught in English only. It is still a strong recommendation for students to learn some German before coming here, as the main language of communication off-campus is German. The German Intensive Course (September/March) will help students acquire some German skills, it is still a good idea to learn a little bit of the language also before the course.",
+          "to": ""
+        },
+        {
+          "field": "language_other_notes",
+          "from": "To attend courses taught in German, a minimum of B1 level of German is expected. Home university language certificates are accepted.",
+          "to": ""
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.uni-erfurt.de/en/international/incoming/exchange-studies/study-programmes-and-application",
+          "to": "Faculty of Philosophy (Courses are largely taught in German) / Faculty of Economics, Law and\nSocial Sciences (many courses available in English) / Faculty of Education Faculty of\nEducation (Courses are largely taught in German) / Faculty of Catholic Theology (courses are taught in German)"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "",
+          "to": "Bachelor's programmes in Art, Sports and Music are not open; Communication Sciences courses are only for students of Communication Studies or a similar subject."
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Open"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Bachelor's programmes in Art, Sports and Music and the Master's in Public Policy are not open; Communication Sciences courses are only for students of Communication Studies or a similar subject.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-eastern-finland",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "language_other_notes",
+          "from": "",
+          "to": "Finnish"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Course information for exchange students: https://kamu.uef.fi/en/student-book/studies-for-exchange-students/\n* Students should choose the majority of their courses (60% or more) from one department/programme. If a course is part of a master's degree programme, they should check the prerequisites and the possible limitations of participation from WebOodi or from the lecturer. More detailed information on how to choose courses and to make a study plan will be sent together with the username to our online application system SoleMOVE.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-exeter",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.4,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "90 with minimum scores of 20 in speaking and 18 for writing, listening and reading.",
+          "to": "minimum scores of 20 in speaking and 18 for writing, listening and reading\n\nhttps://www.exeter.ac.uk/study/englishlanguagerequirements/profile-b1/"
+        },
+        {
+          "field": "available_areas",
+          "from": "Online brochure for incoming students: https://digital.exeter.ac.uk/global-opportunities-inbound-brochure/",
+          "to": "Find modules at Exeter Campus:\nhttps://www.exeter.ac.uk/study/studyabroadprogrammes/moduleselection/exetercampuses/\n\nFind modules at Penryn Campus:\nhttps://www.exeter.ac.uk/study/studyabroadprogrammes/moduleselection/penryncampus/"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "* Streatham and Penryn campuses are about 2 hours from each other. Students therefore cannot take modules at both campuses.\n* Biomedical Sciences, Drama, and Psychology modules are restricted \n* College of Medicine and Health, Graduate School of Education and Liberal Arts modules (LIB) are not available",
+          "to": "Psychology, Biomedical Science, Graduate School of Education, Liberal Arts modules (LIB), Degree Apprenticeship modules"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine and Health, Education, Liberal Arts, Psychology and Biomedical Sciences are not open to exchange students.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-edinburgh",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.23,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "20 in each section"
+        },
+        {
+          "field": "available_areas",
+          "from": "",
+          "to": "College of Arts Humanities and Social Sciences OR the College of Science and Engineering\n\nhttps://edinburgh-global.ed.ac.uk/study-abroad/course"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://global.ed.ac.uk/study-abroad/courses-credits",
+          "to": "Veterinary Medicine / Medicine / Studio-based courses in Architecture, Landscape Architecture, Art and Design / Law / Sport Science\n\nDue to increased demand for all courses in the College of Arts, Humanities and Social Sciences (CAHSS), students will not be enrolled in any CAHSS courses before August 2026. All students will receive a communication in May about how and when to enrol in CAHSS courses for the coming academic year. We will begin accepting requests for CAHSS courses in July, and enrolments will be confirmed in August (Semester 1 courses) and December (Semester 2 courses)."
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-geneva",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 79,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "B2"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "[For French program applicants only]:\n- B2 level required for courses taught in French - Home university certificates are accepted.\n- C1 for students in French Literature.\n- A2 for the Ecole de langue et de civilisation française (ELCF) - test or attestation required.",
+          "to": "[Exceptions/French level]\n- C1 for students in French and English Literature\n- A2 or more for our Ecole de langue et de civilisation françaises"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "* Restrictions: https://www.unige.ch/exchange/en/incoming/why-geneva/students/international-non-erasmus-students/2-admission-conditions/restrictions/\n- Courses may be chosen from a maximum of two different Faculties\n- Master's-level courses are restricted to postgraduate students and subject availability. Students in their fourth year of studies onwards and students enrolled in the Faculty of Law can contact our office.\n- Master's of Advanced Studies classes, continuing education programmes and research project classes are closed to exchange students.\n- Some seminars may be full or restricted\n- Certain courses may have prerequisites\n- Practical classes (TP) may be accessible upon request\n- Students who wish to attend regular courses are advised to have a sufficient command of French (level B2 and level B1 if taking courses in the École de langue et de civilisation française.\n* Faculty-specific restrictions: https://www.unige.ch/exchange/files/2716/6249/1403/GUIDE_Study_PlanCourses_Restrictions_22-23_Monde.pdf",
+          "to": "https://www.unige.ch/exchange/en/incoming/why-geneva/students/international-non-erasmus-students/2-admission-conditions/restrictions"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Economics and Management, Law and English courses are open only to students who major in that field at Yonsei.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-gothenburg",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 0,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Students should meet a B2 proficiency level in English, official test results are not required.",
+          "to": "공식 어학 성적 불요(영어 B2 수준)\nNo official language test score required (English: B2 level)"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.gu.se/en/study-in-gothenburg/exchange-student/courses?hits=25",
+          "to": "courses on master’s level at the Faculty of Social Sciences"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": 1.0,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-groningen",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "See or fact sheet",
+          "to": "- TOEFL: 90 (with a minimum of 21 per section)\n- IELTS: 6.5 (with a minimum of 6.0 per section)\n- Check the website of the individual  faculties, as the requirements might be different  per faculty"
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "available_areas",
+          "from": "Students can view courses on our online course catalogue, Ocasys: https://www.rug.nl/ocasys/ (filter on \"exchange\") Please make sure students check if the faculty of choice is included in the exchange agreement.",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "See fact sheet",
+          "to": ""
+        },
+        {
+          "field": "major_restriction",
+          "from": "",
+          "to": "Open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-hamburg",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 72,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "We will accept what TOEFL deems equivalent to CEFR B2",
+          "to": "For courses in English, students must provide proof of their English language proficiency (level B2 CEFR)."
+        },
+        {
+          "field": "language_other_notes",
+          "from": "For BA level - German B2 is recommended. Home university language certificates are accepted.",
+          "to": "Please note that we require proof of German level B1 CEFR (B2 CEFR is recommended)."
+        },
+        {
+          "field": "restricted_areas",
+          "from": "",
+          "to": "Dentistry and pharmacy are not open for exchange students. The Faculty of Medicine is open only for exchange students who have completed at least 3 years of studies prior to the exchange and who provide proof of German language proficiency (level B2 CEFR).\n\nPlease note that the Faculty of Psychology is currently closed for exchange students due to capacity reasons."
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/10",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/01",
+          "to": "04/15"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/10",
+          "to": "10/01"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "11/01",
+          "to": "10/15"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "esce-ecole-superieure-du-commerce-exterieur",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 2.5,
+          "to": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-jyvaskyla",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Minimum requirement level B1 and recommended level B2 on the Common European Framework of Reference for Languages (CEFR).",
+          "to": "공식 어학 성적 불요(영어 B2 수준)\nNo official language test score required (English: B2 level)"
+        },
+        {
+          "field": "available_areas",
+          "from": "The University of Jyväskylä has reserved a limited quota of furnished study-bedrooms for exchange students from the two student housing providers in Jyväskylä. Students should apply for housing via a separate form during the housing application period. Please note that student housing for exchange students cannot be guaranted for all students, particularly in the autumn semester.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-helsinki",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 68,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "The home university should check that the student has an English level of CEFR B2.",
+          "to": "공식 어학 성적 불요(영어 B2 수준)\nNo official language test score required (English: B2 level)"
+        },
+        {
+          "field": "available_areas",
+          "from": "https://studies.helsinki.fi/instructions/article/courses-exchange-students#paragraph-7853",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Highly restricted: Medicine, Psychology, Dentistry, Veterinary Medicine. The prerequisite for Medicine is two full years of pre-clinical and one full year of clinical studies. In Psychology, the prerequisite is two full years of university-level studies in Psychology. Access to courses in these fields cannot be guaranteed to exchange students admitted via university-wide agreements. Please contact International Exchange Services before nominating students for these fields. \n\nAt least two years of relevant academic studies required: For Life Sciences (the Faculties of Agriculture and Forestry, Biological and Environmental Sciences, and Pharmacy), the prerequisite for studies in Helsinki is two years of completed university studies in the field in question.",
+          "to": "https://studies.helsinki.fi/instructions/article/courses-exchange-students#paragraph-7853\n\nFields not offered at the University of Helsinki: accounting, architecture, business, design,\nengineering, fine and performing arts or nursing studies. Dentistry is not open to exchange students."
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-copenhagen",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 83
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "Please note, that even though there are no language proficiency requirements for studies at UCPH in general - there are specific requirements for participating in courses within certain programmes - please refer to https://studies.ku.dk/study-abroad/exchange/course-information/proof-of-english-proficiency/",
+          "to": "https://www.ku.dk/studies/exchange/course-information#english-proficiency"
+        },
+        {
+          "field": "available_areas",
+          "from": "https://studies.ku.dk/study-abroad/exchange/course-information/",
+          "to": "https://kurser.ku.dk/#q=&education=&programme=BA&volume=&departments=&faculty=&studyBlockId=&teachingLanguage=en-GB&period=&schedules=&studyId=&openUniversityInternational=1&searched=1"
+        },
+        {
+          "field": "restricted_areas",
+          "from": "Law, Odontology, VET and Medicine",
+          "to": "Dentistry, Dental Hygiene Study, Medicine, Veterinary Medicine\n\nTo take courses at the Faculty of Law, students must have completed at least 80 ECTS of law courses at their home university.\n\nhttps://www.ku.dk/studies/exchange/course-information#requirements-and-restrictions"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine, Dentistry, Dental Hygiene and Veterinary Medicine are not open; Law courses require at least 80 ECTS of prior law study.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-edinburgh",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-17T02:45:48.491601+00:00"
+  "generated_at": "2026-12-17T08:30:22.676310+00:00"
 }

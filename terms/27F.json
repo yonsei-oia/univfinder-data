@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-17T02:45:49.700384+00:00",
+  "generated_at": "2026-12-17T08:30:22.676310+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -764,8 +764,8 @@
       "term_note": ""
     },
     "the-university-of-edinburgh": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "the-university-of-hong-kong": {
