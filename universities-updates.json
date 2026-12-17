@@ -8254,7 +8254,35 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "university-of-aberdeen",
+      "date": "2026-12-17",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 78,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "More detailed and exchange specific information on English Requirements are listed in our Fact Sheet. We STRONGLY encourage reference to that. Otherwise we are not permitted to list TOEFL test scores specifically and only refer people to where they are kept centrally updated:\nhttps://www.abdn.ac.uk/study/international/english/undergraduate-degrees---english-requirements/",
+          "to": "[Single-term students]\nHome institution to provide a signed Statement of Language Level, confirming English is B2 or above on CEFR scale\n[Full-year students]\nWe accept a range of official certificates, issued no later than two years prior to planned commencement at University of Aberdeen, and high school qualifications, issued within ten years prior to planned commencement at University of Aberdeen, to evidence English language level."
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.abdn.ac.uk/study/undergraduate/go-abroad/incoming-students/study-abroad/#panel132014",
+          "to": ""
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Open"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-16T23:43:03.361623+00:00"
+  "generated_at": "2026-12-17T01:07:29.851088+00:00"
 }
