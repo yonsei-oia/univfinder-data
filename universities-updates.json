@@ -8941,7 +8941,79 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "public-university-of-navarre",
+      "date": "2026-12-18",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_total",
+          "from": 80,
+          "to": 87
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "B2 in English of the common European Framework of Languages (certificate or attestation required) for the courses offered in English. Information about courses taught in English on the following website: https://www.unavarra.es/relacionesinternacionales/relaciones-internacionales-y-movilidad/estudiantes-internacionales/exchange-and-visiting-students+?submenu=yes&languageId=1",
+          "to": "TOEFL iBT 87–109"
+        },
+        {
+          "field": "language_other_notes",
+          "from": "For courses taught in Spanish a B1 is recommended.",
+          "to": ""
+        },
+        {
+          "field": "spring_calendar_year",
+          "from": "Y",
+          "to": "N"
+        },
+        {
+          "field": "available_areas",
+          "from": "https://www.unavarra.es/relacionesinternacionales/relaciones-internacionales-y-movilidad/estudiantes-internacionales/exchange-and-visiting-students+?submenu=yes&languageId=1",
+          "to": ""
+        },
+        {
+          "field": "restricted_areas",
+          "from": "https://www.unavarra.es/relacionesinternacionales/relaciones-internacionales-y-movilidad/estudiantes-internacionales/exchange-and-visiting-students+?submenu=yes&languageId=1",
+          "to": ""
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "05/31",
+          "to": "05/15"
+        },
+        {
+          "field": "major_restriction",
+          "from": "Restricted",
+          "to": "Open"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Medicine is available only as limited clinical placements in the spring semester and requires Spanish B1.",
+          "to": ""
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "public-university-of-navarre",
+      "date": "2026-12-18",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-17T21:42:49.542595+00:00"
+  "generated_at": "2026-12-18T05:09:38.616189+00:00"
 }
