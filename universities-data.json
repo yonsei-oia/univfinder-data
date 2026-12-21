@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:36:48.462087Z",
+  "generated_at": "2026-12-21T01:02:12.636235Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -8387,7 +8387,7 @@
       "academic_calendar": "",
       "housing_info": "",
       "housing_guaranteed": "No",
-      "recent_factsheet": "",
+      "recent_factsheet": "https://drive.google.com/file/d/1UTgu1G91pAfQld-IjXcK27vkgeMZ571T/view?usp=drivesdk",
       "additional_link": "",
       "campus_map_url": "",
       "campus_lat": null,
