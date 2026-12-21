@@ -9013,7 +9013,50 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "institut-polytechnique-de-paris",
+      "date": "2026-12-21",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "",
+          "to": "Check Factsheet for language requirements of each school."
+        },
+        {
+          "field": "available_areas",
+          "from": "There are 6 engineering schools in Institut Polytechnique de Paris: École Polytechnique, ENPC, ENSTA, ENSAE Paris, Télécom Paris and Télécom SudParis. Students may apply to either school, but final allocation will be determined by Institut Polytechnique de Paris after review of students' academic background and availability of programs in each school.",
+          "to": "Check Factsheet to see open areas and requirements of each school."
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "",
+          "to": "04/01"
+        },
+        {
+          "field": "fall_application_deadline",
+          "from": "",
+          "to": "04/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "",
+          "to": "10/15"
+        },
+        {
+          "field": "spring_application_deadline",
+          "from": "",
+          "to": "10/31"
+        },
+        {
+          "field": "major_restriction_note",
+          "from": "Sciences and Engineering majors only",
+          "to": "Science and Engineering majors only"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-20T20:59:54.124416+00:00"
+  "generated_at": "2026-12-21T00:36:48.462087+00:00"
 }
