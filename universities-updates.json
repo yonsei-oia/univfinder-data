@@ -9082,7 +9082,173 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "trinity-college-dublin",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "gpa_required",
+          "from": 3.5,
+          "to": null
+        },
+        {
+          "field": "toefl_subscores",
+          "from": "90 overall 21 in each section / 4.5 overall 4.0 in each section",
+          "to": "21 in each section / Please refer to https://www.tcd.ie/study/english-language-requirements/"
+        },
+        {
+          "field": "available_areas",
+          "from": "* Faculty of Engineering, Mathematics & Science \n* Faculty of Arts, Humanities and Social Sciences\nhttps://www.tcd.ie/students/orientation/visiting-exchange/module-enrolment.php",
+          "to": "Faculty of Engineering, Mathematics & Science / Faculty of Arts, Humanities and Social Sciences"
+        },
+        {
+          "field": "fall_nomination_deadline",
+          "from": "04/15",
+          "to": "03/30"
+        },
+        {
+          "field": "spring_nomination_deadline",
+          "from": "10/01",
+          "to": "09/30"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "pforzheim-university",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "restricted_areas",
+          "from": "",
+          "to": "School of Design"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "beijing-normal-university",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "nanjing-university",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "peking-university",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-chinese-university-of-hong-kong-shenzhen",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "trinity-college-dublin",
+      "date": "2026-12-23",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 2
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-22T22:42:02.353200+00:00"
+  "generated_at": "2026-12-23T02:40:02.695541+00:00"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-22T22:42:03.316787+00:00",
+  "generated_at": "2026-12-23T02:40:02.695541+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -64,8 +64,8 @@
       "term_note": ""
     },
     "beijing-normal-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "bernard-m-baruch-college-cuny": {
@@ -474,8 +474,8 @@
       "term_note": ""
     },
     "nanjing-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "nanyang-technological-university": {
@@ -574,8 +574,8 @@
       "term_note": ""
     },
     "peking-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "pforzheim-university": {
@@ -729,8 +729,8 @@
       "term_note": ""
     },
     "the-chinese-university-of-hong-kong-shenzhen": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "the-hague-university-of-applied-sciences": {
@@ -824,8 +824,8 @@
       "term_note": ""
     },
     "trinity-college-dublin": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "tsinghua-university": {
