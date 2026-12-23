@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:40:01.430568Z",
+  "generated_at": "2026-12-23T22:29:55.520352Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -17929,7 +17929,7 @@
       "major_restriction": "Restricted",
       "major_restriction_note": "Education, Music, postgraduate Law, and undergraduate medicine and nursing courses are not open to exchange students.",
       "major_restriction_source": "",
-      "admission_notes": "(1) Can only accept non-Chinese citizen\n(2) Student must have finished at least one academic year's study at home university.",
+      "admission_notes": "(1) Can only accept non-Chinese citizen\n(2) Student must have finished at least one academic year's study at home university.\n\n*Minimum of 3.0 GPA on a 4.0 scale",
       "fall_nomination_deadline": "04/20",
       "fall_application_deadline": "05/01",
       "spring_nomination_deadline": "10/20",

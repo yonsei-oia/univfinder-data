@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-23T02:40:02.695541+00:00",
+  "generated_at": "2026-12-23T22:29:56.612307+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -455,7 +455,7 @@
     },
     "monash-university": {
       "round_status": "open",
-      "quota": 10,
+      "quota": 5,
       "term_note": ""
     },
     "montana-state-university": {
@@ -1369,8 +1369,8 @@
       "term_note": ""
     },
     "zhejiang-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     }
   },
