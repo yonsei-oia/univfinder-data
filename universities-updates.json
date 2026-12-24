@@ -9281,7 +9281,45 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "tsinghua-university",
+      "date": "2026-12-24",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 1
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "tunghai-university",
+      "date": "2026-12-24",
+      "kind": "changed",
+      "term": "27F",
+      "changes": [
+        {
+          "field": "quota",
+          "from": null,
+          "to": 1
+        },
+        {
+          "field": "round_status",
+          "from": "tbd",
+          "to": "open"
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-23T22:29:56.612307+00:00"
+  "generated_at": "2026-12-24T22:26:00.068265+00:00"
 }

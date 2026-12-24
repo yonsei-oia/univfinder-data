@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-23T22:29:56.612307+00:00",
+  "generated_at": "2026-12-24T22:26:00.068265+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -829,13 +829,13 @@
       "term_note": ""
     },
     "tsinghua-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "tunghai-university": {
-      "round_status": "tbd",
-      "quota": null,
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "uic-exclusive-amherst-college": {
