@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:26:21.384011Z",
+  "generated_at": "2026-12-29T06:15:48.384732Z",
   "source": "notion",
   "schema_version": 1,
   "universities": [
@@ -11167,7 +11167,7 @@
       "campus_lat": 48.8538978,
       "campus_lng": 2.3290212,
       "scholarship": "",
-      "notes": "[학부생/Undergraduates]\nTo be eligible for the Bachelor's exchange programme at the Sciences Po Undergraduate College, students at partner universities must have completed at least four semesters of higher education and been selected for the exchange by their home university.\nStudents on the exchange programme join the Undergraduate College courses on one of Sciences Po’s seven campuses: Dijon, Le Havre, Menton, Nancy, Paris, Poitiers or Reims.\n\n[대학원생/Graduates]\nOur Master’s exchange programme is open to all students at our partner universities who hold a Bachelor’s degree or equivalent (comprising at least three full years of higher education).\nThe majority of Master’s programmes at Sciences Po are open to exchange students, although some have linguistic and/or academic requirements. Students are accepted onto one Master’s programme, and may not attend the courses of any other Master’s programmes. Applicants to the exchange programme must submit two preferences for Master's programmes.\nAll Master’s exchange students at Sciences Po study on the Paris Campus.",
+      "notes": "[학부생/Undergraduates]\nStudents on the exchange programme join the Undergraduate College courses on one of Sciences Po’s seven campuses: Dijon, Le Havre, Menton, Nancy, Paris, Poitiers or Reims. Applicants to the exchange programme must submit two campus preferences. Campus allocation is partly determined by the language in which exchange students wish to study, their linguistic competency and campus capacity.\n\n[대학원생/Graduates]\nAll Master’s exchange students at Sciences Po study on the Paris Campus. The majority of Master’s programmes at Sciences Po are open to exchange students, although some have linguistic and/or academic requirements. Students must submit two preferences for the Master's level exchange. The preference may be either a school (for PSIA and the School of Public Affairs) or a Master's programme.",
       "transcript_info": "Transcripts usually arrive in August for spring and in March for fall.",
       "change_note": "",
       "hide_from_students": "N",
