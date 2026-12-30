@@ -9319,7 +9319,35 @@
         }
       ],
       "note": null
+    },
+    {
+      "slug": "australian-national-university",
+      "date": "2026-12-30",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "osaka-university",
+      "date": "2026-12-30",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "hitotsubashi-university",
+      "date": "2026-12-30",
+      "kind": "added",
+      "changes": [],
+      "note": null
+    },
+    {
+      "slug": "international-christian-university",
+      "date": "2026-12-30",
+      "kind": "added",
+      "changes": [],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-29T22:59:52.275894+00:00"
+  "generated_at": "2026-12-30T23:11:24.870520+00:00"
 }

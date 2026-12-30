@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2026-12-29T22:59:53.555731+00:00",
+  "generated_at": "2026-12-30T23:11:26.223342+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -51,6 +51,11 @@
     "arizona-state-university": {
       "round_status": "open",
       "quota": 3,
+      "term_note": ""
+    },
+    "australian-national-university": {
+      "round_status": "open",
+      "quota": 2,
       "term_note": ""
     },
     "autonomous-university-of-barcelona": {
@@ -243,6 +248,11 @@
       "quota": 2,
       "term_note": ""
     },
+    "hitotsubashi-university": {
+      "round_status": "open",
+      "quota": 1,
+      "term_note": ""
+    },
     "hobart-and-william-smith-colleges": {
       "round_status": "open",
       "quota": 4,
@@ -291,6 +301,11 @@
     "institut-polytechnique-de-paris": {
       "round_status": "open",
       "quota": 12,
+      "term_note": ""
+    },
+    "international-christian-university": {
+      "round_status": "open",
+      "quota": 8,
       "term_note": ""
     },
     "international-student-exchange-program-isep-us-and-multi": {
@@ -566,6 +581,11 @@
     "oregon-state-university": {
       "round_status": "open",
       "quota": 3,
+      "term_note": ""
+    },
+    "osaka-university": {
+      "round_status": "open",
+      "quota": 1,
       "term_note": ""
     },
     "paris-school-of-business": {
