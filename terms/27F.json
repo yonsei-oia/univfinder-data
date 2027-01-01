@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "term": "27F",
-  "generated_at": "2027-01-01T14:02:20.660650+00:00",
+  "generated_at": "2027-01-01T23:07:42.783900+00:00",
   "offerings": {
     "aalborg-university": {
       "round_status": "open",
@@ -1160,8 +1160,8 @@
     },
     "university-of-montreal": {
       "round_status": "open",
-      "quota": 1,
-      "term_note": ""
+      "quota": 2,
+      "term_note": "AY 2027-28: up to 4 semester spots in total (a full-year exchange uses 2)."
     },
     "university-of-north-carolina-at-chapel-hill": {
       "round_status": "open",
