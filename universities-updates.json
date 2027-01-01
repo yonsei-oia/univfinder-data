@@ -9347,7 +9347,436 @@
       "kind": "added",
       "changes": [],
       "note": null
+    },
+    {
+      "slug": "university-of-toronto-mississauga-campus",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-toronto-st-george-campus-downtown",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-toronto-scarborough-campus",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "york-university",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "william-and-mary",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-wisconsin-madison",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-washington",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-north-carolina-at-chapel-hill",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-miami",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "towson-university",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 3.5
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 3.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 3.5
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 3.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-texas-at-austin",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "purdue-university",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-manitoba-asper-school-of-business",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "university-of-alberta",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "the-university-of-british-columbia",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_subscores",
+          "from": "Reading & Listening: 22, \n Writing & \n Speaking: 21",
+          "to": "Reading & Listening: 22, Writing & Speaking: 21\nhttps://goglobal.ubc.ca/node/2128"
+        },
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 5.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "simon-fraser-university-beedie-school-of-business",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.0
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-faculty-of-management",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 5.0
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
+    },
+    {
+      "slug": "mcgill-university-all-other-faculties",
+      "date": "2027-01-01",
+      "kind": "changed",
+      "changes": [
+        {
+          "field": "toefl_new_overall",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_reading",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_listening",
+          "from": null,
+          "to": 4.5
+        },
+        {
+          "field": "toefl_new_speaking",
+          "from": null,
+          "to": 4.0
+        },
+        {
+          "field": "toefl_new_writing",
+          "from": null,
+          "to": 4.5
+        }
+      ],
+      "note": null
     }
   ],
-  "generated_at": "2026-12-31T23:03:06.849129+00:00"
+  "generated_at": "2027-01-01T14:02:19.084592+00:00"
 }
